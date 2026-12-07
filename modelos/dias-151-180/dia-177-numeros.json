@@ -1,0 +1,292 @@
+{
+  "dia": 177,
+  "numeros": [
+    {
+      "nome": "e1_n",
+      "valor": 676,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas no Estudo 1"
+    },
+    {
+      "nome": "e2_n",
+      "valor": 304,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas no Estudo 2"
+    },
+    {
+      "nome": "n_total",
+      "valor": 980,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "pessoas nos dois estudos"
+    },
+    {
+      "nome": "empate",
+      "valor": 50,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "valor sem relação nenhuma"
+    },
+    {
+      "nome": "jornada",
+      "valor": 35,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "horas semanais mínimas de trabalho"
+    },
+    {
+      "nome": "e1_reunioes",
+      "valor": 4.2,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "reuniões por semana"
+    },
+    {
+      "nome": "e1_horas",
+      "valor": 5.6,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "horas em reunião por semana"
+    },
+    {
+      "nome": "e1_eficacia",
+      "valor": 3.62,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota das reuniões (1 a 5), Estudo 1"
+    },
+    {
+      "nome": "e2_eficacia",
+      "valor": 3.79,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota das reuniões (1 a 5), Estudo 2"
+    },
+    {
+      "nome": "r_num",
+      "valor": 0.03,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "r número de reuniões x satisfação"
+    },
+    {
+      "nome": "r_tempo",
+      "valor": 0.01,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "r tempo em reunião x satisfação"
+    },
+    {
+      "nome": "r_nota",
+      "valor": 0.45,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "r nota das reuniões x satisfação"
+    },
+    {
+      "nome": "r_quant_max",
+      "valor": 0.16,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "maior r de quantidade"
+    },
+    {
+      "nome": "r_qual_min",
+      "valor": 0.25,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "menor r da nota"
+    },
+    {
+      "nome": "r_qual_max",
+      "valor": 0.54,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "maior r da nota"
+    },
+    {
+      "nome": "cem_num",
+      "valor": 50.955072956043225,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "em 100, mais reuniões"
+    },
+    {
+      "nome": "cem_num_lo",
+      "valor": 48.44317562815855,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "cem_num_hi",
+      "valor": 53.47031593908154,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "cem_nota",
+      "valor": 64.85760219466835,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "em 100, reuniões melhores"
+    },
+    {
+      "nome": "cem_nota_lo",
+      "valor": 62.58151206272024,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "cem_nota_hi",
+      "valor": 67.05580475400058,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "cem2_num",
+      "valor": 51.2735793199755,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "em 100, mais reuniões, Estudo 2"
+    },
+    {
+      "nome": "cem2_nota",
+      "valor": 62.75249966744045,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "em 100, reuniões melhores, Estudo 2"
+    },
+    {
+      "nome": "var_num",
+      "valor": 0.09,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "% da variação explicada pelo número"
+    },
+    {
+      "nome": "var_nota",
+      "valor": 20.25,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% da variação explicada pela nota"
+    },
+    {
+      "nome": "p_uma",
+      "valor": 72.03947368421053,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% com uma só reunião no dia"
+    },
+    {
+      "nome": "e2_uma",
+      "valor": 219,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas com uma reunião no dia"
+    },
+    {
+      "nome": "lu_n",
+      "valor": 37,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas no diário de 2005"
+    },
+    {
+      "nome": "lu_pessoas_dia",
+      "valor": 185,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "dias de diário"
+    },
+    {
+      "nome": "lu_reunioes_dia",
+      "valor": 3.0,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "reuniões por dia no diário"
+    },
+    {
+      "nome": "lu_por_semana",
+      "valor": 15.0,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "reuniões por semana no diário"
+    },
+    {
+      "nome": "razao_dose",
+      "valor": 3.571428571428571,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "vezes mais reuniões no diário"
+    },
+    {
+      "nome": "lu_horas_dia",
+      "valor": 2.6323333333333334,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "horas por dia em reunião no diário"
+    },
+    {
+      "nome": "lu_horas_semana",
+      "valor": 13.161666666666667,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "horas por semana em reunião no diário"
+    },
+    {
+      "nome": "lu_r_cansaco",
+      "valor": 0.42,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "r reuniões x cansaço"
+    },
+    {
+      "nome": "lu_r_carga",
+      "valor": 0.31,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "r reuniões x sensação de carga"
+    },
+    {
+      "nome": "lu_ic_lo",
+      "valor": 0.11109434168786982,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior do r do cansaço"
+    },
+    {
+      "nome": "lu_ic_hi",
+      "valor": 0.6548991056164157,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior do r do cansaço"
+    },
+    {
+      "nome": "cem_lu",
+      "valor": 63.796993049834214,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "em 100, mais reuniões e mais cansaço"
+    },
+    {
+      "nome": "cem_lu_lo",
+      "valor": 53.5378941822773,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "cem_lu_hi",
+      "valor": 72.71193104744945,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior"
+    }
+  ]
+}

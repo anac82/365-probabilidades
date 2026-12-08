@@ -1,0 +1,278 @@
+{
+  "dia": 178,
+  "numeros": [
+    {
+      "nome": "rs_testes",
+      "valor": 3415,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "testes no total"
+    },
+    {
+      "nome": "rs_n",
+      "valor": 200,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "testes por condição"
+    },
+    {
+      "nome": "rs_compr_minimo_cm",
+      "valor": 46.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "comprimento mínimo em cm"
+    },
+    {
+      "nome": "rs_plato_lo",
+      "valor": 1.5,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "início do patamar em m"
+    },
+    {
+      "nome": "rs_plato_hi",
+      "valor": 6.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "fim do patamar em m"
+    },
+    {
+      "nome": "plato",
+      "valor": 50,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% no patamar (aproximado)"
+    },
+    {
+      "nome": "lado_p",
+      "valor": 10,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "lado da caixa apertada em cm"
+    },
+    {
+      "nome": "lado_m",
+      "valor": 15,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "lado da caixa média em cm"
+    },
+    {
+      "nome": "lado_g",
+      "valor": 30,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "lado da caixa folgada em cm"
+    },
+    {
+      "nome": "p_folgada",
+      "valor": 55,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% com nó, caixa folgada"
+    },
+    {
+      "nome": "p_media",
+      "valor": 50,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% com nó, caixa média"
+    },
+    {
+      "nome": "p_apertada",
+      "valor": 26,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% com nó, caixa apertada"
+    },
+    {
+      "nome": "k_folgada",
+      "valor": 110,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "testes com nó, caixa folgada"
+    },
+    {
+      "nome": "k_apertada",
+      "valor": 52,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "testes com nó, caixa apertada"
+    },
+    {
+      "nome": "lo_folgada",
+      "valor": 48.074694274407605,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior, caixa folgada"
+    },
+    {
+      "nome": "hi_folgada",
+      "valor": 61.78175522352834,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior, caixa folgada"
+    },
+    {
+      "nome": "lo_apertada",
+      "valor": 20.29607104578345,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior, caixa apertada"
+    },
+    {
+      "nome": "hi_apertada",
+      "valor": 32.39278389673053,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior, caixa apertada"
+    },
+    {
+      "nome": "dif_caixa",
+      "valor": 29,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "pontos entre caixa folgada e apertada"
+    },
+    {
+      "nome": "p_caixa",
+      "valor": 99.9,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "P(folgada > apertada)"
+    },
+    {
+      "nome": "p_rapido",
+      "valor": 20,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% com giro rápido, caixa folgada"
+    },
+    {
+      "nome": "p_longo",
+      "valor": 74,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% com 30 s, caixa média"
+    },
+    {
+      "nome": "p_rigido",
+      "valor": 20,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% fio rígido"
+    },
+    {
+      "nome": "p_flexivel",
+      "valor": 65,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% fio flexível"
+    },
+    {
+      "nome": "p_flexivel_longo",
+      "valor": 85,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% fio flexível de 4,6 m"
+    },
+    {
+      "nome": "compr_longo",
+      "valor": 4.6,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "comprimento do fio flexível longo em m"
+    },
+    {
+      "nome": "dif_fio",
+      "valor": 45,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "pontos entre fio flexível e rígido"
+    },
+    {
+      "nome": "natal_rigido",
+      "valor": 48.79999999999999,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "ao menos um nó em 3 Natais, fio rígido"
+    },
+    {
+      "nome": "natal_padrao",
+      "valor": 90.8875,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "ao menos um nó em 3 Natais, padrão"
+    },
+    {
+      "nome": "natal_flexivel",
+      "valor": 99.6625,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "ao menos um nó em 3 Natais, flexível"
+    },
+    {
+      "nome": "hk_repeticoes",
+      "valor": 80,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "repetições por comprimento, corrente"
+    },
+    {
+      "nome": "hk_plato",
+      "valor": 26,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% no patamar da corrente"
+    },
+    {
+      "nome": "hk_contas_min",
+      "valor": 38,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "contas mínimas para dar nó"
+    },
+    {
+      "nome": "hk_cm_min",
+      "valor": 15.616438356164384,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "comprimento mínimo da corrente em cm"
+    },
+    {
+      "nome": "hk_segundos",
+      "valor": 30,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "segundos de agitação da corrente"
+    },
+    {
+      "nome": "hk_g",
+      "valor": 12,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "aceleração em múltiplos da gravidade"
+    },
+    {
+      "nome": "rs_fio_mm",
+      "valor": 3.2,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "diâmetro do barbante em mm"
+    },
+    {
+      "nome": "cem",
+      "valor": 100,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "teto de 100%"
+    },
+    {
+      "nome": "ano_ig",
+      "valor": 2008,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "ano do Ig Nobel de Física"
+    }
+  ]
+}

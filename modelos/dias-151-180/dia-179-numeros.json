@@ -1,0 +1,292 @@
+{
+  "dia": 179,
+  "numeros": [
+    {
+      "nome": "ro_n_total",
+      "valor": 257,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "universitários nos nove experimentos"
+    },
+    {
+      "nome": "ro_tentativas",
+      "valor": 16,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pares de posições por pessoa"
+    },
+    {
+      "nome": "corredor_m",
+      "valor": 4.8768,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "corredor em metros"
+    },
+    {
+      "nome": "perto_m",
+      "valor": 0.6096,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "balde de perto, metros da partida"
+    },
+    {
+      "nome": "longe_m",
+      "valor": 2.4384,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "balde de longe, metros da partida"
+    },
+    {
+      "nome": "carrega_perto_m",
+      "valor": 4.2672,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "metros carregando o balde de perto"
+    },
+    {
+      "nome": "carrega_longe_m",
+      "valor": 2.4384,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "metros carregando o balde de longe"
+    },
+    {
+      "nome": "extra_m",
+      "valor": 1.8287999999999998,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "metros a mais com o balde"
+    },
+    {
+      "nome": "extra_pct",
+      "valor": 74.99999999999997,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% a mais de distância com o balde"
+    },
+    {
+      "nome": "ro_peso_kg",
+      "valor": 3.18,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "peso do balde mais pesado em kg"
+    },
+    {
+      "nome": "r_min",
+      "valor": 0.66,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "menor r onde a preferência aparece"
+    },
+    {
+      "nome": "r_max",
+      "valor": 0.85,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "maior r"
+    },
+    {
+      "nome": "r_exp4",
+      "valor": 0.04,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "r com os baldes adiante"
+    },
+    {
+      "nome": "ro9_leve",
+      "valor": 70,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% de escolhas do balde leve"
+    },
+    {
+      "nome": "ro9_perto",
+      "valor": 54,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% de escolhas do balde de perto, Exp. 9"
+    },
+    {
+      "nome": "k9",
+      "valor": 22,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas que preferiram o leve"
+    },
+    {
+      "nome": "n9",
+      "valor": 23,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas sem empate no Exp. 9"
+    },
+    {
+      "nome": "f1_n",
+      "valor": 98,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas no experimento dos baldes de 2019"
+    },
+    {
+      "nome": "f1_grupo",
+      "valor": 49,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas por grupo"
+    },
+    {
+      "nome": "f1_tentativas",
+      "valor": 12,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "tentativas por pessoa"
+    },
+    {
+      "nome": "k_sempre",
+      "valor": 76,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "pegaram sempre o de perto primeiro"
+    },
+    {
+      "nome": "p_sempre",
+      "valor": 77.55102040816327,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% que pegou sempre o de perto"
+    },
+    {
+      "nome": "lo_sempre",
+      "valor": 68.56755200031064,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "hi_sempre",
+      "valor": 84.93501691886945,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "k_sem",
+      "valor": 36,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "sempre o de perto, sem tarefa de memória"
+    },
+    {
+      "nome": "k_com",
+      "valor": 40,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "sempre o de perto, com tarefa de memória"
+    },
+    {
+      "nome": "p_sem",
+      "valor": 73.46938775510205,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% sem tarefa de memória"
+    },
+    {
+      "nome": "p_com",
+      "valor": 81.63265306122449,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% com tarefa de memória"
+    },
+    {
+      "nome": "p_memoria",
+      "valor": 83.33500000000001,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "P(com memória > sem)"
+    },
+    {
+      "nome": "f2_n",
+      "valor": 64,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas no experimento dos copos"
+    },
+    {
+      "nome": "f2_sempre_perto",
+      "valor": 18,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "sempre o copo de perto"
+    },
+    {
+      "nome": "p_agua",
+      "valor": 28.125,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% sempre o copo de perto"
+    },
+    {
+      "nome": "lo_agua",
+      "valor": 18.252225998457174,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "hi_agua",
+      "valor": 39.92578825004366,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "f2_longe",
+      "valor": 24,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "quase sempre o copo de longe"
+    },
+    {
+      "nome": "p_longe",
+      "valor": 37.5,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% quase sempre o copo de longe"
+    },
+    {
+      "nome": "queda_pontos",
+      "valor": 49.42602040816327,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "queda em pontos"
+    },
+    {
+      "nome": "p_queda",
+      "valor": 99.9,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "P(queda com a água)"
+    },
+    {
+      "nome": "p_interacao",
+      "valor": 0.029,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "p da interação memória x distância"
+    },
+    {
+      "nome": "sala_media",
+      "valor": 7.72892,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "pessoas em dez que fazem logo"
+    },
+    {
+      "nome": "p_sala_7",
+      "valor": 81.729,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "P(7 ou mais em dez)"
+    }
+  ]
+}

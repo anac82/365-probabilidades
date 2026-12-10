@@ -1,5 +1,7 @@
 # FONTES USADAS - 365 PROBABILIDADES
 ### Livro-caixa de fontes primárias dos dias #001 a #180 e reservas
+**Atualizado em 10/12/2026 (segunda passada):** preenchidas as fontes dos nove dias que estavam sem lista (#002, #003, #031, #032, #034, #036, #154, #155 e #167), a partir dos notebooks do repositório, com as citações conferidas nas fontes. Erratas registradas nos dias #002, #003, #031 e #034. Agora os 180 dias têm fonte listada.
+
 **Atualizado em 10/12/2026:** entrou o bloco **#161 a #180**, que fecha a pasta `modelos/dias-151-180/`, com as fontes de cada dia, o que foi conferido na validação diária, os alertas permanentes **67 a 76** e as pendências do bloco. Este bloco incorpora e substitui o arquivo de continuação `fontes_usadas_161_em_diante.md`, criado em 23/11 como ponte provisória; a partir daqui o livro-caixa volta a ser um arquivo só. Está no fim do arquivo ("BLOCO #161 A #180").
 
 **Atualizado em 12/11/2026:** entraram os dias #128 a #152, extraídos dos notebooks em `modelos/dias-121-150/` e `modelos/dias-151-180/`, e os dias #153 a #160, registrados a partir das conversas de montagem (ainda sem notebook no repositório). O bloco novo está no fim do arquivo ("BLOCO #128 A #160"). As reservas antigas do #160 (a palavra muda a resposta) e do #161 (idade relativa no Brasil) foram para a gaveta do banco como #918 e #919. O banco `banco/365.db` e as planilhas em `banco/csv/` receberam as mesmas entradas.
@@ -303,12 +305,21 @@ o #111. **Sheldon Cohen 2015** (abraço), **Cohn 2019** (carteira) e **Tamaki 20
 ### Dia #002 - 2025-06-15 (typo no notebook; real 2026-06-15) - forma: MAGNITUDE
 **Qual a probabilidade de você se arrepender de uma grande decisão?**
 
-- **PENDENTE.** O notebook não tem bloco `**Fontes:**` estruturado. Preencher manualmente a partir do texto do notebook.
+- Gilovich, T. & Medvec, V. H. (1995). The experience of regret: What, when, and why. *Psychological Review* 102(2), 379-395. Revisão teórica do padrão temporal (ação no curto prazo, omissão no longo). Sem N usado no modelo.
+- Roese, N. J. & Summerville, A. (2005). What we regret most... and why. *Personality and Social Psychology Bulletin* 31(9), 1273-1285. Estudo 1: meta-análise de 11 estudos de ranking de arrependimentos, **3.041 participantes, 4.054 arrependimentos**. Educação 32,2%, carreira 22,3%, romance 14,8%, parentalidade 10,2%, o eu 5,5%, lazer 2,5%. Conferido no texto completo (PMC2394712) em 10/12/2026.
+- Landman, J. (1993). *Regret: The Persistence of the Possible*. Oxford University Press. Livro. Sem N.
+- Yeung, S. K. & Feldman, G. (2022). Revisiting the temporal pattern of regret in action versus inaction: Replication of Gilovich and Medvec (1994) with extensions examining responsibility. *Collabra: Psychology* 8(1), 37122. Replicação pré-registrada, **N=988** (MTurk, EUA). Sustentou o padrão em três dos quatro estudos replicados (1, 3 e 4), com efeitos menores; não replicou o Estudo 5. **Usado na camada 2 e nos gráficos, fora da lista de fontes do notebook.**
+- ×0,80: **sim** (declarado como "conservadorismo metodológico").
+
+**Erratas registradas em 10/12/2026, sem alterar o notebook publicado:** (1) o artigo que Yeung & Feldman replicam é Gilovich & Medvec **1994** (*JPSP* 67(3), 357-365), e o notebook lista só o de 1995; (2) a primeira célula do notebook ainda é o template vazio; (3) data impressa 2025-06-15 (ver Parte 2B).
 
 ### Dia #003 - 2026-06-16 - forma: MAGNITUDE
 **Qual a probabilidade de as amizades do seu filho estarem determinando o futuro financeiro dele?**
 
-- **PENDENTE.** O notebook não tem bloco `**Fontes:**` estruturado. Preencher manualmente a partir do texto do notebook.
+- Chetty, R., Jackson, M. O., Kuchler, T., Stroebel, J., Hendren, N. et al. (2022). Social capital I: measurement and associations with economic mobility. *Nature* 608(7921), 108-121. **21 bilhões de amizades de 72,2 milhões de usuários** do Facebook nos EUA, de 25 a 44 anos. Conectividade econômica entre os preditores mais fortes de mobilidade de renda já identificados; se crianças de baixa renda crescessem em condados com a conectividade das de alta renda, a renda adulta subiria 20% em média. Acesso aberto. **Fonte única.** Citação conferida em 10/12/2026 (PMC9352590).
+- ×0,80: **sim**.
+
+**Erratas registradas em 10/12/2026, sem alterar o notebook publicado:** (1) o notebook diz "72 milhões"; o artigo diz 72,2 milhões; (2) o artigo diz "entre os preditores mais fortes", e o notebook escreve "o preditor mais forte"; (3) a Beta usa um "N efetivo conservador" de 100.000 escolhido no notebook, não publicado; (4) o impacto por nível de conectividade é extrapolação declarada nas limitações; (5) o resultado é associação entre áreas, não efeito causal por pessoa.
 
 ### Dia #004 - 2026-06-17 - forma: CONTRASTE
 **Qual a probabilidade de você ser mais corajosa do que pensa depois dos 40?**
@@ -501,12 +512,24 @@ o #111. **Sheldon Cohen 2015** (abraço), **Cohn 2019** (carteira) e **Tamaki 20
 ### Dia #031 - 2026-07-14 - forma: GRADIENTE
 **Qual a probabilidade de um projeto pessoal chegar até o fim?**
 
-- **PENDENTE.** O notebook não tem bloco `**Fontes:**` estruturado. Preencher manualmente a partir do texto do notebook. (Lally 2010 citada na lista de fontes, ver Parte 1.)
+- Norcross, J. C., Mrykalo, M. S. & Blagys, M. D. (2002). Auld Lang Syne: Success predictors, change processes, and self-reported outcomes of New Year's resolvers and nonresolvers. *Journal of Clinical Psychology* 58(4), 397-405. **159 pessoas com resolução e 123 sem**, seis meses por telefone; 46% das primeiras seguiam com sucesso aos seis meses, contra 4%. Citada no notebook como central.
+- Oscarsson, M., Carlbring, P., Andersson, G. & Rozental, A. (2020). A large-scale experiment on New Year's resolutions: Approach-oriented goals are more successful than avoidance-oriented goals. *PLoS ONE* 15(12), e0234097. **N=1.066**, Suécia, um ano. Central.
+- Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W. & Wardle, J. (2010). *European Journal of Social Psychology* 40(6), 998-1009. Citada pelo tempo de formação de hábito, sem número no modelo (ver Parte 1).
+- ×0,80: **sim**, sobre a sobrevivência em 6 meses (40% para cerca de 32%).
+
+**ERRATA DE ATRIBUIÇÃO, registrada em 10/12/2026, sem alterar o notebook publicado.** O notebook atribui a "Norcross 2002, N=200, dois anos" a curva 77% (uma semana), 55% (um mês), 40% (seis meses) e 19% (dois anos). **Esses números e esse N são de Norcross, J. C. & Vangarelli, D. J. (1988). The resolution solution: Longitudinal examination of New Year's change attempts. *Journal of Substance Abuse* 1(2), 127-134** (200 pessoas, dois anos). O artigo de 2002 tem 159 + 123 pessoas, seis meses e 46%. O ponto de 43% aos três meses não foi localizado em nenhum dos dois resumos. **Quem reusar a curva cita o artigo de 1988.**
+
+**Aviso para a reserva "sobrevivência dos 100 dias":** ela lista Oscarsson 2020 e Norcross 2002 como "validadas e nunca montadas". **As duas já entraram como centrais neste dia.** O N da reserva (159 + 123) é o correto para o artigo de 2002.
 
 ### Dia #032 - 2026-07-15 - forma: MAGNITUDE
 **Qual a probabilidade de o hábito da leitura te dar mais de um ano de vida?**
 
-- **PENDENTE.** O notebook não tem bloco `**Fontes:**` estruturado. Preencher manualmente a partir do texto do notebook.
+- Bavishi, A., Slade, M. D. & Levy, B. R. (2016). A chapter a day: Association of book reading with longevity. *Social Science & Medicine* 164, 44-48. **N=3.635**, Health and Retirement Study, 12 anos, Cox ajustado. HR = 0,80; vantagem de 23 meses de sobrevida. Central.
+- Bygren, L. O., Konlaan, B. B. & Johansson, S.-E. (1996). Attendance at cultural events, reading books or periodicals, and making music or singing in a choir as determinants for survival: Swedish interview survey of living conditions. *BMJ* 313(7072), 1577-1580. **12.675 pessoas** entrevistadas em 1982-83, seguidas até 31/12/1991. Apoio, sem número no modelo.
+- Chang, Y.-H., Wu, I.-C. & Hsiung, C. A. (2021). Reading activity prevents long-term decline in cognitive function in older people: evidence from a 14-year longitudinal study. *International Psychogeriatrics* 33(1), 63-74. **N=1.962** idosos de Taiwan, 14 anos. Apoio, sem número no modelo.
+- ×0,80: **sim**, sobre os 23 meses (para cerca de 18).
+
+**Observações:** o fator foi aplicado a resultado de coorte com óbito por registro, o que a regra atual não faria (dia anterior à regra). **Bavishi** também assina fontes do #064 e do #092, com outros estudos. Citações de Bygren e Chang conferidas em 10/12/2026. Há um segundo notebook com o número 032 (pendência 19).
 
 ### Dia #033 - 2026-07-16 - forma: MAGNITUDE
 **Qual a probabilidade de o seu corpo estar pagando a conta da sua resiliência?**
@@ -520,7 +543,12 @@ o #111. **Sheldon Cohen 2015** (abraço), **Cohn 2019** (carteira) e **Tamaki 20
 ### Dia #034 - 2026-07-17 - forma: GRADIENTE
 **Qual a probabilidade de menos exercício ser melhor pro seu humor do que você imagina?**
 
-- **PENDENTE.** O notebook não tem bloco `**Fontes:**` estruturado. Preencher manualmente a partir do texto do notebook. (Reed & Ones 2006 usada, ver Parte 1.)
+- Chekroud, S. R., Gueorguieva, R., Zheutlin, A. B., Paulus, M., Krumholz, H. M., Krystal, J. H. & Chekroud, A. M. (2018). Association between physical exercise and mental health in 1·2 million individuals in the USA between 2011 and 2015: a cross-sectional study. *The Lancet Psychiatry* 5(9), 739-746. **N=1.237.194**, BRFSS 2011, 2013 e 2015. Central.
+- Reed, J. & Ones, D. S. (2006). The effect of acute aerobic exercise on positive activated affect: A meta-analysis. *Psychology of Sport and Exercise* 7(5), 477-514. Apoio (ver Parte 1, reuso com o #043).
+- Chan, J. S. Y., Liu, G., Liang, D., Deng, K., Wu, J. & Yan, J. H. (2019). Therapeutic benefits of physical activity for mood: A systematic review on the effects of exercise intensity, duration, and modality. *The Journal of Psychology* 153(1), 102-125. Revisão sistemática de 38 estudos. Apoio.
+- ×0,80: **não**. Associação transversal ajustada; o desfecho (dias de sofrimento mental no mês) é autorrelatado, declarado.
+
+**Errata registrada em 10/12/2026, sem alterar o notebook publicado:** o notebook chama Chan et al. 2019 de "meta-análise"; é revisão sistemática.
 
 ### Dia #035 - 2026-07-18 - forma: MECANISMO
 **Qual a probabilidade de dois momentos definirem uma vida inteira na sua memória?**
@@ -532,7 +560,10 @@ o #111. **Sheldon Cohen 2015** (abraço), **Cohn 2019** (carteira) e **Tamaki 20
 ### Dia #036 - 2026-07-19 - forma: GRADIENTE
 **Qual a probabilidade de um hábito levar 66 dias, e não 21, para se formar?**
 
-- **PENDENTE.** O notebook não tem bloco `**Fontes:**` estruturado. Preencher manualmente a partir do texto do notebook. (Fonte central: Lally et al. 2010, ver Parte 1.)
+- Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W. & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. *European Journal of Social Psychology* 40(6), 998-1009. **96 voluntários, 82 com dados suficientes**, 12 semanas, SRHI diário. Mediana de 66 dias, de 18 a 254. Central (ver Parte 1, **queimada**).
+- Maltz, M. (1960). *Psycho-Cybernetics*. Prentice-Hall. Origem do "21 dias". Contexto, sem número.
+- Gardner, B., Lally, P. & Wardle, J. (2012). Making health habitual: the psychology of 'habit-formation' and general practice. *British Journal of General Practice* 62(605), 664-666. Contexto.
+- ×0,80: **sim**, sobre a mediana (66 para cerca de 53 dias). A faixa de 18 a 254 ficou sem correção, declarado.
 
 ### Dia #037 - 2026-07-09 - forma: MAGNITUDE
 **Qual a probabilidade de dormir mal uma noite mudar como você percebe ameaças no dia seguinte?**
@@ -3089,10 +3120,23 @@ Cordas declaradas: #068, #070, #073.
 - **B3, Ibovespa, série diária (2026).** Retornos nas sextas-feiras 13. B3. N não registrado. Papel: apoio.
 
 ### #154 · Qual a probabilidade de a regra dos cinco segundos te salvar?
-- **Fontes a registrar.** O notebook não está no repositório e as fontes não constam nas conversas disponíveis.
+`dia-154-regra-dos-cinco-segundos.ipynb` + `dados154/dia-154-transferencia-128-cenarios.csv`
+
+- **Miranda, R. C. & Schaffner, D. W. (2016).** Longer contact times increase cross-contamination of *Enterobacter aerogenes* from surfaces to food. *Applied and Environmental Microbiology* 82(21), 6490-6496. Rutgers. 4 alimentos × 4 superfícies × 4 tempos (menos de 1, 5, 30 e 300 s) × 2 meios de preparo. **128 cenários com 20 repetições, 2.560 medições.** Tabelas S1 a S4 do suplementar, baixadas em 05/11/2026. Papel: central.
+- **Dawson, P., Han, I., Cox, M., Black, C. & Simmons, L. (2007).** Residence time and food contact time effects on transfer of *Salmonella* Typhimurium from tile, wood and carpet: testing the five-second rule. *Journal of Applied Microbiology* 102(4), 945-953. Clemson. Conferido pelo resumo, fora do modelo. Papel: apoio.
+- **Universidade Aston (2014),** comunicado sobre pesquisa com estudantes: 87% comem ou comeriam algo que caiu no chão. Sem N e sem revisão por pares. Só contexto, fora do modelo.
+
+**×0,80:** não. Medições de laboratório. **Modelo:** decomposição da variação pelas médias e desvios publicados; menos de 1 s contra 5 s em 32 cenários por t de Welch com Bonferroni; 200 mil quedas simuladas. Registrado em 10/12/2026 a partir do notebook do repositório.
 
 ### #155 · Qual a probabilidade de o seu cachorro saber que você está estressado antes de você dizer?
-- **Fontes a registrar.** O notebook não está no repositório e as fontes não constam nas conversas disponíveis.
+`dia-155-cachorro-sente-o-estresse.ipynb` + `dados155/dia-155-wilson2022-sessoes.csv`
+
+- **Wilson, C., Campbell, K., Petzel, Z. & Reeve, C. (2022).** Dogs can discriminate between human baseline and psychological stress condition odours. *PLOS ONE* 17(9), e0274143. Queen's University Belfast. **36 pessoas**, 4 cachorros treinados, duplo-cego, 3 potes, 20 tentativas por pessoa. **675 acertos em 720 tentativas.** S1 Dataset baixado em 08/11/2026. Papel: central. *(Clara Wilson não é o Timothy D. Wilson do #029.)*
+- **D'Aniello, B., Semin, G. R., Alterisio, A., Aria, M. & Scandurra, A. (2018).** Interspecies transmission of emotional information via chemosignals: from humans to dogs. *Animal Cognition* 21(1), 67-78. Lido pelo resumo, fora do modelo. Papel: apoio.
+- **Parr-Cortes, Z., Müller, C. T., Talas, L., Mendl, M., Guest, C. & Rooney, N. J. (2024).** The odour of an unfamiliar stressed or relaxed person affects dogs' responses to a cognitive bias test. *Scientific Reports* 14, 15843. Bristol. **18 cachorros.** Lido pelo resumo, fora do modelo. Papel: apoio.
+- **Sundman, A.-S., Van Poucke, E., Svensson Holm, A.-C., Faresjö, Å., Theodorsson, E., Jensen, P. & Roth, L. S. V. (2019).** Long-term stress levels are synchronized in dogs and their owners. *Scientific Reports* 9, 7391. Linköping. **58 duplas** (N = 57 no verão e 55 no inverno). Associação. Papel: apoio. **Correção dos autores:** *Scientific Reports* 10, 17112 (2020), que corrige a frase sobre o efeito de raça no cortisol de inverno e as cores das linhas da Figura 2B. Conferida em 10/12/2026; não toca nos números de sincronia usados no dia.
+
+**×0,80:** não. Acerto em teste duplo-cego com gabarito. Registrado em 10/12/2026 a partir do notebook do repositório.
 
 ### #156 · Qual a probabilidade de dormir até tarde no sábado compensar a semana?
 - **Depner, C. M. et al. (2019).** Ad libitum weekend recovery sleep fails to prevent metabolic dysregulation during a repeating pattern of insufficient sleep and weekend recovery sleep. Current Biology 29(6). N não registrado; números (27%, 13-20%) ainda a conferir contra a fonte. Papel: central.
@@ -3290,8 +3334,11 @@ digitação "10 min. 72 sec." da fonte, que não estava declarada.
 ### #167 · Um estudo dizer "causa" quando só viu as coisas juntas
 `dia-167-estudo-que-diz-mais.ipynb`
 
-**O notebook não tem bloco de Fontes.** É o único do bloco sem. Dia metacientífico, mas
-ainda assim deveria listar de onde vieram os exemplos. **Pendência aberta.**
+- **Isch, C., Dörr, T., Fasching, N., Jennings, G. & Watts, D. J. (2026).** Quantifying the prevalence and impact of overreaching causal claims in social science. *Nature Human Behaviour* (2026; volume e páginas ainda não localizados). **194.631 artigos transversais** de ciências sociais, 1980 a 2024; experimento com **1.105 leitores**; dois experimentos com resumos feitos por IA (28 e 100 artigos). Acesso aberto. Lido na versão disponibilizada pelo primeiro autor. Papel: central, fonte única.
+
+**×0,80:** não. Análise automática de textos validada por codificação humana. **Corda declarada:** #162.
+
+**Corrigido em 10/12/2026:** este registro dizia que o notebook não tinha bloco de Fontes. O notebook do repositório tem, e a entrada acima foi copiada dele.
 
 **Pego na validação:** uma equação impressa que não fechava.
 **Dois notebooks na pasta.** O duplicado (`...mais1.ipynb`, de 18/11) foi apagado em 05/12.
@@ -3714,7 +3761,7 @@ onde baixar, **e o arquivo de origem vai para fora do repositório, em lugar seg
 4. **O gráfico 4 do #178** fica juntando duas caixas. Decidido em 08/12.
 
 **Técnicas:**
-5. **#167 não tem bloco de Fontes** no notebook. É o único do bloco.
+5. ~~**#167 não tem bloco de Fontes** no notebook.~~ **Fechada em 10/12:** o notebook do repositório tem o bloco (Isch et al. 2026) e a entrada do dia foi preenchida. Falta só volume e páginas do artigo.
 6. **#169:** não confirmado se a troca do gráfico duplicado entrou antes do arquivamento.
 7. **#164:** os autores do estudo norueguês de 2015 nunca foram conferidos.
 8. **Os `numeros.json` dos dias #168 a #174** nunca foram commitados. São sete arquivos, e

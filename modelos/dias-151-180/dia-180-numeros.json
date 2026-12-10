@@ -1,0 +1,376 @@
+{
+  "dia": 180,
+  "numeros": [
+    {
+      "nome": "sc_coorte",
+      "valor": 57053,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas na coorte dinamarquesa"
+    },
+    {
+      "nome": "sc_idade_min",
+      "valor": 50,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "idade mínima"
+    },
+    {
+      "nome": "sc_idade_max",
+      "valor": 65,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "idade máxima"
+    },
+    {
+      "nome": "sc_casos",
+      "valor": 4729,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "casos novos de diabetes tipo 2"
+    },
+    {
+      "nome": "sc_subcoorte",
+      "valor": 5402,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas na subcoorte sorteada"
+    },
+    {
+      "nome": "sc_seguimento",
+      "valor": 14.7,
+      "tipo": "mediana",
+      "fonte": "publicado",
+      "rotulo": "anos de acompanhamento"
+    },
+    {
+      "nome": "sc_variantes",
+      "valor": 193,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "variantes no escore genético"
+    },
+    {
+      "nome": "imc_obes",
+      "valor": 30,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "IMC a partir do qual é obesidade"
+    },
+    {
+      "nome": "imc_sobre",
+      "valor": 25,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "IMC a partir do qual é sobrepeso"
+    },
+    {
+      "nome": "hr_obes",
+      "valor": 5.81,
+      "tipo": "razao",
+      "fonte": "publicado",
+      "rotulo": "risco com obesidade"
+    },
+    {
+      "nome": "hr_obes_lo",
+      "valor": 5.16,
+      "tipo": "ic",
+      "fonte": "publicado",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "hr_obes_hi",
+      "valor": 6.55,
+      "tipo": "ic",
+      "fonte": "publicado",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "hr_sobre",
+      "valor": 2.37,
+      "tipo": "razao",
+      "fonte": "publicado",
+      "rotulo": "risco com sobrepeso"
+    },
+    {
+      "nome": "hr_sobre_lo",
+      "valor": 2.15,
+      "tipo": "ic",
+      "fonte": "publicado",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "hr_sobre_hi",
+      "valor": 2.62,
+      "tipo": "ic",
+      "fonte": "publicado",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "hr_gen",
+      "valor": 2.0,
+      "tipo": "razao",
+      "fonte": "publicado",
+      "rotulo": "risco com genética alta"
+    },
+    {
+      "nome": "hr_gen_lo",
+      "valor": 1.76,
+      "tipo": "ic",
+      "fonte": "publicado",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "hr_gen_hi",
+      "valor": 2.27,
+      "tipo": "ic",
+      "fonte": "publicado",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "hr_hab",
+      "valor": 1.18,
+      "tipo": "razao",
+      "fonte": "publicado",
+      "rotulo": "risco com hábitos ruins"
+    },
+    {
+      "nome": "hr_hab_lo",
+      "valor": 1.06,
+      "tipo": "ic",
+      "fonte": "publicado",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "hr_hab_hi",
+      "valor": 1.3,
+      "tipo": "ic",
+      "fonte": "publicado",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "hr_tudo",
+      "valor": 14.54,
+      "tipo": "razao",
+      "fonte": "publicado",
+      "rotulo": "risco com os três juntos"
+    },
+    {
+      "nome": "hr_tudo_lo",
+      "valor": 8.09,
+      "tipo": "ic",
+      "fonte": "publicado",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "hr_tudo_hi",
+      "valor": 26.13,
+      "tipo": "ic",
+      "fonte": "publicado",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "hr_obes_protegido",
+      "valor": 8.44,
+      "tipo": "razao",
+      "fonte": "publicado",
+      "rotulo": "obesidade com genética baixa e bons hábitos"
+    },
+    {
+      "nome": "p_obes_gen",
+      "valor": 99.9,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "P(obesidade > genética)"
+    },
+    {
+      "nome": "p_sobre_gen",
+      "valor": 98.0675,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "P(sobrepeso > genética)"
+    },
+    {
+      "nome": "p_hab_gen",
+      "valor": 0.1,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "P(hábitos > genética)"
+    },
+    {
+      "nome": "razao_obes_gen",
+      "valor": 2.905,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "obesidade dividida por genética"
+    },
+    {
+      "nome": "razao_ic_lo",
+      "valor": 2.44198888734236,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "razao_ic_hi",
+      "valor": 3.46039687279578,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "sa_n",
+      "valor": 322014,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "britânicos sem diabetes no início"
+    },
+    {
+      "nome": "sa_casos",
+      "valor": 4379,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "casos novos no Reino Unido"
+    },
+    {
+      "nome": "sa_seguimento",
+      "valor": 6.2,
+      "tipo": "mediana",
+      "fonte": "publicado",
+      "rotulo": "anos de acompanhamento"
+    },
+    {
+      "nome": "sa_variantes",
+      "valor": 38,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "variantes no escore britânico"
+    },
+    {
+      "nome": "sa_hr_gen",
+      "valor": 1.91,
+      "tipo": "razao",
+      "fonte": "publicado",
+      "rotulo": "genética alta no Reino Unido"
+    },
+    {
+      "nome": "sa_hr_gen_lo",
+      "valor": 1.74,
+      "tipo": "ic",
+      "fonte": "publicado",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "sa_hr_gen_hi",
+      "valor": 2.1,
+      "tipo": "ic",
+      "fonte": "publicado",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "sa_hr_tudo",
+      "valor": 15.46,
+      "tipo": "razao",
+      "fonte": "publicado",
+      "rotulo": "estilo ruim e genética alta, Reino Unido"
+    },
+    {
+      "nome": "anos",
+      "valor": 10,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "horizonte da conta em anos"
+    },
+    {
+      "nome": "mil_pessoas",
+      "valor": 1000,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "base da conta"
+    },
+    {
+      "nome": "c_ideal_baixa",
+      "valor": 4.39033418172996,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "casos em mil, estilo ideal e genética baixa"
+    },
+    {
+      "nome": "c_ideal_alta",
+      "valor": 8.364818576901634,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "casos em mil, estilo ideal e genética alta"
+    },
+    {
+      "nome": "c_ruim_baixa",
+      "valor": 61.338167104742155,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "casos em mil, estilo ruim e genética baixa"
+    },
+    {
+      "nome": "c_ruim_alta",
+      "valor": 87.16487438377708,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "casos em mil, estilo ruim e genética alta"
+    },
+    {
+      "nome": "vezes_estilo",
+      "valor": 7.5357142857142865,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "estilo ruim/genética baixa contra ideal/genética alta"
+    },
+    {
+      "nome": "auc_base",
+      "valor": 71.81,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "AUC com IMC, idade e sexo"
+    },
+    {
+      "nome": "auc_genetica",
+      "valor": 72.85,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "AUC somando a genética"
+    },
+    {
+      "nome": "auc_habitos",
+      "valor": 72.05,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "AUC somando os hábitos"
+    },
+    {
+      "nome": "ganho_genetica",
+      "valor": 1.039999999999992,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "ganho de AUC com a genética"
+    },
+    {
+      "nome": "auc_sorte",
+      "valor": 50,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "AUC de um palpite ao acaso"
+    },
+    {
+      "nome": "auc_total",
+      "valor": 100,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "AUC de acerto total"
+    },
+    {
+      "nome": "n_sim",
+      "valor": 200000,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "sorteios da simulação"
+    }
+  ]
+}

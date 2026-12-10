@@ -1,5 +1,7 @@
 # FONTES USADAS - 365 PROBABILIDADES
-### Livro-caixa de fontes primárias dos dias #001 a #160 e reservas
+### Livro-caixa de fontes primárias dos dias #001 a #180 e reservas
+**Atualizado em 10/12/2026:** entrou o bloco **#161 a #180**, que fecha a pasta `modelos/dias-151-180/`, com as fontes de cada dia, o que foi conferido na validação diária, os alertas permanentes **67 a 76** e as pendências do bloco. Este bloco incorpora e substitui o arquivo de continuação `fontes_usadas_161_em_diante.md`, criado em 23/11 como ponte provisória; a partir daqui o livro-caixa volta a ser um arquivo só. Está no fim do arquivo ("BLOCO #161 A #180").
+
 **Atualizado em 12/11/2026:** entraram os dias #128 a #152, extraídos dos notebooks em `modelos/dias-121-150/` e `modelos/dias-151-180/`, e os dias #153 a #160, registrados a partir das conversas de montagem (ainda sem notebook no repositório). O bloco novo está no fim do arquivo ("BLOCO #128 A #160"). As reservas antigas do #160 (a palavra muda a resposta) e do #161 (idade relativa no Brasil) foram para a gaveta do banco como #918 e #919. O banco `banco/365.db` e as planilhas em `banco/csv/` receberam as mesmas entradas.
 
 **Atualizado em 03/10/2026:** entraram o #106 (que estava em aberto) e os dias #111 a #120, extraídos dos notebooks em `modelos/dias-091-120/`; alertas 61 a 66; pendências 31 a 38; calendário #111-#121. O #121 ainda não tem notebook no repositório. O banco `banco/365.db` recebeu as mesmas entradas no mesmo dia.
@@ -2668,6 +2670,8 @@ Herdados da triagem de 11/08/2026 e acumulados desde então. Nunca reabrir.
 
 ---
 
+> **Alertas 67 a 76:** estão no bloco #161 a #180, no fim deste arquivo. O alerta 72 está em `claude/camada_de_validacao.md`, no projeto do claude.ai.
+
 # PARTE 5 - ROTINA
 
 Ao fechar cada dia, antes do commit:
@@ -3140,3 +3144,620 @@ Cordas declaradas: #139.
 - Dias #128 a #152 entraram no banco com status `notebook_ok`, que é o que foi possível verificar. Atualizar para `publicado` conforme o dashboard.
 - As fontes dos dias #121 a #127 estão no banco; neste arquivo só aparecem no calendário do bloco #111 a #127.
 
+---
+
+# BLOCO #161 A #180 (registrado em 10/12/2026)
+
+Fecha o bloco `modelos/dias-151-180/`. Substitui e incorpora o arquivo de continuação
+`fontes_usadas_161_em_diante.md`, criado em 23/11 como ponte para não reescrever este
+arquivo a cada dia. A partir daqui, tudo volta a morar num lugar só.
+
+## Calendário #161 a #180
+
+| Dia | Data | Pergunta | Fonte central | ×0,80 |
+|---|---|---|---|---|
+| #161 | 21/11 | Conhecer menos a cidade do que um turista | Shu & Gneezy 2010 | não |
+| #162 | 22/11 | Pegar friagem e ficar resfriado | Lee & Yoon 2024 + SRAG | não |
+| #163 | 23/11 | A melhor ideia na melhor hora | Kühnel, Bledow & Kiefer 2022 | não |
+| #164 | 24/11 | "Proibir" e "não permitir" | Holleman et al. 2016 | não |
+| #165 | 25/11 | Mais de 11 minutos numa tarefa | Mark, González & Harris 2005 | não |
+| #166 | 26/11 | A média do grupo acertar mais | Galton 1907 + Navajas et al. 2018 | não |
+| #167 | 27/11 | Um estudo dizer "causa" | — (metacientífico) | não |
+| #168 | 28/11 | Falar demais de moral afastar | Candia, Atari, Kteily & Uzzi 2026 | não |
+| #169 | 29/11 | Um cheiro levar à infância | Willander & Larsson 2006 | não |
+| #170 | 30/11 | Aprender quando a IA faz por você | Wiles et al. 2026 | não |
+| #171 | 02/12 | Mudar o palpite por ver o dos outros | Lorenz et al. 2011 | não |
+| #172 | 02/12 | Descansar ser perder tempo | Tonietto et al. 2021 | **sim, parcial** |
+| #173 | 03/12 | O horário da prova mudar a nota | Gaggero & Tommasi 2023 | não |
+| #174 | 04/12 | A torrada cair com a manteiga para baixo | Matthews 1995 + Bacon et al. 2001 | não |
+| #175 | 05/12 | A gripe do GTA ser real | Dados próprios, Google Trends | sim |
+| #176 | 06/12 | A culpa ser de Mercúrio retrógrado | Qi, Wang & Zhang 2021 + Ibovespa | não |
+| #177 | 07/12 | O problema ser a quantidade de reuniões | Rogelberg et al. 2006 | não |
+| #178 | 08/12 | O pisca-pisca sair embolado | Raymer & Smith 2007 | não |
+| #179 | 09/12 | Fazer logo só para se livrar | Rosenbaum, Gong & Potts 2014 | não |
+| #180 | 10/12 | O peso contar mais que a genética | Schnurr et al. 2020 | não |
+
+Todos os vinte publicados nos quatro canais, com commit feito.
+
+## Fontes por dia
+
+### #161 · Conhecer menos a própria cidade do que um turista
+`dia-161-turista-na-propria-cidade.ipynb`. Cordas declaradas: #137, #107, #044.
+
+- **Shu, S. B. & Gneezy, A. (2010).** Procrastination of Enjoyable Experiences. *Journal of
+  Marketing Research* 47, 933-944. Lido no artigo completo. **Fonte única**, com quatro dos
+  cinco experimentos: Exp. 1, **199 pedestres** (Chicago 99, dos quais 44 moradores;
+  Londres 70, com 36 moradores; Dallas 30, com 29 moradores); Exp. 2, **51 ex-moradores**
+  de Chicago e 219 visitas datadas; Exp. 4, **64 universitários** com o vale e **80** no
+  grupo de previsão; Exp. 5, **240 universitários**. Papel: central.
+
+**×0,80:** não. Contagem de visitas e de vales usados, e médias de pontos visitados.
+Nenhum número é proporção de opinião autorrelatada. O número de pontos visitados é lembrado
+pelo entrevistado, e isso está nas limitações.
+
+**Número do dia:** 63 de 109 moradores, **58%**, IC de Jeffreys [48%; 67%]. **O intervalo
+inclui a metade**, e isso está declarado. A capa ("seis de cada dez") arredonda o ponto
+central, e o texto corrige.
+
+**Contas próprias declaradas:** IC da diferença de médias reconstruído a partir do teste t
+publicado; mesa de dez moradores em 200 mil sorteios, semente 42.
+
+**Divergência interna da fonte, registrada:** a tabela traz 3,0 pontos turísticos para quem
+mora há menos de um ano, e o teste t do mesmo artigo usa 3,1. O notebook reporta as duas.
+
+### #162 · Pegar friagem e ficar resfriado
+`dia-162-friagem-e-resfriado.ipynb` + `dia-162-srag-temperatura-semanal.csv`. Corda: #113.
+
+- **Lee, H. & Yoon, H. Y. (2024).** Impact of ambient temperature on respiratory disease.
+  *Respiratory Research* 25, 73. **1.616.644 atendimentos**, Seul, 2008 a 2017. Lido
+  completo. Papel: central.
+- **Ikäheimo, T. M. et al. (2016).** *Viruses* 8(9), 244. **892 recrutas** finlandeses, 147
+  casos confirmados por exame. Lido completo. Papel: apoio.
+- **Buijze, G. A. et al. (2016).** The effect of cold showering on health and work. *PLOS
+  ONE* 11(9), e0161749. **3.018 sorteados**, 2.426 analisados aos 90 dias. Lido completo.
+  Papel: contraste.
+- **Huang, D. et al. (2023).** *Journal of Allergy and Clinical Immunology* 151(2), 509-525.
+  Células e tecido do nariz. Lido completo. Papel: mecanismo.
+- **Johnson, C. & Eccles, R. (2005).** *Family Practice* 22(6), 608-613. **180 voluntários**
+  sorteados. **Lido no resumo.** Papel: apoio.
+- **Ministério da Saúde, OpenDataSUS, SRAG 2013-2018.** **201.799 registros** no país,
+  **30.698 internações** em São Paulo, Curitiba e Porto Alegre. Temperatura semanal da
+  **NASA POWER**. Baixado em 12/11/2026. Papel: camada brasileira, análise própria.
+
+**×0,80:** não. Registros de atendimento, exame de laboratório e experimentos com sorteio.
+
+**Assinatura:** regressão de quase-Poisson comparando cada semana com as outras do mesmo mês
+e ano, com a temperatura da própria semana e das três anteriores.
+
+**Costura texto contra gráfico, pega na validação:** 65% no gráfico contra 64% no texto.
+
+### #163 · A melhor ideia na melhor hora do dia
+`dia-163-ideia-na-melhor-hora.ipynb`
+
+- **Kühnel, J., Bledow, R. & Kiefer, M. (2022).** There is a time to be creative. *Academy
+  of Management Journal* 65(1), 218-247. **Três estudos, 817 funcionários** (260, 238, 319).
+  Lido no texto completo. Papel: central.
+- **Wieth, M. B. & Zacks, R. T. (2011).** *Thinking & Reasoning* 17(4), 387-401. **223
+  estudantes** analisados. Lido completo. Papel: contraponto.
+
+**×0,80:** não. O Estudo 1 usa teste corrigido por avaliadores cegos à hipótese.
+
+**Conferido:** 817 = 260 + 238 + 319; intermediários 59,5%; 3 das 6 comparações excluem o
+zero; o duelo dá 54,8 entre grupos e 56,7 pareado. **Terceira ocorrência do alerta 67.**
+
+**Duas versões do dia conviveram na pasta.** Os cinco órfãos foram apagados em 23/11.
+
+### #164 · "Proibir" e "não permitir" darem respostas diferentes
+`dia-164-proibir-e-nao-permitir.ipynb`
+
+- **Rugg, D. (1941).** Experiments in wording questions II. *Public Opinion Quarterly* 5(1),
+  91-92. **N não localizado.** Números conferidos em fonte secundária.
+- **Holleman, B. C. (1999).** *Journal of Quantitative Linguistics* 6(1), 29-40. **52
+  perguntas** desde 1940. Lido no resumo.
+- **Holleman, B., Kamoen, N., Krouwel, A., van de Pol, J. & de Vreese, C. (2016).** Positive
+  vs. negative. *PLOS ONE* 11(10), e0164184. **31.112 usuários**, Utrecht 2014. Lido
+  completo. Papel: central.
+- **Estudo norueguês (2015),** *International Journal of Drug Policy*, **2.182 adultos**.
+  Lido no resumo. **Autores não conferidos — pendência.**
+
+**Pegos na validação:** o "6,5 vezes" saiu numa escala errada, e "political sophistication"
+estava mal rotulado. Os dois corrigidos antes de o dia fechar.
+
+### #165 · Ficar mais de 11 minutos numa tarefa
+`dia-165-onze-minutos.ipynb`
+
+- **Mark, G., González, V. M. & Harris, J. (2005).** No task left behind? *CHI 2005*,
+  321-330. **24 profissionais**, ~25h42 cada, mais de 700 horas. Lido completo. Central.
+- **Mark, G., Iqbal, S. T., Czerwinski, M., Johns, P. & Sano, A. (2016).** *CHI 2016*,
+  1739-1744. **40 profissionais**, duas semanas. Lido no resumo.
+
+**Pegos na validação:** duas medianas chamadas de "em média", e a correção do erro de
+digitação "10 min. 72 sec." da fonte, que não estava declarada.
+
+### #166 · A média de um grupo acertar mais do que você
+`dia-166-sabedoria-das-multidoes.ipynb`
+
+- **Galton, F. (1907).** Vox populi. *Nature* 75, 450-451. **787 palpites**, Plymouth. Lido
+  no original, com a tabela de percentis. Central.
+- **Wallis, K. F. (2014).** *Statistical Science* 29(3), 420-424. Correção dos números a
+  partir das anotações de Galton. Lido no arXiv.
+- **Navajas, J., Niella, T., Garbulsky, G., Bahrami, B. & Sigman, M. (2018).** *Nature Human
+  Behaviour* 2(2), 126-132. **5.180 pessoas** em Buenos Aires. Lido no arXiv.
+
+**Pegos na validação:** o título não casava com a mediana, e faltava a média do erro zero.
+**Falso alarme registrado:** li "1202 lb" no PDF de baixa resolução; o PNG diz **1207**.
+
+### #167 · Um estudo dizer "causa" quando só viu as coisas juntas
+`dia-167-estudo-que-diz-mais.ipynb`
+
+**O notebook não tem bloco de Fontes.** É o único do bloco sem. Dia metacientífico, mas
+ainda assim deveria listar de onde vieram os exemplos. **Pendência aberta.**
+
+**Pego na validação:** uma equação impressa que não fechava.
+**Dois notebooks na pasta.** O duplicado (`...mais1.ipynb`, de 18/11) foi apagado em 05/12.
+
+### #168 · Falar demais de moral afastar quem te lê
+`dia-168-moral-que-cansa.ipynb` + `dados168/data/feature_files/`
+
+- **Candia, C., Atari, M., Kteily, N. & Uzzi, B. (2026).** Saturation of moral language
+  predicts lower content engagement on social media. *Nature Human Behaviour*. **1.621.147
+  posts** em 13 temas (530.104 Twitter, 1.048.653 Reddit, 42.390 8chan). Dados e código em
+  osf.io/wzymh. Central.
+- **Brady, W. J., Rathje, S., Globig, L. K. & Van Bavel, J. J. (2025).** *PNAS Nexus* 4(11).
+  Replicação com **849.266** posts e meta-análise de 27 estudos (**4.821.006**).
+- **Brady, W. J., Wills, J. A., Jost, J. T., Tucker, J. A. & Van Bavel, J. J. (2017).**
+  *PNAS* 114(28), 7313-7318. N = 563.312.
+
+**Nota de reprodutibilidade.** Os três CSVs de 480 MB não cabem no GitHub (limite de 100 MB
+por arquivo) e nunca foram versionados. O notebook diz de onde baixar. **O arquivo de origem
+`wzymh-osfstorage-archive.zip` (1,8 GB) está solto na pasta do bloco, fora do git.** Foi
+dele que a `dados168` foi recuperada em 05/12. Guardar fora do repositório.
+
+### #169 · Um cheiro levar de volta à infância
+`dia-169-cheiro-e-infancia.ipynb`
+
+- **Willander, J. & Larsson, M. (2006).** *Psychonomic Bulletin & Review* 13(2), 240-244.
+  N = 93, de 65 a 80 anos. Central.
+- **Willander, J. & Larsson, M. (2007).** *Memory & Cognition* 35(7), 1659-1663. N = 72.
+- **Chu, S. & Downes, J. J. (2000).** *Cognition* 75(2), B41-B50.
+- **Pinto, J. M., Wroblewski, K. E., Kern, D. W., Schumm, L. P. & McClintock, M. K. (2014).**
+  *PLOS ONE* 9(10), e107541. N = 3.005 (2.918 na análise), NSHAP.
+- **Doty, R. L. et al. (1984).** *Science* 226(4681), 1441-1443. N = 1.955.
+
+**Pego na validação:** o gráfico 1 saiu duplicado e o gráfico 2 ficou de fora do post.
+**Pendência:** não confirmado se a troca entrou antes do arquivamento das 23h29.
+
+### #170 · Aprender alguma coisa quando a IA faz por você
+`dia-170-ia-que-faz-por-voce.ipynb`
+
+- **Wiles, E., Krayer, L., Abbadi, M., Awasthi, U., Kennedy, R., Mishkin, P., Sack, D. &
+  Candelon, F. (2026).** *Nature Human Behaviour*. Ensaio sorteado, **487 consultores** do
+  BCG (260 com ChatGPT, 227 sem) e **44 cientistas de dados**. Pré-registrado em 13/03/2024.
+  Central.
+- **Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö. & Mariman, R. (2025).** *PNAS*
+  122(26), e2422633122. Quase **1.000 alunos** do 9º ao 11º, Turquia.
+- **Autor, D. et al. (2026).** Working paper MIT, AEARCTR-0015823. **133 advogados**, 91 até
+  o fim.
+- **Shen, J. H. & Tamkin, A. (2026).** *arXiv* **2601.20245**. **52 programadores**.
+
+**Falso alarme registrado:** li "2601.20243" no PDF; o PNG e o notebook dizem **20245**.
+
+### #171 · Mudar o palpite só porque viu o dos outros
+`dia-171-efeito-manada.ipynb`
+
+- **Lorenz, J., Rauhut, H., Schweitzer, F. & Helbing, D. (2011).** How social influence can
+  undermine the wisdom of crowd effect. *PNAS* 108(22), 9020-9025. **144 estudantes** da
+  ETH, 12 sessões de 12. Dados brutos no Dataset S1. Central.
+  *(Jan Lorenz, sociólogo, não é o Edward Lorenz do #056. Regra do nome completo.)*
+- **Muchnik, L., Aral, S. & Taylor, S. J. (2013).** *Science* 341(6146), 647-651. **101.281
+  comentários**, avaliações sorteadas durante cinco meses.
+
+**Falso alarme registrado:** calculei a média do grupo como geométrica. A definição dela,
+`media = np.log10(a.mean())`, é a média aritmética, que é o que os participantes viam na
+condição agregada. **A escolha dela estava certa e a minha errada.**
+
+**Divergência conhecida, fechada por decisão:** o **w**. O Substack diz 28%, o recálculo dá
+44,4%, e o insight diz "quase um terço". Com o w corrigido, o "10% em sete rodadas" vira
+~1,6%. **Ana decidiu em 09/12 que o dia fica como está.** Registrado como decisão.
+
+### #172 · Descansar ser perder tempo
+`dia-172-descansar-e-perder-tempo.ipynb`
+
+- **Tonietto, G. N., Malkoc, S. A., Reczek, R. W. & Norton, M. I. (2021).** Viewing leisure
+  as wasteful undermines enjoyment. *Journal of Experimental Social Psychology* 97, 104198.
+  Quatro estudos com **1.310 pessoas** e dois suplementares com 651 (EUA, França, Índia).
+  Estudos 2 e 3 pré-registrados. Dados em osf.io/v8frw. Central.
+- **Reinecke, L., Hartmann, T. & Eden, A. (2014).** *Journal of Communication* 64(4),
+  569-589. **471 pessoas**, Alemanha.
+
+**Pego na validação:** o ×0,80 foi aplicado só aos Estados Unidos e não aos outros países,
+numa comparação entre países. **Quarta ocorrência do alerta 69,** e a primeira em que a
+inconsistência distorce uma comparação publicada.
+
+### #173 · O horário da prova mudar a sua nota
+`dia-173-horario-da-prova.ipynb`
+
+- **Gaggero, A. & Tommasi, D. (2023).** Time of Day and High-Stake Cognitive Assessments.
+  *The Economic Journal* 133(652), 1407-1429. **503.358 provas de 51.555 alunos**, Reino
+  Unido, 2014-15 a 2018-19. Horários distribuídos por programa. Central.
+- **Pope, N. G. (2016).** *The Review of Economics and Statistics* 98(1), 1-11. Quase **2
+  milhões de alunos**, Los Angeles.
+- **Sievertsen, H. H., Gino, F. & Piovesan, M. (2016).** *PNAS* 113(10), 2621-2624. Todas as
+  escolas públicas da Dinamarca, 2009-10 a 2012-13.
+
+**Nota de coautoria, já no notebook:** Francesca Gino é coautora do estudo dinamarquês. O
+projeto não usa trabalhos dela sobre honestidade e ética, onde houve retratações. Este é
+sobre cansaço e notas, usa dados oficiais e não foi retratado. **Decisão registrada.**
+
+### #174 · A torrada cair com a manteiga para baixo
+`dia-174-torrada-manteiga.ipynb`
+
+- **Matthews, R. A. J. (1995).** Tumbling toast, Murphy's Law and the fundamental constants.
+  *European Journal of Physics* 16(4), 172-176. Modelo teórico. Ig Nobel de física de 1996.
+  Central.
+- **Bacon, M. E., Heald, G. & James, M. (2001).** A closer look at tumbling toast. *American
+  Journal of Physics* 69(1), 38-43. Placa de 10,2 cm, mesa de 76 cm.
+- **Experimento nas escolas britânicas (2001),** coordenado por Matthews: quase 10 mil
+  quedas, 62% com a manteiga para baixo. Divulgado no *Daily Telegraph*, **sem revisão por
+  pares.** Declarado.
+
+**Observação metodológica registrada:** na altura de calibração, os 61% do modelo são quase
+uma identidade geométrica, (0,8 + 2,4)/5,1 = 62,7%. A legenda "o experimento confirmou o que
+a física previa" exagera. As partes de fato preditivas são os 84% do cenário do empurrão e a
+curva por altura de mesa.
+
+**Pendência:** o `dia-174-numeros.json` nunca foi commitado.
+
+### #175 · A gripe do GTA ser real
+`dia-175-gripe-do-gta.ipynb` + `dados175/` (9 CSVs)
+
+**Dados próprios.** Google Trends, coletas de 23/11 e 27/11/2026, com **dois protocolos
+registrados antes de cada coleta**, guardados no projeto do claude.ai
+(`protocolo_dia175_gta6.md`, `protocolo_dia175_gta6_segunda_coleta.md`,
+`protocolo_dia175_gta6_protocolo2.md`, adendo e resultado).
+
+- **BambooHR (2026),** levantamento online de Method Research / RepData, campo de 9 a 20 de
+  outubro de 2026, **n = 1.530** adultos empregados em tempo integral nos EUA, 18%
+  planejavam tirar o dia. Lido na página de origem. ×0,80 aplicado.
+- **Enquete do IGN (2013),** quase **11 mil** leitores, 19% pretendiam faltar alegando
+  doença. Enquete autosselecionada, declarado no notebook. ×0,80 aplicado.
+
+**Conferido na validação, tudo exato:** 85 retrogradações de janela, 1.334 pregões (20,1%),
+Fisher exato de 0,4663 nos seis países originais, Teste 1 em 0,0216, Teste 2 em 0,4219 com
+média de d de +0,085 e 5 positivos contra 5 negativos, língua local em 0,6923, chances de
+topo por acaso de 27,4%, 38,1% e 55,1%.
+
+**Erro pego e corrigido no mesmo dia:** "34 vezes em relação ao início de novembro". O 34 é
+contra o patamar de setembro e outubro; contra o início de novembro são 21.
+
+**Achado não usado, vale para o futuro:** o IGN refez a mesma enquete em 2026, com mais de
+39 mil votantes, e **8,2%** disseram que iam avisar que estavam doentes, contra 19% em 2013.
+Vai na mesma direção do resultado nulo.
+
+**Decidido em 09/12:** o notebook publicado continua referenciando dois CSVs que se perderam
+(`US_callinsick_B_0625_0922`, `US_callinsick_C_0427_0725`), da camada exploratória. A
+`dados175` com os 9 arquivos essenciais foi commitada.
+
+### #176 · A culpa ser de Mercúrio retrógrado
+`dia-176-culpa-de-mercurio.ipynb` + `dados176/`
+
+- **Qi, Y., Wang, H. & Zhang, B.** *Long Live Hermes! Mercury Retrograde and Equity Prices*.
+  Working paper, versão de **agosto de 2021**. **48 países**, 1973 a 2019, **148
+  retrogradações**, coeficiente diário de **−5,370 pontos-base (t = −3,00)**, equivalente a
+  **2,52% a 3,33% ao ano** conforme o número de dias retrógrados do ano (47 a 62). Lido no
+  texto completo. Central.
+  **Os mesmos autores publicaram com outro título,** *Cultural Beliefs and Equity Prices:
+  Evidence from Astrological Belief in Mercury Retrograde* (SSRN 4074620), que consta como
+  artigo de 2026 do *Journal of Banking & Finance*. **Não foi possível ler a versão
+  publicada** (ScienceDirect e SSRN bloqueiam leitura automatizada), então não se confirmou
+  se os coeficientes mudaram. Declarado no notebook.
+  **A afirmação "46 dos 48 países" ficou fora do notebook** por não ser verificável: está no
+  apêndice de internet, inacessível.
+- **Murgea, A. (2016).** *Timisoara Journal of Economics and Business* 9(1), 49-61.
+  Volatilidade **menor**. Citação confirmada no RePEc.
+- **Mahendra, A., Mohanty, S. P. & Sudalaimuthu, S. (2021).** *Asia-Pacific Financial
+  Markets* 28(1), 3-17. DOI 10.1007/s10690-020-09310-8. Efeito **positivo**. Confirmada.
+- **Ibovespa**, fechamento diário de 03/01/2000 a 04/11/2026, **6.650 retornos**. O mesmo
+  arquivo do #153.
+- **Calendário de Mercúrio** por efeméride (PyEphem), código no próprio notebook.
+
+**Conferido na validação:** calendário reconstruído por efeméride independente, chegando às
+mesmas 85 retrogradações, 1.334 pregões retrógrados e 20,1%. Daí: −8,34 pb por pregão, −4,2%
+ao ano, 5 das 10 piores quedas em retrogradação contra 2 esperadas, altas em 50,7% e 51,9%,
+37 de 85 janelas negativas (43,5%, IC [33,4; 54,1]), base de 44,3% e P(culpa) de 44%.
+
+**Erro pego:** o placebo publicado dizia 5% e o notebook dizia 6,5%. O 5% era o placebo da
+**pós-sombra**, não o de Mercúrio. **Ver alerta 74.**
+
+**Reconstrução registrada:** o `mercurio_retrogrado.csv` original se perdeu em 05/12 e foi
+regerado pelo mesmo código de efeméride. As 85 retrogradações saem idênticas; as colunas de
+sombra podem variar um ou dois dias. O notebook declara isso.
+
+### #177 · O problema ser a quantidade de reuniões
+`dia-177-quantidade-de-reunioes.ipynb` + `dia-177-numeros.json`
+
+- **Rogelberg, S. G., Leach, D. J., Warr, P. B. & Burnfield, J. L. (2006).** "Not Another
+  Meeting!" Are Meeting Time Demands Related to Employee Well-Being? *Journal of Applied
+  Psychology* 91(1), 83-96. **Estudo 1: N = 676** (69% EUA, 31% Reino Unido); **Estudo 2:
+  N = 304** (80% EUA, 12% Reino Unido, 8% Austrália); total 980, todos com 35 horas semanais
+  ou mais. Médias do Estudo 1: **5,60 h** e **4,20 reuniões** por semana. r(número,
+  satisfação) = **.03**; r(nota das reuniões, satisfação) = **.45**. **Nota da tabela:
+  N = 621–626**; os IC do dia usam o limite inferior, 621, escolha conservadora. Faixa da
+  nota nos dois estudos: **.25 a .54**. Lido no texto completo. Central.
+  **Inconsistência do próprio artigo, registrada:** a nota da Tabela 6 (Estudo 2) diz
+  N = 455–479 para a maioria das variáveis, mais que as 304 recrutadas. Só o número de
+  reuniões (N = 300–304) fecha. O artigo não explica. **Quem reusar precisa saber.**
+- **Luong, A. & Rogelberg, S. G. (2005).** Meetings and More Meetings. *Group Dynamics:
+  Theory, Research, and Practice* 9(1), 58-67. **37 funcionários** de universidade, 5 dias
+  cada, **185 dias de diário**, **3,00 reuniões por dia**. Lido no texto completo.
+
+**Conferido na validação, exato:** a conversão 50 + 100·arcsen(r)/π (probabilidade de
+quadrante de uma normal bivariada) dá 50,96 [48,45; 53,46], 64,86 [62,58; 67,06] e 63,80
+[53,54; 72,73], que são os 51, 65 e 64 publicados. E 15/4,2 = 3,571.
+
+**Dois pontos de precisão:**
+1. O "15 por semana" é extrapolação própria (3/dia × 5 dias). O artigo só reporta por dia.
+   Declarado como conta própria no json, mas apresentado como fato no texto.
+2. **O r = 0,42 é correlação entre pessoas, não dentro da pessoa.** A análise principal é
+   hierárquica, com coeficiente de 0,088 no nível do dia. O 0,42 vem das médias de 5 dias
+   dos 37 participantes. **Quarta ocorrência do alerta 67.**
+
+### #178 · O pisca-pisca sair embolado da caixa
+`dia-178-fio-que-embola.ipynb` + `dia-178-numeros.json`
+
+- **Raymer, D. M. & Smith, D. E. (2007).** Spontaneous knotting of an agitated string.
+  *PNAS* 104(42), 16432-16437. **3.415 tentativas**, caixas cúbicas de **0,1, 0,15 e 0,3 m**,
+  rotação de **1 volta/s por 10 s**, **200 testes por célula da Tabela 1**. Nenhum nó abaixo
+  de **0,46 m**; patamar de **50%** entre 1,5 e 6 m. Barbante de 3 m: **26%** (0,1 m),
+  **50%** (0,15 m), **55%** (0,3 m). **Os fios de rigidez diferente só foram testados na
+  caixa de 0,15 m:** rígido 3 m = 20%, flexível 3 m = 65%, flexível 4,6 m = 85% (a Tabela 1
+  traz travessão nas colunas de 0,1 e 0,3 m). Com 30 s: 26→30, 50→**74**, 55→63. Ig Nobel de
+  Física de 2008. Lido na cópia dos autores (des.physics.ucsd.edu). Central.
+- **Hickford, J., Jones, R., Courrech du Pont, S. & Eggers, J. (2006).** Knotting probability
+  of a shaken ball-chain. *Physical Review E* 74, artigo 052101, novembro de 2006. Citação
+  confirmada no portal de Bristol, e o resumo confirma os **12 g**. **Os números de 38
+  contas, patamar de ~26%, 30 segundos e 80 repetições não estão no resumo e o texto
+  completo está atrás do paywall da APS.** Raymer & Smith citam o trabalho sem dar números.
+  **Ana confirmou em 08/12 que leu o artigo completo**, e é daí que vêm esses valores.
+  Registrado para não levantar a bandeira de novo.
+
+**Conferido na validação, exato:** 52/200 dá IC de Jeffreys [20,30; 32,39] e 110/200 dá
+[48,07; 61,78]; diferença de 29 pontos; três Natais em 48,8%, 90,9% e 99,7%; 38 contas
+= 15,6 cm.
+
+**Observação registrada e decidida:** o gráfico dos três Natais junta caixas diferentes. O
+barbante padrão entra com 55% (caixa de 0,3 m) e os outros dois com 20% e 85% (caixa de
+0,15 m). No piso comum de 0,15 m o padrão daria 50% e os três Natais dariam 87,5% em vez de
+91%. **Ana decidiu em 08/12 manter como está**, por recorte do argumento. Ver alerta 75.
+
+### #179 · Fazer logo só para se livrar
+`dia-179-fazer-logo.ipynb` + `dia-179-numeros.json`
+
+- **Rosenbaum, D. A., Gong, L. & Potts, C. A. (2014).** Pre-Crastination. *Psychological
+  Science* 25(7), 1487-1496. **Nove experimentos, 257 universitários** (27, 27, 27, 27, 35,
+  35, 27, 28, 24). Alvos a **16 pés (4,88 m)**; plataformas a 2, 4, 6 e 8 pés. Carga máxima
+  de **7 lb (3,18 kg)**. Correlações: **.75, .66, .85, .04, −.25, .85, .80, .81** nos
+  experimentos 1 a 8; o nono é dividido por lado (.62 e .08) e **por isso não tem um r único
+  comparável** — é por isso que o texto diz nove e o gráfico mostra oito, e os dois estão
+  certos. Experimento 9: **22 de 23** preferiram o balde leve (o 23º empatou). Lido no texto
+  completo. Central.
+- **Fournier, L. R., Coder, E., Kogan, C., Raghunath, N., Taddese, E. & Rosenbaum, D. A.
+  (2019).** Which task will we choose first? Precrastination and cognitive load in task
+  ordering. *Attention, Perception, & Psychophysics* 81, 489-503. Experimento 1: **98
+  analisados** (49 com carga de memória e 49 sem, de 103 recrutados), **12 tentativas**,
+  **40 de 49** e **36 de 49** sempre com o balde de perto; interação memória × distância com
+  **p = .029**. Experimento 2: **64 analisados** (32 e 32, de 70 recrutados); sempre o copo
+  de perto em 12 (sem carga) e 6 (com carga); o contrário em 14 e 10. Lido no texto completo.
+  Central.
+
+**Conferido na validação, exato:** 76/98 = 77,55% com IC [68,57; 84,94]; 18/64 = 28,13% com
+[18,25; 39,93]; P(com memória > sem) = 83,35%; queda de 49,43 pontos; posterior preditiva
+beta-binomial com média 7,73 e P(≥7) = 81,7%, e as sete barras do gráfico uma a uma.
+
+**Ponto registrado:** **76, 18 e 24 são somas, não números do artigo.** O artigo reporta 40
+e 36, 12 e 6, 14 e 10, separadamente. As somas estão certas e foram declaradas como conta
+própria no json, mas quem for conferir o 76 no artigo não o encontra.
+
+### #180 · O peso contar mais do que a genética no diabetes
+`dia-180-peso-e-genetica-no-diabetes.ipynb` + `dia-180-numeros.json`
+
+- **Schnurr, T. M. et al. (2020).** Obesity, unfavourable lifestyle and genetic risk of
+  type 2 diabetes: a case-cohort study. *Diabetologia* 63(7). Coorte dinamarquesa Diet,
+  Cancer and Health, **57.053 pessoas**, **4.729 casos** novos, subcoorte sorteada de
+  **5.402**, seguimento mediano de **14,7 anos**, escore genético com **193 variantes**,
+  escore de hábitos com fumo, álcool, atividade física e dieta. Razões de risco: obesidade
+  **5,81 [5,16; 6,55]**, sobrepeso **2,37 [2,15; 2,62]**, genética alta **2,00 [1,76; 2,27]**,
+  genética intermediária **1,49 [1,34; 1,66]**, hábitos ruins **1,18 [1,06; 1,30]**, os três
+  juntos **14,5 [8,09; 26,13]**. **Sem interação** entre o escore genético e o IMC (p = 0,35)
+  nem entre genética e hábitos (p = 0,72). Central.
+  **O artigo não pôde ser aberto:** Springer, Copenhague e Aarhus recusam leitura
+  automatizada. **Todos os números acima foram corroborados pela cobertura do AJMC**, que os
+  lista um a um com os intervalos idênticos. É corroboração secundária, não verificação
+  primária. **Dois números ficam só na leitura da Ana: o 8,44 exato** (a cobertura diz
+  apenas "mais de 8 vezes") **e a faixa de 50 a 65 anos.**
+- **Said, M. A., Verweij, N. & van der Harst, P. (2018).** Associations of Combined Genetic
+  and Lifestyle Risks With Incident Cardiovascular Disease and Diabetes in the UK Biobank
+  Study. *JAMA Cardiology* 3(8), 693-702. **322.014 britânicos** sem diabetes no início,
+  **4.379 casos**, seguimento mediano de **6,2 anos**, escore com **38 variantes**, genética
+  alta **1,91 [1,74; 2,10]**, estilo ruim com genética alta **15,46**.
+  **Verificação parcial:** a ficha do American College of Cardiology confirma o **15,46** e
+  confirma que **o escore de estilo de vida deste estudo inclui o índice de massa corporal**
+  (fumo, IMC, atividade física e dieta). **O 1,91, os 322.014 e a tabela de nove células não
+  foram confirmados.** JAMA, PMC e o portal de Groningen recusaram.
+
+**Conferido na validação, exato:** cada razão de risco reconstruída como lognormal a partir
+do IC publicado volta aos mesmos intervalos. P(obesidade > genética alta) = 100,00%,
+P(sobrepeso > genética alta) = 98,07%, razão de 2,905 com IC [2,442; 3,460], ganho de AUC de
+1,04 ponto.
+
+**Boa prática registrada:** a legenda "Neste estudo o estilo de vida inclui o peso". Sem ela,
+o mapa britânico pareceria separar peso de hábitos como o estudo dinamarquês separa, e não
+separa. Uma linha de legenda é o que impede duas fontes de se misturarem em silêncio.
+
+## Reusos e sobrenomes repetidos neste bloco
+
+**Reusos de fonte (declarados):**
+- **Rogelberg, S. G.** assina as duas fontes do #177 (2006 como primeiro autor, 2005 como
+  segundo com Luong).
+- **Rosenbaum, D. A.** assina as duas fontes do #179 (2014 como primeiro autor, 2019 como
+  último com Fournier).
+- **Brady, W. J.** assina duas fontes do #168 (2017 e 2025).
+- **Willander & Larsson** assinam duas fontes do #169 (2006 e 2007).
+- **Mark, G.** assina as duas fontes do #165 (2005 e 2016).
+- **Holleman, B.** assina duas fontes do #164 (1999 e 2016).
+- **Matthews, R. A. J.** assina o modelo de 1995 e coordena o experimento escolar de 2001,
+  as duas fontes centrais do #174.
+- **Ibovespa diário (`dados153/ibovespa_diario.csv`):** #153 e #176, o mesmo arquivo.
+
+**Homônimos (não são reuso):**
+- **Jan Lorenz** (#171, sociólogo) não é **Edward Lorenz** (#056, meteorologia do caos).
+- **Clara Wilson** (#155) não é **Timothy D. Wilson** (#029).
+- **David Rosenbaum** (#179) não tem relação com os Rosen de outros blocos.
+
+**Autores com histórico a declarar:**
+- **Francesca Gino** é coautora de Sievertsen, Gino & Piovesan 2016, apoio no #173. O
+  projeto não usa trabalhos dela sobre honestidade e ética, onde houve retratações. Este
+  estudo não foi retratado. Decisão registrada no notebook.
+
+## Alertas permanentes 67 a 76
+
+Continuam a numeração da Parte 4. O alerta 72 está em `claude/camada_de_validacao.md`, no
+projeto do claude.ai, e trata da camada de validação independente criada em 27/11.
+
+**67. CLES pareado não é CLES entre grupos, e a estatística tem de casar com o desenho.**
+Para grupos independentes, Φ(d/√2). Para desenho dentro do sujeito, Φ(d_z). A fórmula tem de
+corresponder ao desenho, e quando as duas leituras são plausíveis, **as duas aparecem, com a
+distância declarada**. **Quatro ocorrências: #119** (Tamaki), **#152** (Hébert-Losier),
+**#163** (Kühnel, 54,8 contra 56,7) e **#177** (um r entre pessoas, de médias de 5 dias,
+usado para sustentar uma frase sobre variação dentro do dia). **Item de checklist.**
+
+**68. Costura texto contra gráfico é o erro mais frequente do projeto.** Sete ocorrências no
+bloco #137 a #163 e mais duas neste: **#176** (o gráfico publicado usava janelas de 14 dias
+e o notebook calculava sombras, até o código ser reescrito para casar) e **#178** (o gráfico
+junta caixas de tamanhos diferentes sem dizer). A rotina da Parte 5 já pede conferir cada
+frase do Substack contra o output. **Falta conferir também cada número impresso dentro dos
+PNGs,** que não passa pelo console e por isso escapa.
+
+**69. A direção do ×0,80 para autorrelato de crença, atitude e experiência.** O prompt-mestre
+reserva o fator a "proporções de survey populacional autorrelatado". A regra foi escrita
+pensando em comportamento relatado, onde a pessoa exagera o que é bem visto. Em **crença**
+(#140), **experiência** (#144), **discriminação vivida** (#160) e **#172**, o viés plausível
+anda na direção oposta: a pessoa **subdeclara**. **Proposta de emenda:** quando a proporção
+é de crença, atitude ou experiência vivida, e não de comportamento socialmente avaliado, o
+fator **não** se aplica por padrão, e a nota metodológica declara a direção do viés esperado
+em vez de corrigir a magnitude. **Quatro ocorrências. Não emendado — decisão da Ana.**
+
+**70. `git add` nominal, nunca glob.** Cinco colisões de glob no bloco anterior (#141, #142,
+#151, #152, #163). Listar cada arquivo por nome. Uma pasta de dados inteira pode entrar por
+caminho explícito, que não é glob. **Falha nova de outro tipo, em 07/12:** dois `git add`
+separados se somaram antes do commit, e os arquivos do #177 entraram num commit chamado
+"Dia #175 — dados do Google Trends". **Rodar `git status --short --cached` antes de todo
+commit.** Não há commit nomeando o #177 no histórico, e fica assim, porque reescrever
+histórico publicado num repositório de evidência é pior que uma mensagem trocada.
+
+**71. Antes do commit, olhar a data de modificação dos arquivos do dia, nos dois sentidos.**
+O sentido conhecido: dois notebooks do mesmo dia convivendo na pasta (#163; e o #167, cujo
+duplicado foi apagado em 05/12). **O sentido novo, do #176:** o notebook estava **mais novo**
+que os PNGs, sinal de que o código mudou depois de os gráficos serem gerados, e o notebook
+que iria para o GitHub produzia números diferentes dos publicados. **Notebook mais velho que
+os PNGs é seguro; mais novo é bandeira vermelha.**
+
+**73. Número que só existe no Substack não tem conferência nenhuma.** O `conferir_dia.py`
+compara o texto contra o `numeros.json`, então só pega o que foi declarado. Um número de
+contexto, que não vem do modelo, passa livre. Foi o caso do **"34 vezes" do #175**,
+verdadeiro contra o patamar de setembro e outubro e falso contra o início de novembro, que
+nenhuma das três ferramentas pegaria, porque o dia não tinha `.md` nem `numeros.json`.
+**Regra:** todo número que entra no Substack e não está no notebook precisa de uma linha no
+`numeros.json` dizendo de onde veio e contra o quê é calculado.
+**Corolário sobre falsos alarmes:** três vezes neste bloco a validação levantou bandeira por
+ler errado um PDF de baixa resolução (#166, #170) ou por reimplementar uma definição
+diferente da do notebook (#171). **Antes de publicar um flag, conferir no PNG em tamanho
+cheio ou no código, nunca no PDF.**
+
+**74. Monte Carlo com poucas repetições move o número publicado.** No **#176**, o placebo
+pulou de 6,5% para 5,3% porque uma análise não relacionada foi removida, e isso mudou
+quantos números aleatórios o laço consumia a cada volta. Com 1.000 sorteios o erro padrão
+daquele número é de ±0,7 ponto, e do segundo é de ±1,1. Rodando com 100 mil, o valor
+verdadeiro é **5,0% e 13,7%**. **Regra:** um valor-p de Monte Carlo publicado com uma casa
+precisa de sorteios suficientes para o erro de simulação ficar abaixo de meia casa. Mil não
+basta; cem mil custa segundos. **Vale em dobro quando o número é comparado ao limiar de 5%.**
+
+**75. Um gráfico que junta condições diferentes precisa dizer qual é qual.** No **#178**, as
+três curvas vêm de duas caixas diferentes, porque o artigo só testou os fios de rigidez
+variada na caixa média. O gráfico não diz, e com o piso comum o número final mudaria de 91%
+para 88%. Decidido manter, mas a regra fica: quando as séries de um gráfico não compartilham
+a mesma condição experimental, ou se iguala a condição, ou a legenda declara.
+
+**76. Dado não commitado é dado perdido.** Em 05/12 sumiram do disco **todas as subpastas de
+`modelos/dias-151-180`**, mais o `ESTADO_ATUAL.md` e quatro `.md` do bloco #131-#150. Não
+estavam na Lixeira e não foi limpeza intencional: levou pastas de dias ainda em preparação.
+O que estava no git voltou em um comando (`dados153`, `dados154`, `dados155` e os cinco
+arquivos soltos). O que não estava só voltou por acidente: a `dados168` porque o zip de
+origem ficou esquecido ao lado, a `dados175` porque nove arquivos tinham sido copiados
+naquela manhã, a `dados176` porque o calendário é regerável pelo código do próprio notebook.
+**A `dados171`, a `dados172`, as 21 séries exploratórias da `dados175` e as pastas
+`slides_dia164` a `slides_dia175` não voltaram.**
+**Regra:** a pasta de dados entra no commit do próprio dia, junto com o notebook, sempre que
+couber no GitHub. O que não couber (os 480 MB do #168) vira uma linha no notebook dizendo de
+onde baixar, **e o arquivo de origem vai para fora do repositório, em lugar seguro.**
+
+## Pendências abertas ao fechar o bloco
+
+**Decisão da Ana, aguardando:**
+1. **A emenda do ×0,80** para crença, atitude e experiência (alerta 69). Quatro ocorrências.
+   É a única que muda os próximos dias, não só um dia passado.
+
+**Fechadas por decisão, registradas como decisão e não como esquecimento:**
+2. **O w do #171** (28% publicado contra 44,4% recalculado). Decidido em 09/12.
+3. **O #175** fica com o notebook que referencia dois CSVs perdidos. A `dados175` foi
+   commitada em 09/12.
+4. **O gráfico 4 do #178** fica juntando duas caixas. Decidido em 08/12.
+
+**Técnicas:**
+5. **#167 não tem bloco de Fontes** no notebook. É o único do bloco.
+6. **#169:** não confirmado se a troca do gráfico duplicado entrou antes do arquivamento.
+7. **#164:** os autores do estudo norueguês de 2015 nunca foram conferidos.
+8. **Os `numeros.json` dos dias #168 a #174** nunca foram commitados. São sete arquivos, e
+   são a evidência de que a camada de validação rodou naqueles dias.
+9. **#151:** o notebook ainda cita a tese de Mills (2023); a versão publicada é **Mills, R.,
+   Cubitt, R. & Starmer, C. (2026),** *Journal of Consumer Research*, ucag026. Correção de
+   uma linha. **Aberta desde 23/11.**
+10. **#156:** a camada de recuperação de fim de semana usa **2 horas** num lugar e **3** em
+    outro, e o gráfico 1 depende de qual é o certo. Conferir contra Depner et al. 2019,
+    *Current Biology* 29(6). **Aberta desde 23/11.**
+11. **ESTADO_ATUAL.md** e os quatro `.md` de Substack dos dias #131, #134, #135 e #150
+    seguem apagados do disco e rastreados no git, esperando a decisão entre restaurar e
+    commitar a remoção. Pela regra de que `.md` de Substack não sobe, a decisão para os
+    quatro é commitar a remoção.
+
+**Do dashboard, auditado em 08/12:**
+12. **Quatro linhas sem `</tr>`**, nos dias #009, #019, #020 e #027. O navegador fecha
+    sozinho, mas um leitor automático funde as linhas e a série de 177 dias aparece com
+    quatro buracos. É o defeito mais perigoso para uma candidatura que vende
+    consecutividade.
+13. **O dia #002** tem o critério C8 como `pending-c` mas o selo diz VALID, e ele tem
+    arquivamento no Wayback. A célula é que ficou para trás.
+
+## Estado da pasta ao fechar o bloco, 10/12/2026
+
+`modelos/dias-151-180/` está completa com os 30 dias. Subpastas presentes: `dados153`,
+`dados154`, `dados155`, `dados168`, `dados175`, `dados176`, e as pastas de slides de #176 a
+#180.
+
+**Solto na pasta, fora do git:** `wzymh-osfstorage-archive.zip`, 1,8 GB, origem da
+`dados168`. **Mover para fora do repositório, em lugar seguro.**
+
+**Momento de limpeza.** O bloco fechou, então vale a varredura de sempre, em duas etapas:
+primeiro `git ls-files` sobre a lista de exclusão, para saber o que é recuperável; depois
+separar dia publicado de dia em preparação. Agora todos os 30 estão publicados. Candidatos:
+as pastas `slides_dia176` a `slides_dia180` e os `.md` de Substack do bloco. **Antes de
+apagar qualquer coisa, reler o alerta 76.**
+
+**Regra de `.gitignore` proposta e não aplicada:** `*-substack.md`, para que nenhum rascunho
+entre num commit por descuido. Não desrastreia os quatro `.md` já versionados.
+
+**O bloco seguinte é `modelos/dias-181-210/`, que já existe.**
+
+---
+
+*365 Probabilidades — livro-caixa de fontes, #001 a #180. Consolidado em 25/09/2026, atualizado em 03/10, 12/11 e 10/12/2026.*

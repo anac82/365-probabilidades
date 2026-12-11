@@ -1,0 +1,166 @@
+{
+  "dia": 181,
+  "numeros": [
+    {
+      "nome": "idade_menino",
+      "valor": 12.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "meninos de 12 anos"
+    },
+    {
+      "nome": "n_meninos",
+      "valor": 103.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "meninos acompanhados em Edinburgh"
+    },
+    {
+      "nome": "pico_ini",
+      "valor": 13.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pico entre 13 e 14 anos"
+    },
+    {
+      "nome": "pico_fim",
+      "valor": 14.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pico entre 13 e 14 anos"
+    },
+    {
+      "nome": "n_roenneberg",
+      "valor": 25000.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "cerca de 25 mil pessoas"
+    },
+    {
+      "nome": "pico_sono_h",
+      "valor": 20.9,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "sono mais tarde até 20,9 anos (homens)"
+    },
+    {
+      "nome": "pico_sono_m",
+      "valor": 19.5,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "sono mais tarde até 19,5 anos (mulheres)"
+    },
+    {
+      "nome": "n_maes_parede",
+      "valor": 77.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "mães no teste da parede"
+    },
+    {
+      "nome": "subestimativa",
+      "valor": 7.5,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "caçula marcado em média abaixo"
+    },
+    {
+      "nome": "n_maes_quest",
+      "valor": 747.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "mães no questionário"
+    },
+    {
+      "nome": "p_salto",
+      "valor": 70.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "sentiram o salto de tamanho"
+    },
+    {
+      "nome": "n_sim",
+      "valor": 200000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "meninos simulados"
+    },
+    {
+      "nome": "p50",
+      "valor": 2.008283957974042,
+      "tipo": "mediana",
+      "fonte": "conta propria",
+      "rotulo": "crescimento mediano em 3,5 meses"
+    },
+    {
+      "nome": "p5",
+      "valor": 1.362328927428461,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "limite inferior do intervalo de 90%"
+    },
+    {
+      "nome": "p95",
+      "valor": 2.7833015289360197,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "limite superior do intervalo de 90%"
+    },
+    {
+      "nome": "ritmo_crianca",
+      "valor": 1.4583333333333333,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "cm no ritmo de criança"
+    },
+    {
+      "nome": "cobertura",
+      "valor": 90.0,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "intervalo de 90% dos meninos"
+    },
+    {
+      "nome": "acima_ritmo",
+      "valor": 50.0,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "limiar de 50% acima do ritmo"
+    },
+    {
+      "nome": "p_50_acima",
+      "valor": 38.3625,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "crescem 50% acima do ritmo"
+    },
+    {
+      "nome": "p50_6",
+      "valor": 3.5194211870803738,
+      "tipo": "mediana",
+      "fonte": "conta propria",
+      "rotulo": "crescimento mediano em 6 meses"
+    },
+    {
+      "nome": "p_limiar_6",
+      "valor": 70.71549999999999,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "crescem 3 cm ou mais em 6 meses"
+    },
+    {
+      "nome": "fracao_cresc",
+      "valor": 21.121413357557632,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "parte da diferença que vem do crescimento"
+    },
+    {
+      "nome": "fracao_olhar",
+      "valor": 78.87858664244236,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "parte que viria do olhar"
+    }
+  ]
+}

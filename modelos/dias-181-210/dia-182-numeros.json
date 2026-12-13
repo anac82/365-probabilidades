@@ -1,0 +1,138 @@
+{
+  "dia": 182,
+  "numeros": [
+    {
+      "nome": "dia_vespera",
+      "valor": 13.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "noite de 13 para 14"
+    },
+    {
+      "nome": "dia_pico",
+      "valor": 14.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pico em 14 de dezembro"
+    },
+    {
+      "nome": "zhr",
+      "valor": 150.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "meteoros por hora na manchete (IMO)"
+    },
+    {
+      "nome": "zhr_ams",
+      "valor": 120.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "previsão de Greenwich"
+    },
+    {
+      "nome": "p_lua",
+      "valor": 20.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "Lua iluminada"
+    },
+    {
+      "nome": "alt_sp",
+      "valor": 33.45,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "altura máxima do radiante em SP"
+    },
+    {
+      "nome": "alt_for",
+      "valor": 53.28,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "altura máxima em Fortaleza"
+    },
+    {
+      "nome": "alt_mia",
+      "valor": 82.76,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "altura máxima em Miami"
+    },
+    {
+      "nome": "alt_mia_piso",
+      "valor": 80.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "Miami passa de 80 graus"
+    },
+    {
+      "nome": "dia_ponte",
+      "valor": 100.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Dia #100"
+    },
+    {
+      "nome": "hr_escuro",
+      "valor": 58.21231600856222,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "meteoros/hora em céu escuro, SP"
+    },
+    {
+      "nome": "hr_bairro",
+      "valor": 22.389352310985466,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "meteoros/hora em bairro afastado, SP"
+    },
+    {
+      "nome": "hr_cidade",
+      "valor": 5.340494945225698,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "meteoros/hora na cidade grande, SP"
+    },
+    {
+      "nome": "p10_bairro",
+      "valor": 97.60445331089194,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "ver ao menos um em 10 min, bairro"
+    },
+    {
+      "nome": "p10_cidade",
+      "valor": 58.93781212011944,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "ver ao menos um em 10 min, cidade"
+    },
+    {
+      "nome": "n_noites",
+      "valor": 100000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "noites simuladas"
+    },
+    {
+      "nome": "min_obs",
+      "valor": 30.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "meia hora de observação"
+    },
+    {
+      "nome": "media_30",
+      "valor": 11.18896,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "média de meteoros em 30 min"
+    },
+    {
+      "nome": "p_5mais",
+      "valor": 98.678,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "viram 5 ou mais"
+    }
+  ]
+}

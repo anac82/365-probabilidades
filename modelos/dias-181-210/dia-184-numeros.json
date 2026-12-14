@@ -1,0 +1,292 @@
+{
+  "dia": 184,
+  "numeros": [
+    {
+      "nome": "n_estudos",
+      "valor": 11.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "onze estudos"
+    },
+    {
+      "nome": "n_lab",
+      "valor": 146.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "universitários nos estudos 1 a 6"
+    },
+    {
+      "nome": "min_ini",
+      "valor": 6.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "de 6 minutos"
+    },
+    {
+      "nome": "min_fim",
+      "valor": 15.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "a 15 minutos"
+    },
+    {
+      "nome": "p_nao_gostou",
+      "valor": 49.3,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "não gostou"
+    },
+    {
+      "nome": "p_dificil",
+      "valor": 57.49999999999999,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "difícil concentrar"
+    },
+    {
+      "nome": "p_vagou",
+      "valor": 89.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "mente vagou"
+    },
+    {
+      "nome": "m_pensar",
+      "valor": 3.2,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota para só pensar"
+    },
+    {
+      "nome": "m_fazer",
+      "valor": 6.87,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota para fazer algo"
+    },
+    {
+      "nome": "escala_max",
+      "valor": 9.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "escala de 1 a 9"
+    },
+    {
+      "nome": "homens_choque",
+      "valor": 12.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "homens que apertaram"
+    },
+    {
+      "nome": "homens_n",
+      "valor": 18.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "homens no estudo"
+    },
+    {
+      "nome": "mulheres_choque",
+      "valor": 6.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "mulheres que apertaram"
+    },
+    {
+      "nome": "mulheres_n",
+      "valor": 24.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "mulheres no estudo"
+    },
+    {
+      "nome": "max_choques",
+      "valor": 190.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "um homem apertou 190 vezes"
+    },
+    {
+      "nome": "n_buttrick",
+      "valor": 2557.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas em 2019"
+    },
+    {
+      "nome": "locais",
+      "valor": 12.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "lugares"
+    },
+    {
+      "nome": "paises",
+      "valor": 11.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "países"
+    },
+    {
+      "nome": "p_h",
+      "valor": 65.0,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "homens, estimativa"
+    },
+    {
+      "nome": "p_h_lo",
+      "valor": 43.4498431153849,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "homens, IC inferior"
+    },
+    {
+      "nome": "p_h_hi",
+      "valor": 83.71141278449004,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "homens, IC superior"
+    },
+    {
+      "nome": "p_m",
+      "valor": 26.923076923076923,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "mulheres, estimativa"
+    },
+    {
+      "nome": "p_m_lo",
+      "valor": 12.071668850406663,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "mulheres, IC inferior"
+    },
+    {
+      "nome": "p_m_hi",
+      "valor": 45.12880178166864,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "mulheres, IC superior"
+    },
+    {
+      "nome": "p_h_maior",
+      "valor": 99.6125,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "homens apertam mais (passa de 99%)"
+    },
+    {
+      "nome": "S",
+      "valor": 200000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "salas simuladas"
+    },
+    {
+      "nome": "p_pessoa",
+      "valor": 45.970130757284096,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "pessoa sorteada aperta"
+    },
+    {
+      "nome": "mediana_sala",
+      "valor": 5.0,
+      "tipo": "mediana",
+      "fonte": "conta propria",
+      "rotulo": "cinco das dez"
+    },
+    {
+      "nome": "p_ninguem",
+      "valor": 0.262,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "ninguém aperta"
+    },
+    {
+      "nome": "dia_ponte",
+      "valor": 13.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Dia #013"
+    },
+    {
+      "nome": "apertaram_fox",
+      "valor": 18.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "apertaram (Fox)"
+    },
+    {
+      "nome": "curiosidade",
+      "valor": 14.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "citaram curiosidade"
+    },
+    {
+      "nome": "tedio",
+      "valor": 4.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "citaram tédio"
+    },
+    {
+      "nome": "p_nunca",
+      "valor": 56.99999999999999,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "nunca se deram choque"
+    },
+    {
+      "nome": "p_tedio",
+      "valor": 25.0,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "tédio entre quem apertou"
+    },
+    {
+      "nome": "p_fuga",
+      "valor": 11.491840877996628,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "choque para fugir dos pensamentos"
+    },
+    {
+      "nome": "p_fuga_lo",
+      "valor": 3.9678677187797495,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior, fuga"
+    },
+    {
+      "nome": "p_fuga_hi",
+      "valor": 22.169656534757152,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior, fuga"
+    },
+    {
+      "nome": "fuga_sala",
+      "valor": 1.0,
+      "tipo": "mediana",
+      "fonte": "conta propria",
+      "rotulo": "por tédio numa sala de dez"
+    },
+    {
+      "nome": "p_um_fuga",
+      "valor": 67.174,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "ao menos um por tédio na sala"
+    },
+    {
+      "nome": "prazer_fox",
+      "valor": 5.21,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "prazer médio de só pensar"
+    }
+  ]
+}

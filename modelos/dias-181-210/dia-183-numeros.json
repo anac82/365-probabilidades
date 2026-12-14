@@ -1,0 +1,285 @@
+{
+  "dia": 183,
+  "numeros": [
+    {
+      "nome": "n_suls",
+      "valor": 138.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "universitários no estudo de Suls"
+    },
+    {
+      "nome": "p_exerc",
+      "valor": 68.10000000000001,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "se exercitavam (68 de cada 100)"
+    },
+    {
+      "nome": "est_exerc",
+      "valor": 53.4,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "estimativa de quem se exercita (53)"
+    },
+    {
+      "nome": "erro_exerc",
+      "valor": -14.7,
+      "tipo": "diferenca",
+      "fonte": "publicado",
+      "rotulo": "erro em pontos"
+    },
+    {
+      "nome": "n_itens",
+      "valor": 12.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "hábitos no estudo"
+    },
+    {
+      "nome": "n_sub",
+      "valor": 7.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "hábitos com subestimação"
+    },
+    {
+      "nome": "n_contra",
+      "valor": 5.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "hábitos no sentido contrário"
+    },
+    {
+      "nome": "n_monin",
+      "valor": 415.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "alunos em Monin & Norton"
+    },
+    {
+      "nome": "banho_dia2",
+      "valor": 33.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "tomaram banho com a proibição"
+    },
+    {
+      "nome": "est_dia2",
+      "valor": 47.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "estimativa com a proibição"
+    },
+    {
+      "nome": "banho_dia5",
+      "valor": 84.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "tomaram banho depois"
+    },
+    {
+      "nome": "est_dia5",
+      "valor": 72.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "estimativa depois"
+    },
+    {
+      "nome": "n_github",
+      "valor": 433138.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "desenvolvedores no GitHub"
+    },
+    {
+      "nome": "p100_2016",
+      "valor": 4.3999999999999995,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "passam de 100 dias"
+    },
+    {
+      "nome": "p100_2017",
+      "valor": 2.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "passam de 100 dias sem o contador"
+    },
+    {
+      "nome": "corte",
+      "valor": 14.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "duas semanas (14 dias)"
+    },
+    {
+      "nome": "media_2016",
+      "valor": 26.0,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "duração média observada"
+    },
+    {
+      "nome": "dia_hoje",
+      "valor": 183.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "dia 183"
+    },
+    {
+      "nome": "dias_antes",
+      "valor": 182.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "dias antes e depois"
+    },
+    {
+      "nome": "const_183",
+      "valor": 0.22387241145755193,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "ritmo constante, chegam ao 183"
+    },
+    {
+      "nome": "const_1em",
+      "valor": 446.682998360255,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "uma em N, ritmo constante"
+    },
+    {
+      "nome": "pot_183",
+      "valor": 1.6621314800002545,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "resistência crescente, chegam ao 183"
+    },
+    {
+      "nome": "pot_1em",
+      "valor": 60.16371219922066,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "uma em N, resistência crescente"
+    },
+    {
+      "nome": "media_const",
+      "valor": 42.03566394810291,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "média prevista pelo ritmo constante"
+    },
+    {
+      "nome": "p_zero_99",
+      "valor": 15.894270919978748,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "quem cumpre 99% chega ao 183"
+    },
+    {
+      "nome": "p_uma_duas",
+      "valor": 56.38647075682708,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "falha uma ou duas vezes"
+    },
+    {
+      "nome": "falhas_esperadas",
+      "valor": 1.8300000000000016,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "falhas esperadas em 183 dias"
+    },
+    {
+      "nome": "um_em",
+      "valor": 264.51350812339945,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "uma falha a cada N dias para 50%"
+    },
+    {
+      "nome": "p_95",
+      "valor": 11928.346113561298,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "quem cumpre 95%: 1 em N"
+    },
+    {
+      "nome": "notebooks_repo",
+      "valor": 182.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "notebooks no repositório"
+    },
+    {
+      "nome": "graficos_repo",
+      "valor": 664.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "gráficos"
+    },
+    {
+      "nome": "linhas_codigo",
+      "valor": 34430.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "linhas de código (cerca de 34 mil)"
+    },
+    {
+      "nome": "fontes_total",
+      "valor": 465.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "fontes registradas"
+    },
+    {
+      "nome": "ano_fonte_min",
+      "valor": 1875.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "fonte mais antiga"
+    },
+    {
+      "nome": "dias_sorteio",
+      "valor": 105.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "notebooks com simulação"
+    },
+    {
+      "nome": "dias_beta",
+      "valor": 75.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "notebooks com Beta"
+    },
+    {
+      "nome": "dias_x080",
+      "valor": 41.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "dias com o fator"
+    },
+    {
+      "nome": "dias_com_registro_x080",
+      "valor": 170.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "dias com registro do fator"
+    },
+    {
+      "nome": "dias_x080_inicio",
+      "valor": 29.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "fator nos primeiros 37 dias"
+    },
+    {
+      "nome": "janela_inicio",
+      "valor": 37.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "primeiros 37 dias"
+    }
+  ]
+}

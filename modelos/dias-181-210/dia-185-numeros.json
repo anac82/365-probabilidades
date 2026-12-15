@@ -1,0 +1,124 @@
+{
+  "dia": 185,
+  "numeros": [
+    {
+      "nome": "mito_kg",
+      "valor": 2.27,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "o mito, 2,27 kg"
+    },
+    {
+      "nome": "mito_2",
+      "valor": 2.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "2 quilos"
+    },
+    {
+      "nome": "n_yan",
+      "valor": 195.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "adultos pesados"
+    },
+    {
+      "nome": "idade_min",
+      "valor": 19.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "idade mínima"
+    },
+    {
+      "nome": "idade_max",
+      "valor": 82.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "idade máxima"
+    },
+    {
+      "nome": "ganho",
+      "valor": 0.37,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "ganho médio nas festas"
+    },
+    {
+      "nome": "percebido",
+      "valor": 1.57,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "ganho percebido"
+    },
+    {
+      "nome": "vezes",
+      "valor": 4.243243243243244,
+      "tipo": "razao",
+      "fonte": "publicado",
+      "rotulo": "quatro vezes"
+    },
+    {
+      "nome": "p_mito",
+      "valor": 10.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "menos de 10% passaram dos 2 quilos"
+    },
+    {
+      "nome": "p_mito_normal",
+      "valor": 10.564977366685536,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "teto pela normal"
+    },
+    {
+      "nome": "p_super",
+      "valor": 73.42435836181745,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "acharam que engordaram mais"
+    },
+    {
+      "nome": "n_seg",
+      "valor": 165.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "seguimento de um ano"
+    },
+    {
+      "nome": "parte_festas",
+      "valor": 51.61290322580645,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "metade do ganho do ano"
+    },
+    {
+      "nome": "n_turicchi",
+      "valor": 1062.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "participantes no Natal europeu"
+    },
+    {
+      "nome": "pct_natal",
+      "valor": 1.35,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "aumento no Natal"
+    },
+    {
+      "nome": "peso_ref",
+      "valor": 70.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "pessoa de referência"
+    },
+    {
+      "nome": "kg_turicchi",
+      "valor": 0.945,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "perto de 1 quilo"
+    }
+  ]
+}

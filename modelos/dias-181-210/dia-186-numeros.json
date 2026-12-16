@@ -1,0 +1,278 @@
+{
+  "dia": 186,
+  "numeros": [
+    {
+      "nome": "n_publicacoes",
+      "valor": 59.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "publicações na meta-análise"
+    },
+    {
+      "nome": "k",
+      "valor": 21.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "estudos de retomada"
+    },
+    {
+      "nome": "n_total",
+      "valor": 3184.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "participantes somados"
+    },
+    {
+      "nome": "ano_min",
+      "valor": 1928.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "ano do primeiro estudo"
+    },
+    {
+      "nome": "ano_max",
+      "valor": 2020.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "ano do estudo mais recente"
+    },
+    {
+      "nome": "ponderada",
+      "valor": 67.00336055276382,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "pessoas que voltaram à tarefa interrompida"
+    },
+    {
+      "nome": "acima_acaso",
+      "valor": 17.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "estudos acima de 50%"
+    },
+    {
+      "nome": "taxa_min",
+      "valor": 35.54,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "menor taxa entre os estudos"
+    },
+    {
+      "nome": "taxa_max",
+      "valor": 100.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "maior taxa entre os estudos"
+    },
+    {
+      "nome": "acaso",
+      "valor": 50.0,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "acaso"
+    },
+    {
+      "nome": "re_central",
+      "valor": 67.22055125826033,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "média por efeitos aleatórios"
+    },
+    {
+      "nome": "re_ic_inf",
+      "valor": 60.958429021399056,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95%, limite inferior"
+    },
+    {
+      "nome": "re_ic_sup",
+      "valor": 72.92438142797273,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95%, limite superior"
+    },
+    {
+      "nome": "pred_inf",
+      "valor": 38.15238404746827,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "predição 95%, limite inferior"
+    },
+    {
+      "nome": "pred_sup",
+      "valor": 87.2075955419083,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "predição 95%, limite superior"
+    },
+    {
+      "nome": "I2",
+      "valor": 90.04283500455702,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "heterogeneidade"
+    },
+    {
+      "nome": "p_novo_acima",
+      "valor": 88.668,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "estudo novo acima do acaso"
+    },
+    {
+      "nome": "razao_memoria",
+      "valor": 0.99,
+      "tipo": "razao",
+      "fonte": "publicado",
+      "rotulo": "memória, interrompidas sobre concluídas"
+    },
+    {
+      "nome": "k_razao",
+      "valor": 38.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "publicações na razão de memória"
+    },
+    {
+      "nome": "pct_memoria",
+      "valor": 49.43,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "das lembradas, eram interrompidas"
+    },
+    {
+      "nome": "k_pct",
+      "valor": 14.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "publicações na proporção de memória"
+    },
+    {
+      "nome": "n_tarefas",
+      "valor": 10.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "pessoas na simulação"
+    },
+    {
+      "nome": "dez_media",
+      "valor": 6.59596,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "voltam à tarefa, em dez pessoas"
+    },
+    {
+      "nome": "p_metade",
+      "valor": 85.35549999999999,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "cinco ou mais voltarem"
+    },
+    {
+      "nome": "p_todas",
+      "valor": 4.633,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "as dez voltarem"
+    },
+    {
+      "nome": "rho_entre",
+      "valor": 0.382,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "correlação entre pessoas"
+    },
+    {
+      "nome": "rho_dentro",
+      "valor": 0.247,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "correlação dentro da pessoa"
+    },
+    {
+      "nome": "n_entre",
+      "valor": 2473.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas, comparação entre pessoas"
+    },
+    {
+      "nome": "k_entre",
+      "valor": 17.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "amostras, entre pessoas"
+    },
+    {
+      "nome": "n_dentro",
+      "valor": 12129.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "N no nível dentro da pessoa"
+    },
+    {
+      "nome": "k_dentro",
+      "valor": 14.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "amostras, dentro da pessoa"
+    },
+    {
+      "nome": "conc_entre",
+      "valor": 62.476456889465744,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "concordância entre pessoas"
+    },
+    {
+      "nome": "conc_dentro",
+      "valor": 57.94447687530619,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "concordância dentro da pessoa"
+    },
+    {
+      "nome": "mark_mesmo_dia",
+      "valor": 77.2,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "retomadas no mesmo dia, Dia #165"
+    },
+    {
+      "nome": "razao_part",
+      "valor": 1.13,
+      "tipo": "razao",
+      "fonte": "publicado",
+      "rotulo": "razão por participante, memória"
+    },
+    {
+      "nome": "dz_memoria",
+      "valor": 0.15,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "efeito dz, memória"
+    },
+    {
+      "nome": "espera_s",
+      "valor": 60.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "segundos de espera, Birk 2020"
+    },
+    {
+      "nome": "espera_min",
+      "valor": 20.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "minutos de espera, Malerstein 1969"
+    },
+    {
+      "nome": "dia_ponte",
+      "valor": 165.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "número do dia citado como ponte"
+    }
+  ]
+}

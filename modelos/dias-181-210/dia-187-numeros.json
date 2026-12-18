@@ -1,0 +1,257 @@
+{
+  "dia": 187,
+  "numeros": [
+    {
+      "nome": "dia_ponte",
+      "valor": 25.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "Dia #025, ponte"
+    },
+    {
+      "nome": "usd_menor",
+      "valor": 5.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "dólares, valor menor"
+    },
+    {
+      "nome": "usd_maior",
+      "valor": 20.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "dólares, valor maior"
+    },
+    {
+      "nome": "usd_kim",
+      "valor": 10.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "dólares na replicação de 2022"
+    },
+    {
+      "nome": "n_orig",
+      "valor": 46.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "estudantes no experimento de 2008"
+    },
+    {
+      "nome": "n_prev",
+      "valor": 109.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "estudantes na previsão"
+    },
+    {
+      "nome": "p_prev_si",
+      "valor": 63.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "apostaram em gastar consigo"
+    },
+    {
+      "nome": "escolheu_si",
+      "valor": 69.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "contagem reconstruída"
+    },
+    {
+      "nome": "prev_ic_inf",
+      "valor": 54.00185855563553,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% inferior"
+    },
+    {
+      "nome": "prev_ic_sup",
+      "valor": 71.90765177627509,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% superior"
+    },
+    {
+      "nome": "n_aknin1",
+      "valor": 712.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "estudantes, compra de verdade"
+    },
+    {
+      "nome": "n_aknin2",
+      "valor": 1950.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "adultos, lembrança sem diferença"
+    },
+    {
+      "nome": "n_aknin3",
+      "valor": 5199.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "adultos, lembrança com efeito pequeno"
+    },
+    {
+      "nome": "n_kim",
+      "valor": 133.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas na replicação de 2022"
+    },
+    {
+      "nome": "paises_pos",
+      "valor": 120.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "países com relação positiva"
+    },
+    {
+      "nome": "paises_total",
+      "valor": 136.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "países na pesquisa"
+    },
+    {
+      "nome": "k_curry",
+      "valor": 27.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "experimentos de gentileza"
+    },
+    {
+      "nome": "n_curry",
+      "valor": 4045.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas nos experimentos de gentileza"
+    },
+    {
+      "nome": "k_hui",
+      "valor": 201.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "estudos sobre ajudar"
+    },
+    {
+      "nome": "n_hui",
+      "valor": 198213.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas nos estudos sobre ajudar"
+    },
+    {
+      "nome": "n_kasser",
+      "valor": 117.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "adultos no estudo do Natal"
+    },
+    {
+      "nome": "cem",
+      "valor": 100.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "comparações"
+    },
+    {
+      "nome": "c_orig",
+      "valor": 65.85821539503736,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "em 100, estudo de 2008"
+    },
+    {
+      "nome": "c_kim_original",
+      "valor": 48.21557857458513,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "em 100, Kim análise original"
+    },
+    {
+      "nome": "c_kim_direta",
+      "valor": 61.044618573686925,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "em 100, Kim pergunta direta"
+    },
+    {
+      "nome": "c_curry",
+      "valor": 57.84735165314279,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "em 100, gentileza"
+    },
+    {
+      "nome": "c_hui",
+      "valor": 57.35506784372366,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "em 100, ajudar"
+    },
+    {
+      "nome": "c_real",
+      "valor": 55.623145800914244,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "em 100, efeito pequeno"
+    },
+    {
+      "nome": "d_real",
+      "valor": 0.2,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "efeito real da simulação"
+    },
+    {
+      "nome": "d_orig",
+      "valor": 0.5778429189878425,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "efeito do estudo de 2008"
+    },
+    {
+      "nome": "estudos",
+      "valor": 20000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "estudos simulados"
+    },
+    {
+      "nome": "n_grupo",
+      "valor": 23.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "pessoas por grupo"
+    },
+    {
+      "nome": "poder",
+      "valor": 9.565,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "estudos que dão resultado significativo"
+    },
+    {
+      "nome": "inflacao",
+      "valor": 3.718373231001289,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "vezes maior do que o real"
+    },
+    {
+      "nome": "d_vencedores",
+      "valor": 0.7436746462002578,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "efeito médio dos que deram certo"
+    },
+    {
+      "nome": "poder_kim",
+      "valor": 10.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "poder do original estimado por Kim, menos de 10%"
+    }
+  ]
+}

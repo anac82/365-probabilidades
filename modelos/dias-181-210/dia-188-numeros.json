@@ -1,0 +1,250 @@
+{
+  "dia": 188,
+  "numeros": [
+    {
+      "nome": "raios_ano_mi",
+      "valor": 77.8,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "milhões de raios por ano no Brasil"
+    },
+    {
+      "nome": "area_br",
+      "valor": 8510418.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "área do Brasil em km²"
+    },
+    {
+      "nome": "raios_ano",
+      "valor": 77800000.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "raios por ano no Brasil"
+    },
+    {
+      "nome": "dens_br",
+      "valor": 9.141736633852767,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "raios por km² por ano, média do Brasil"
+    },
+    {
+      "nome": "dens_sp",
+      "valor": 13.26,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "raios por km² por ano, São Paulo"
+    },
+    {
+      "nome": "cristo_ano",
+      "valor": 6.0,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "raios por ano no Cristo Redentor"
+    },
+    {
+      "nome": "empire_ano",
+      "valor": 23.0,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "raios por ano no Empire State"
+    },
+    {
+      "nome": "vk_raios",
+      "valor": 386.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "raios filmados"
+    },
+    {
+      "nome": "vk_multiplos",
+      "valor": 136.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "raios com dois ou mais pontos"
+    },
+    {
+      "nome": "vk_pontos",
+      "valor": 558.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pontos de contato"
+    },
+    {
+      "nome": "p_multiplo",
+      "valor": 35.233160621761655,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "raios com dois ou mais pontos"
+    },
+    {
+      "nome": "mult_ic_inf",
+      "valor": 30.59207165963798,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% inferior"
+    },
+    {
+      "nome": "mult_ic_sup",
+      "valor": 40.094764084557035,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% superior"
+    },
+    {
+      "nome": "pontos_por_raio",
+      "valor": 1.4455958549222798,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "pontos de contato por raio"
+    },
+    {
+      "nome": "prazo",
+      "valor": 50.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "prazo em anos"
+    },
+    {
+      "nome": "vida",
+      "valor": 80.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "uma vida em anos"
+    },
+    {
+      "nome": "casa_m2",
+      "valor": 250.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "terreno de casa em m²"
+    },
+    {
+      "nome": "quart_lado",
+      "valor": 100.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "lado do quarteirão em metros"
+    },
+    {
+      "nome": "casa_espera",
+      "valor": 437.5536246786632,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "anos entre raios no terreno"
+    },
+    {
+      "nome": "quart_espera",
+      "valor": 10.93884061696658,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "anos entre raios no quarteirão"
+    },
+    {
+      "nome": "casa_um",
+      "valor": 10.79844447411309,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "terreno, ao menos um em 50 anos"
+    },
+    {
+      "nome": "casa_dois",
+      "valor": 0.6052303747674361,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "terreno, dois ou mais em 50 anos"
+    },
+    {
+      "nome": "casa_dois_vida",
+      "valor": 1.4810094882189344,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "terreno, dois ou mais em 80 anos"
+    },
+    {
+      "nome": "quart_dois",
+      "valor": 94.23472529778743,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "quarteirão, dois ou mais em 50 anos"
+    },
+    {
+      "nome": "quart_dois_ano",
+      "valor": 0.39324263929118586,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "quarteirão, dois ou mais em um ano"
+    },
+    {
+      "nome": "quart_m",
+      "valor": 4.570868316926384,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "raios esperados no quarteirão em 50 anos"
+    },
+    {
+      "nome": "quart_sp",
+      "valor": 98.99271556536637,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "quarteirão em São Paulo, 50 anos"
+    },
+    {
+      "nome": "bairro_ano",
+      "valor": 9.141736633852767,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "raios por ano num bairro de 1 km²"
+    },
+    {
+      "nome": "sim_quart",
+      "valor": 94.14799999999998,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "simulação, quarteirões com dois ou mais"
+    },
+    {
+      "nome": "ex_n",
+      "valor": 446.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "raios no bairro de exemplo"
+    },
+    {
+      "nome": "ex_dois",
+      "valor": 92.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "quarteirões atingidos duas vezes no exemplo"
+    },
+    {
+      "nome": "n_quart",
+      "valor": 100.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "quarteirões no bairro"
+    },
+    {
+      "nome": "outro_depois",
+      "valor": 59.915227557573935,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "outro raio no quarteirão em 10 anos"
+    },
+    {
+      "nome": "cristo_dois",
+      "valor": 98.26487347633355,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "Cristo, dois ou mais num ano"
+    },
+    {
+      "nome": "cristo_zero",
+      "valor": 0.24787521766663584,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "Cristo, nenhum raio num ano"
+    }
+  ]
+}

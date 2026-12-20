@@ -1,0 +1,313 @@
+{
+  "dia": 189,
+  "numeros": [
+    {
+      "nome": "n_cartas",
+      "valor": 52.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "cartas no baralho"
+    },
+    {
+      "nome": "m_famoso",
+      "valor": 7.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "a sétima embaralhada"
+    },
+    {
+      "nome": "dist_1a4",
+      "valor": 1.0,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "distância nas quatro primeiras embaralhadas"
+    },
+    {
+      "nome": "dist_5",
+      "valor": 0.924,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "distância na quinta embaralhada"
+    },
+    {
+      "nome": "dist_6",
+      "valor": 0.614,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "distância na sexta embaralhada"
+    },
+    {
+      "nome": "dist_7",
+      "valor": 0.334,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "distância na sétima embaralhada"
+    },
+    {
+      "nome": "dist_8",
+      "valor": 0.167,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "distância na oitava embaralhada"
+    },
+    {
+      "nome": "dist_9",
+      "valor": 0.085,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "distância na nona embaralhada"
+    },
+    {
+      "nome": "dist_10",
+      "valor": 0.043,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "distância na décima embaralhada"
+    },
+    {
+      "nome": "n_valores_tabela",
+      "valor": 10.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "valores na tabela do artigo"
+    },
+    {
+      "nome": "corte_assint",
+      "valor": 8.550659577211638,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "(3/2) log2 de 52"
+    },
+    {
+      "nome": "mist_4",
+      "valor": 4.6656862540128685e-05,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "igual a um perfeito, quarta embaralhada"
+    },
+    {
+      "nome": "mist_5",
+      "valor": 7.626707060370553,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "igual a um perfeito, quinta embaralhada"
+    },
+    {
+      "nome": "mist_6",
+      "valor": 38.64504034343717,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "igual a um perfeito, sexta embaralhada"
+    },
+    {
+      "nome": "mist_7",
+      "valor": 66.59390005318484,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "igual a um perfeito, sétima embaralhada"
+    },
+    {
+      "nome": "mist_8",
+      "valor": 83.28413580730427,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "igual a um perfeito, oitava embaralhada"
+    },
+    {
+      "nome": "mist_9",
+      "valor": 91.45798065909382,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "igual a um perfeito, nona embaralhada"
+    },
+    {
+      "nome": "mist_10",
+      "valor": 95.7054451078965,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "igual a um perfeito, décima embaralhada"
+    },
+    {
+      "nome": "mist_12",
+      "valor": 98.924510650433,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "igual a um perfeito, décima segunda embaralhada"
+    },
+    {
+      "nome": "palpite_4",
+      "valor": 99.99997667156873,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "acerto do melhor palpite, quatro embaralhadas"
+    },
+    {
+      "nome": "palpite_7",
+      "valor": 66.70304997340757,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "acerto do melhor palpite, sete embaralhadas"
+    },
+    {
+      "nome": "palpite_10",
+      "valor": 52.14727744605175,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "acerto do melhor palpite, dez embaralhadas"
+    },
+    {
+      "nome": "palpite_sim",
+      "valor": 66.44,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "acerto do palpite na simulação"
+    },
+    {
+      "nome": "palp_ic_inf",
+      "valor": 65.976076291582,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% inferior do palpite"
+    },
+    {
+      "nome": "palp_ic_sup",
+      "valor": 66.90154468645892,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% superior do palpite"
+    },
+    {
+      "nome": "corte_r",
+      "valor": 25.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "corte do palpite em sequências crescentes"
+    },
+    {
+      "nome": "garantido_7",
+      "valor": 0.0005442724547082996,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "critério exigente, sétima embaralhada"
+    },
+    {
+      "nome": "garantido_11",
+      "valor": 52.050419229803325,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "critério exigente, décima primeira embaralhada"
+    },
+    {
+      "nome": "garantido_12",
+      "valor": 72.24581078315964,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "critério exigente, décima segunda embaralhada"
+    },
+    {
+      "nome": "m_garantido",
+      "valor": 11.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "embaralhada em que o critério exigente passa da metade"
+    },
+    {
+      "nome": "n_sim",
+      "valor": 20000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "baralhos simulados"
+    },
+    {
+      "nome": "faixa",
+      "valor": 90.0,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "faixa central do gráfico"
+    },
+    {
+      "nome": "teto_1",
+      "valor": 2.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "teto de sequências após uma embaralhada"
+    },
+    {
+      "nome": "teto_2",
+      "valor": 4.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "teto de sequências após duas embaralhadas"
+    },
+    {
+      "nome": "teto_3",
+      "valor": 8.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "teto de sequências após três embaralhadas"
+    },
+    {
+      "nome": "teto_4",
+      "valor": 16.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "teto de sequências após quatro embaralhadas"
+    },
+    {
+      "nome": "seq_3",
+      "valor": 7.9499,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "sequências crescentes após três embaralhadas, simulação"
+    },
+    {
+      "nome": "seq_7",
+      "valor": 24.72915,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "sequências crescentes após sete embaralhadas, simulação"
+    },
+    {
+      "nome": "seq_perfeito",
+      "valor": 26.5,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "sequências crescentes num baralho perfeito"
+    },
+    {
+      "nome": "viz_inicio",
+      "valor": 51.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "pares de vizinhas no baralho em ordem"
+    },
+    {
+      "nome": "viz_1",
+      "valor": 25.47595,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "pares de vizinhas após uma embaralhada"
+    },
+    {
+      "nome": "viz_3",
+      "valor": 6.4009,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "pares de vizinhas após três embaralhadas"
+    },
+    {
+      "nome": "viz_7",
+      "valor": 1.19455,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "pares de vizinhas após sete embaralhadas"
+    },
+    {
+      "nome": "viz_perfeito",
+      "valor": 0.9784,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "pares de vizinhas num baralho perfeito"
+    }
+  ]
+}

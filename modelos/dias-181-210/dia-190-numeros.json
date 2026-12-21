@@ -1,0 +1,250 @@
+{
+  "dia": 190,
+  "numeros": [
+    {
+      "nome": "n_video",
+      "valor": 120.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "alunos que viram o vídeo"
+    },
+    {
+      "nome": "p_achou",
+      "valor": 70.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "acharam a outra faixa mais rápida"
+    },
+    {
+      "nome": "x_achou",
+      "valor": 84.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "alunos que acharam, contagem reconstruída"
+    },
+    {
+      "nome": "achou_ic_inf",
+      "valor": 61.39858628207674,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% inferior"
+    },
+    {
+      "nome": "achou_ic_sup",
+      "valor": 77.64981266529041,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% superior"
+    },
+    {
+      "nome": "p_trocaria",
+      "valor": 65.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "trocariam de faixa"
+    },
+    {
+      "nome": "n_quest",
+      "valor": 110.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "alunos no questionário"
+    },
+    {
+      "nome": "p_cre_igual",
+      "valor": 74.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "esperam tempos iguais"
+    },
+    {
+      "nome": "seg_sofre_pub",
+      "valor": 43.0,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "segundos sendo ultrapassado, artigo"
+    },
+    {
+      "nome": "seg_passa_pub",
+      "valor": 33.0,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "segundos ultrapassando, artigo"
+    },
+    {
+      "nome": "carros_pub",
+      "valor": 46.0,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "carros passados e que passaram, artigo"
+    },
+    {
+      "nome": "ep_outra",
+      "valor": 1.5786576576319515,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "erro de simulação, pontos"
+    },
+    {
+      "nome": "empate",
+      "valor": 50.0,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "empate por simetria"
+    },
+    {
+      "nome": "p_sim_pub",
+      "valor": 70.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "simulações do artigo com menos tempo ultrapassando"
+    },
+    {
+      "nome": "p_realista",
+      "valor": 86.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "acharam o vídeo realista"
+    },
+    {
+      "nome": "video_min",
+      "valor": 4.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "minutos de vídeo"
+    },
+    {
+      "nome": "vel_media_pub",
+      "valor": 18.0,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "km/h na simulação do artigo"
+    },
+    {
+      "nome": "alvo",
+      "valor": 100.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "velocidade desejada, km/h"
+    },
+    {
+      "nome": "viagens",
+      "valor": 1000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "viagens simuladas"
+    },
+    {
+      "nome": "minutos",
+      "valor": 10.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "minutos por viagem"
+    },
+    {
+      "nome": "seg_sofre",
+      "valor": 77.032,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "segundos sendo ultrapassado"
+    },
+    {
+      "nome": "seg_passa",
+      "valor": 69.075,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "segundos ultrapassando"
+    },
+    {
+      "nome": "carros_sofre",
+      "valor": 77.331,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "carros que passaram por mim"
+    },
+    {
+      "nome": "carros_passa",
+      "valor": 77.59,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "carros por que passei"
+    },
+    {
+      "nome": "razao_seg",
+      "valor": 1.1151936301121967,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "razão dos segundos"
+    },
+    {
+      "nome": "razao_pub",
+      "valor": 1.303030303030303,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "razão dos segundos no artigo"
+    },
+    {
+      "nome": "parte_sofre",
+      "valor": 52.72300437350709,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "parte do tempo sendo ultrapassado"
+    },
+    {
+      "nome": "parte_sofre_pub",
+      "valor": 56.57894736842105,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "parte do tempo sendo ultrapassado, artigo"
+    },
+    {
+      "nome": "p_mais_sofre",
+      "valor": 66.9,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "viagens com mais tempo sendo ultrapassado"
+    },
+    {
+      "nome": "p_outra_ganhou",
+      "valor": 52.800000000000004,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "viagens em que a outra faixa andou mais"
+    },
+    {
+      "nome": "vel_media",
+      "valor": 29.243109602614993,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "km/h na simulação própria"
+    },
+    {
+      "nome": "v_lenta",
+      "valor": 20.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "faixa lenta, km/h"
+    },
+    {
+      "nome": "v_rapida",
+      "valor": 40.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "faixa rápida, km/h"
+    },
+    {
+      "nome": "parte_lenta",
+      "valor": 69.35483870967742,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "motoristas na faixa lenta"
+    },
+    {
+      "nome": "carro_m",
+      "valor": 4.5,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "comprimento do carro em metros"
+    }
+  ]
+}

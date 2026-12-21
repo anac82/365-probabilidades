@@ -1,0 +1,236 @@
+{
+  "dia": 191,
+  "numeros": [
+    {
+      "nome": "n_comp",
+      "valor": 32.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas nos grupos de comparação"
+    },
+    {
+      "nome": "provas",
+      "valor": 20.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "provas por bloco"
+    },
+    {
+      "nome": "provas_rotulo",
+      "valor": 40.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "provas com rótulo por pessoa"
+    },
+    {
+      "nome": "limiar",
+      "valor": 15.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "critério 15 em 20"
+    },
+    {
+      "nome": "fieis",
+      "valor": 10.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas com 15+ no copo marcado Pepsi"
+    },
+    {
+      "nome": "n_vmpc",
+      "valor": 12.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pacientes com lesão no CPFvm"
+    },
+    {
+      "nome": "n_mcclure",
+      "valor": 67.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas no estudo de 2004"
+    },
+    {
+      "nome": "cega_coca",
+      "valor": 43.99999999999999,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "às cegas, escolhas na Coca (média dos dois grupos)"
+    },
+    {
+      "nome": "rot_coca",
+      "valor": 60.5,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "copo marcado Coca (média dos dois grupos)"
+    },
+    {
+      "nome": "rot_pepsi",
+      "valor": 53.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "copo marcado Pepsi (média dos dois grupos)"
+    },
+    {
+      "nome": "p15",
+      "valor": 2.0694732666015625,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "acaso de 15+ em 20"
+    },
+    {
+      "nome": "esperado",
+      "valor": 0.6622314453125,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "pessoas esperadas por acaso"
+    },
+    {
+      "nome": "p_sorte_10bi",
+      "valor": 6.124753867801772,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "10 ou mais por sorte, em 10 bilhões"
+    },
+    {
+      "nome": "fieis_pct",
+      "valor": 31.818181818181817,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "Beta de Jeffreys"
+    },
+    {
+      "nome": "fieis_ic_inf",
+      "valor": 17.335523150563777,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% inferior"
+    },
+    {
+      "nome": "fieis_ic_sup",
+      "valor": 48.3871924333725,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% superior"
+    },
+    {
+      "nome": "vezes",
+      "valor": 15.375014662756598,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "vezes o acaso"
+    },
+    {
+      "nome": "puxa_m",
+      "valor": 27.8459301404594,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "modelo: tendem a escolher o copo marcado"
+    },
+    {
+      "nome": "puxa_lo",
+      "valor": 11.65547750994753,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "modelo: tendem ao marcado, inferior"
+    },
+    {
+      "nome": "puxa_hi",
+      "valor": 46.0208301425917,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "modelo: tendem ao marcado, superior"
+    },
+    {
+      "nome": "emp_m",
+      "valor": 21.619231495267872,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "modelo: tendem a evitar o copo marcado"
+    },
+    {
+      "nome": "emp_lo",
+      "valor": 7.142154808379265,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "modelo: evitam, inferior"
+    },
+    {
+      "nome": "emp_hi",
+      "valor": 39.54021263735359,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "modelo: evitam, superior"
+    },
+    {
+      "nome": "dec_m",
+      "valor": 49.465161635727284,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "modelo: escolha decidida pelo rótulo"
+    },
+    {
+      "nome": "dec_lo",
+      "valor": 24.356238439520048,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "modelo: decidida, inferior"
+    },
+    {
+      "nome": "dec_hi",
+      "valor": 71.65338523249987,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "modelo: decidida, superior"
+    },
+    {
+      "nome": "extremo_acaso",
+      "valor": 4.138946533203125,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "acaso de 15+ para um lado ou outro"
+    },
+    {
+      "nome": "coca_m",
+      "valor": 37.53247421250885,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "projeção Coca: tendem ao marcado"
+    },
+    {
+      "nome": "coca_lo",
+      "valor": 25.765295533764455,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "projeção Coca: inferior"
+    },
+    {
+      "nome": "coca_hi",
+      "valor": 47.25900801509721,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "projeção Coca: superior"
+    },
+    {
+      "nome": "sorteios",
+      "valor": 2000000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "grupos simulados no modelo"
+    },
+    {
+      "nome": "dez_bilhoes",
+      "valor": 10000000000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "base da chance por sorte"
+    },
+    {
+      "nome": "acaso_escolha",
+      "valor": 50.0,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "acaso por escolha"
+    }
+  ]
+}

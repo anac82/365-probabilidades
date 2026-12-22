@@ -1,0 +1,369 @@
+{
+  "dia": 192,
+  "numeros": [
+    {
+      "nome": "n_2029",
+      "valor": 287.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "NHANES homens 20-29"
+    },
+    {
+      "nome": "n_3039",
+      "valor": 385.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "NHANES homens 30-39"
+    },
+    {
+      "nome": "n_tot",
+      "valor": 672.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "NHANES homens 20-39"
+    },
+    {
+      "nome": "media_2029",
+      "valor": 176.3,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "média 20-29"
+    },
+    {
+      "nome": "media_3039",
+      "valor": 176.1,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "média 30-39"
+    },
+    {
+      "nome": "p5_2029",
+      "valor": 162.0,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "P5 20-29"
+    },
+    {
+      "nome": "p95_2029",
+      "valor": 188.1,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "P95 20-29"
+    },
+    {
+      "nome": "p5_3039",
+      "valor": 163.6,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "P5 30-39"
+    },
+    {
+      "nome": "p95_3039",
+      "valor": 187.1,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "P95 30-39"
+    },
+    {
+      "nome": "media_ncd",
+      "valor": 177.5,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "NCD-RisC 1996"
+    },
+    {
+      "nome": "N_homens",
+      "valor": 46672479.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Census homens 20-39"
+    },
+    {
+      "nome": "N_homens_mi",
+      "valor": 46.672479,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "Census em milhões"
+    },
+    {
+      "nome": "nba_7pes",
+      "valor": 42.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "NBA 7 pés ou mais"
+    },
+    {
+      "nome": "nba_eua",
+      "valor": 19.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "NBA americanos 7 pés"
+    },
+    {
+      "nome": "torre",
+      "valor": 17.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "um em seis, Torre"
+    },
+    {
+      "nome": "limite",
+      "valor": 213.36,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "7 pés em cm"
+    },
+    {
+      "nome": "limite_m",
+      "valor": 2.1336,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "7 pés em m"
+    },
+    {
+      "nome": "media",
+      "valor": 176.18541666666667,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "média ponderada"
+    },
+    {
+      "nome": "dp_2029",
+      "valor": 7.9338366564485865,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "desvio 20-29"
+    },
+    {
+      "nome": "dp_3039",
+      "valor": 7.143492774963288,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "desvio 30-39"
+    },
+    {
+      "nome": "z_limite",
+      "valor": 4.931189373084121,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "desvios até 2,13"
+    },
+    {
+      "nome": "e_baixo",
+      "valor": 4.552118758329118,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "normal, desvio menor"
+    },
+    {
+      "nome": "e_meio",
+      "valor": 19.07281415212207,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "normal, desvio do meio"
+    },
+    {
+      "nome": "e_alto",
+      "valor": 65.14909095581197,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "normal, desvio maior"
+    },
+    {
+      "nome": "vezes_frag",
+      "valor": 14.311817071249989,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "fragilidade na normal"
+    },
+    {
+      "nome": "e_ncd",
+      "valor": 45.896680842709564,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "normal com média NCD"
+    },
+    {
+      "nome": "vezes_cauda",
+      "valor": 307.4137573653876,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "fragilidade na forma"
+    },
+    {
+      "nome": "nu_min",
+      "valor": 10.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "ν mínimo"
+    },
+    {
+      "nome": "nu_max",
+      "valor": 1000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "ν máximo"
+    },
+    {
+      "nome": "sorteios",
+      "valor": 400000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "curvas sorteadas"
+    },
+    {
+      "nome": "possiveis",
+      "valor": 340287.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "curvas possíveis"
+    },
+    {
+      "nome": "frac_possivel",
+      "valor": 85.07175000000001,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "curvas possíveis %"
+    },
+    {
+      "nome": "frac_possivel_normal",
+      "valor": 50.124500000000005,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "normal possível %"
+    },
+    {
+      "nome": "p_med",
+      "valor": 17.46482446065707,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "P(NBA) mediana"
+    },
+    {
+      "nome": "p_lo",
+      "valor": 0.47800503521667276,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "P(NBA) P5"
+    },
+    {
+      "nome": "p_hi",
+      "valor": 80.9795402156289,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "P(NBA) P95"
+    },
+    {
+      "nome": "p_q1",
+      "valor": 3.3235028639178665,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "P(NBA) quartil 1"
+    },
+    {
+      "nome": "p_q3",
+      "valor": 39.90964351187061,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "P(NBA) quartil 3"
+    },
+    {
+      "nome": "acima_torre",
+      "valor": 50.59582058674002,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "curvas com P ≥ 17%"
+    },
+    {
+      "nome": "homens_med",
+      "valor": 108.79010002534646,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "homens 2,13+ mediana"
+    },
+    {
+      "nome": "faixa_central",
+      "valor": 90.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "entre P5 e P95"
+    },
+    {
+      "nome": "ncd_pessoas",
+      "valor": 18600000.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "NCD-RisC pessoas medidas, milhões"
+    },
+    {
+      "nome": "ncd_paises",
+      "valor": 200.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "NCD-RisC países"
+    },
+    {
+      "nome": "ncd_estudos",
+      "valor": 1472.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "NCD-RisC estudos"
+    },
+    {
+      "nome": "idade_min",
+      "valor": 20.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "idade mínima"
+    },
+    {
+      "nome": "idade_29",
+      "valor": 29.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "fim da faixa 20-29"
+    },
+    {
+      "nome": "idade_30",
+      "valor": 30.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "início da faixa 30-39"
+    },
+    {
+      "nome": "idade_max",
+      "valor": 39.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "idade máxima"
+    },
+    {
+      "nome": "idade_torre",
+      "valor": 40.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "idade máxima na conta de Torre"
+    },
+    {
+      "nome": "um_em_200",
+      "valor": 209.20281719348722,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "P5 como 1 em N"
+    },
+    {
+      "nome": "quatro_em_cinco",
+      "valor": 4.048977010781445,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "P95 como N em 5"
+    },
+    {
+      "nome": "dp_dif",
+      "valor": 0.7903438814852981,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "diferença de desvios"
+    }
+  ]
+}

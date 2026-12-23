@@ -1,0 +1,292 @@
+{
+  "dia": 193,
+  "numeros": [
+    {
+      "nome": "n_hospedes",
+      "valor": 41.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "hóspedes no Estudo 5"
+    },
+    {
+      "nome": "dias_min",
+      "valor": 3.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "estadia mínima"
+    },
+    {
+      "nome": "dias_max",
+      "valor": 4.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "estadia máxima"
+    },
+    {
+      "nome": "esc_comeco",
+      "valor": 5.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "começo mais rápido"
+    },
+    {
+      "nome": "esc_meio",
+      "valor": 15.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "meio mais rápido"
+    },
+    {
+      "nome": "esc_fim",
+      "valor": 21.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "fim mais rápido"
+    },
+    {
+      "nome": "pct_comeco",
+      "valor": 12.195121951219512,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "começo %"
+    },
+    {
+      "nome": "pct_meio",
+      "valor": 36.58536585365854,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "meio %"
+    },
+    {
+      "nome": "pct_fim",
+      "valor": 51.21951219512195,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "fim %"
+    },
+    {
+      "nome": "nota_comeco",
+      "valor": 3.54,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota começo"
+    },
+    {
+      "nome": "nota_meio",
+      "valor": 4.1,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota meio"
+    },
+    {
+      "nome": "nota_fim",
+      "valor": 4.37,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota fim"
+    },
+    {
+      "nome": "chi2",
+      "valor": 9.560975609756097,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "qui-quadrado"
+    },
+    {
+      "nome": "chi2_pub",
+      "valor": 9.56,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "qui-quadrado publicado"
+    },
+    {
+      "nome": "n_e3",
+      "valor": 93.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Estudo 3"
+    },
+    {
+      "nome": "estudos_artigo",
+      "valor": 6.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "estudos no artigo"
+    },
+    {
+      "nome": "pro_rotina",
+      "valor": 161.7,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "com aviso, rotina"
+    },
+    {
+      "nome": "pro_variada",
+      "valor": 118.2,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "com aviso, variada"
+    },
+    {
+      "nome": "retro_rotina",
+      "valor": 118.3,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "sem aviso, rotina"
+    },
+    {
+      "nome": "retro_variada",
+      "valor": 147.7,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "sem aviso, variada"
+    },
+    {
+      "nome": "F_e3",
+      "valor": 12.73,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "F do Estudo 3"
+    },
+    {
+      "nome": "acaso",
+      "valor": 33.33333333333333,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "acaso de 1/3"
+    },
+    {
+      "nome": "sorteios",
+      "valor": 400000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "sorteios da posterior"
+    },
+    {
+      "nome": "fim_m",
+      "valor": 50.59224501052269,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "P(fim mais rápido)"
+    },
+    {
+      "nome": "fim_lo",
+      "valor": 35.78937739311678,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "fim_hi",
+      "valor": 65.32748408921265,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "com_m",
+      "valor": 12.942282113544453,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "P(começo mais rápido)"
+    },
+    {
+      "nome": "com_lo",
+      "valor": 4.725201305676626,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "começo IC inferior"
+    },
+    {
+      "nome": "com_hi",
+      "valor": 24.41495948129867,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "começo IC superior"
+    },
+    {
+      "nome": "fim_mais_que_acaso",
+      "valor": 98.9325,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "fim acima do acaso"
+    },
+    {
+      "nome": "fim_maior_que_comeco",
+      "valor": 99.93625,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "fim acima do começo"
+    },
+    {
+      "nome": "fim_e_o_maior",
+      "valor": 84.16924999999999,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "fim é o mais escolhido"
+    },
+    {
+      "nome": "duelo_m",
+      "valor": 79.63084243638087,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "fim vence o começo"
+    },
+    {
+      "nome": "duelo_lo",
+      "valor": 62.86687526949196,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "duelo inferior"
+    },
+    {
+      "nome": "duelo_hi",
+      "valor": 92.27575367232963,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "duelo superior"
+    },
+    {
+      "nome": "razao_fim_comeco",
+      "valor": 4.2,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "fim por começo"
+    },
+    {
+      "nome": "grupo",
+      "valor": 4.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "viajantes no grupo"
+    },
+    {
+      "nome": "metade_fim",
+      "valor": 68.92200000000001,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "grupo: metade diz fim"
+    },
+    {
+      "nome": "ninguem_comeco",
+      "valor": 58.653999999999996,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "grupo: ninguém diz começo"
+    },
+    {
+      "nome": "virada_pro",
+      "valor": 43.499999999999986,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "rotina menos variada, com aviso"
+    },
+    {
+      "nome": "virada_retro",
+      "valor": -29.39999999999999,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "rotina menos variada, sem aviso"
+    }
+  ]
+}

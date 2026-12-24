@@ -44,3 +44,6 @@ relacao_de_temas.xlsx
 ~$relacao_de_temas.xlsx
 
 # guinness/  <- NÃO ignorada. Descomente esta linha se quiser privada.
+
+# Contratos nunca sobem
+guinness/Contrato*

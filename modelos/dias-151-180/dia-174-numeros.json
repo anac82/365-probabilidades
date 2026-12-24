@@ -1,0 +1,23 @@
+{"dia":174,"numeros":[
+ {"nome":"ano_matthews","valor":1995,"tipo":"contagem","fonte":"publicado","rotulo":"ano do artigo"},
+ {"nome":"queda_ar","valor":8,"tipo":"contagem","fonte":"publicado","rotulo":"metros para o ar importar"},
+ {"nome":"mesa_bacon","valor":76,"tipo":"contagem","fonte":"publicado","rotulo":"mesa do laboratorio, cm"},
+ {"nome":"placa","valor":10.2,"tipo":"contagem","fonte":"publicado","rotulo":"placa do laboratorio, cm"},
+ {"nome":"faixa_pequena","valor":0.8,"tipo":"limiar","fonte":"publicado","rotulo":"saliencia pequena, cm"},
+ {"nome":"faixa_grande_lo","valor":2.7,"tipo":"limiar","fonte":"publicado","rotulo":"saliencia grande, inicio"},
+ {"nome":"faixa_grande_hi","valor":5.1,"tipo":"limiar","fonte":"publicado","rotulo":"saliencia grande, fim"},
+ {"nome":"quedas_escolas","valor":10000,"tipo":"contagem","fonte":"publicado","rotulo":"quedas nas escolas"},
+ {"nome":"p_escolas","valor":62,"tipo":"proporcao","fonte":"publicado","rotulo":"caiu de bruco nas escolas"},
+ {"nome":"p_escolas_lo","valor":61,"tipo":"ic","fonte":"conta propria","rotulo":"IC inferior"},
+ {"nome":"p_escolas_hi","valor":63,"tipo":"ic","fonte":"conta propria","rotulo":"IC superior"},
+ {"nome":"mesa_comum","valor":75,"tipo":"contagem","fonte":"conta propria","rotulo":"mesa comum, cm"},
+ {"nome":"p_esbarrao","valor":84,"tipo":"proporcao","fonte":"conta propria","rotulo":"de bruco no esbarrao"},
+ {"nome":"p_qualquer","valor":61,"tipo":"proporcao","fonte":"conta propria","rotulo":"de bruco em qualquer saida"},
+ {"nome":"esbarrao_cm","valor":1,"tipo":"limiar","fonte":"conta propria","rotulo":"saliencia do esbarrao, cm"},
+ {"nome":"altura_salva","valor":1,"tipo":"contagem","fonte":"conta propria","rotulo":"mesa que salva, metros"},
+ {"nome":"altura_matthews","valor":3,"tipo":"contagem","fonte":"publicado","rotulo":"mesa pela teoria original, metros"},
+ {"nome":"empurrao","valor":1.6,"tipo":"efeito","fonte":"publicado","rotulo":"velocidade do empurrao, m/s"},
+ {"nome":"n_sim","valor":100000,"tipo":"contagem","fonte":"conta propria","rotulo":"quedas simuladas por ponto"},
+ {"nome":"moeda","valor":50,"tipo":"limiar","fonte":"conta propria","rotulo":"nivel do acaso"},
+ {"nome":"ig_nobel","valor":1996,"tipo":"contagem","fonte":"publicado","rotulo":"ano do Ig Nobel"}
+]}

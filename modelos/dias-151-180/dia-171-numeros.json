@@ -1,0 +1,23 @@
+{"dia":171,"numeros":[
+ {"nome":"lorenz_n","valor":144,"tipo":"contagem","fonte":"publicado","rotulo":"estudantes da ETH"},
+ {"nome":"sessoes","valor":12,"tipo":"contagem","fonte":"publicado","rotulo":"pessoas por sessao"},
+ {"nome":"mudou_nenhum","valor":93,"tipo":"proporcao","fonte":"conta propria","rotulo":"mudou, nao via ninguem"},
+ {"nome":"mudou_media","valor":92,"tipo":"proporcao","fonte":"conta propria","rotulo":"mudou, via a media"},
+ {"nome":"dir_nenhum","valor":53,"tipo":"proporcao","fonte":"conta propria","rotulo":"direcao da media, nao via ninguem"},
+ {"nome":"dir_media","valor":76,"tipo":"proporcao","fonte":"conta propria","rotulo":"direcao da media, via a media"},
+ {"nome":"dir_media_lo","valor":74,"tipo":"ic","fonte":"conta propria","rotulo":"IC inferior"},
+ {"nome":"dir_media_hi","valor":79,"tipo":"ic","fonte":"conta propria","rotulo":"IC superior"},
+ {"nome":"dir_todos","valor":69,"tipo":"proporcao","fonte":"conta propria","rotulo":"direcao da media, via todos"},
+ {"nome":"efeito_manada","valor":23,"tipo":"diferenca","fonte":"conta propria","rotulo":"efeito manada, pontos"},
+ {"nome":"w_media","valor":44.4,"tipo":"mediana","fonte":"conta propria","rotulo":"fracao do caminho, via a media"},
+ {"nome":"w_todos","valor":22.4,"tipo":"mediana","fonte":"conta propria","rotulo":"fracao do caminho, via todos"},
+ {"nome":"w_nenhum","valor":0.0,"tipo":"mediana","fonte":"conta propria","rotulo":"fracao do caminho, nao via ninguem"},
+ {"nome":"div_r5_media","valor":44,"tipo":"proporcao","fonte":"conta propria","rotulo":"diversidade na rodada 5, via a media"},
+ {"nome":"div_r5_todos","valor":58,"tipo":"proporcao","fonte":"conta propria","rotulo":"diversidade na rodada 5, via todos"},
+ {"nome":"div_r5_nenhum","valor":99,"tipo":"proporcao","fonte":"conta propria","rotulo":"diversidade na rodada 5, ninguem"},
+ {"nome":"muchnik_n","valor":101281,"tipo":"contagem","fonte":"publicado","rotulo":"comentarios"},
+ {"nome":"muchnik_voto","valor":32,"tipo":"proporcao","fonte":"publicado","rotulo":"mais propenso a votar positivo"},
+ {"nome":"muchnik_nota","valor":25,"tipo":"proporcao","fonte":"publicado","rotulo":"nota final maior"},
+ {"nome":"meses","valor":5,"tipo":"contagem","fonte":"publicado","rotulo":"meses do experimento"},
+ {"nome":"repeticoes","valor":500,"tipo":"contagem","fonte":"conta propria","rotulo":"repeticoes da simulacao"}
+]}

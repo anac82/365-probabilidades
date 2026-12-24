@@ -1,5 +1,7 @@
 # FONTES USADAS - 365 PROBABILIDADES
-### Livro-caixa de fontes primárias dos dias #001 a #180 e reservas
+### Livro-caixa de fontes primárias dos dias #001 a #200 e reservas
+**Atualizado em 24/12/2026:** entrou o bloco **#181 a #200**, no fim do arquivo, com reusos a declarar e o levantamento dos arquivos de dados (o que se perdeu, o que não pode ser apagado e de onde baixar). Os dias #153 e #156 foram completados a partir dos notebooks. O banco `banco/365.db` continua com fontes só até o #160.
+
 **Atualizado em 10/12/2026 (segunda passada):** preenchidas as fontes dos nove dias que estavam sem lista (#002, #003, #031, #032, #034, #036, #154, #155 e #167), a partir dos notebooks do repositório, com as citações conferidas nas fontes. Erratas registradas nos dias #002, #003, #031 e #034. Agora os 180 dias têm fonte listada.
 
 **Atualizado em 10/12/2026:** entrou o bloco **#161 a #180**, que fecha a pasta `modelos/dias-151-180/`, com as fontes de cada dia, o que foi conferido na validação diária, os alertas permanentes **67 a 76** e as pendências do bloco. Este bloco incorpora e substitui o arquivo de continuação `fontes_usadas_161_em_diante.md`, criado em 23/11 como ponte provisória; a partir daqui o livro-caixa volta a ser um arquivo só. Está no fim do arquivo ("BLOCO #161 A #180").
@@ -34,7 +36,7 @@ PARTE 1. Leva um minuto e evita o retrabalho de descobrir a colisão depois de p
 **Índice:** Parte 1 (alertas de reuso) · Parte 2 (fontes por dia, #001 a #120) ·
 Parte 2B (alerta de data) · Parte 3 (dias sem bloco de fontes) · Parte 4 (alertas
 permanentes 1-66) · Parte 5 (rotina) · Pendências abertas · Calendário #099-#110 e #111-#121 ·
-Reservas validadas · Notas de janela.
+Reservas validadas · Notas de janela · Blocos #128-#160, #161-#180 e #181-#200, no fim do arquivo.
 
 ---
 
@@ -2875,7 +2877,7 @@ Estado em 12/10/2026. Pasta: `modelos/dias-121-150/`. Registrado no banco na mes
 | Mães a distância | China 2015 (68,77 mi de crianças, ~69% com a mãe longe); Graham & Jordan 2011 CHAMPSEA N=3.876; Lin et al. 2025 *Pediatric Research* (78 estudos, N=394.308) | recusado por Ana em 22/09 ("muito triste"); cordas #014 e #100 |
 | Ninho vazio | Gorchoff 2008 | a validar do zero |
 | Escrita expressiva | Frattaroli 2006 *Psych Bulletin* 132(6), 146 estudos, N=10.994, r=0,075 [0,052; 0,098] | ×0,80 não; "efeito pequeno defendido como pequeno" |
-| Sobrevivência dos 100 dias | Oscarsson 2020; Norcross 2002 | ver #100; ×0,80 sim |
+| ~~Sobrevivência dos 100 dias~~ | Oscarsson 2020; Norcross 2002 | **esgotada:** centrais no #031 e de novo no #199 |
 | Hora extra não paga | TUC, estatística oficial | só com a exceção de fonte de indústria declarada (alerta 27) |
 | Repetição espaçada | Cepeda et al. 2006 | oferecido em 18/09 |
 | Dose mínima de natureza | White et al. 2019 | oferecido em 18/09 |
@@ -3116,8 +3118,15 @@ Cordas declaradas: #068, #070, #073.
 - **Fortunato, L. & Clauset, A. (2016).** Revisiting the effect of red on competition in humans. preprint bioRxiv 10.1101/086710. N não registrado; preprint. Papel: contraste.
 
 ### #153 · Qual a probabilidade de a sexta-feira 13 ser mais perigosa do que qualquer outra sexta?
-- **Polícia Rodoviária Federal, dados abertos de acidentes em rodovias federais (2025).** Acidentes 2015-2025. PRF. N não registrado; baixado pela Ana; feriados e dias críticos da pandemia fora. Papel: central.
-- **B3, Ibovespa, série diária (2026).** Retornos nas sextas-feiras 13. B3. N não registrado. Papel: apoio.
+- **Polícia Rodoviária Federal, dados abertos (2015 a 2025).** Acidentes agrupados por ocorrência em rodovias federais, baixados em 04/11/2026 (`dados153/`). Feriados, vésperas e o período de 1º de março a 30 de junho de 2020 fora. Papel: central.
+- **Ibovespa, fechamento diário de 2000 a 2026.** Yahoo Finance, baixado em 04/11/2026 (`dados153/ibovespa_diario.csv`). Papel: apoio.
+- **Radun, I. & Summala, H. (2004).** Females do not have more injury road accidents on Friday the 13th. *BMC Public Health* 4, 54. Finlândia, 1989 a 2002, 21 sextas-feiras 13. Sem diferença. Papel: apoio.
+- **Näyhä, S. (2002).** Traffic deaths and superstition on Friday the 13th. *American Journal of Psychiatry* 159, 2110-2111. Papel: contraste.
+- **Scanlon, T. J., Luben, R. N., Scanlon, F. L. & Singleton, N. (1993).** Is Friday the 13th bad for your health? *BMJ* 307, 1584-1586. Edição de Natal, um hospital. Papel: contraste.
+- **Kolb, R. W. & Rodriguez, R. J. (1987).** Friday the thirteenth: "Part VII", a note. *Journal of Finance* 42(5), 1385-1387. Papel: contraste.
+- **Dyl, E. A. & Maberly, E. D. (1988),** resposta com o S&P 500 de 1940 a 1987, e **Lucey, B. M. (2001),** *Applied Economics Letters* 8(9), 577-579, 19 países. Papel: contraste.
+
+**×0,80:** não. Registros administrativos e preços de mercado. Completado em 24/12/2026 a partir do notebook.
 
 ### #154 · Qual a probabilidade de a regra dos cinco segundos te salvar?
 `dia-154-regra-dos-cinco-segundos.ipynb` + `dados154/dia-154-transferencia-128-cenarios.csv`
@@ -3139,8 +3148,13 @@ Cordas declaradas: #068, #070, #073.
 **×0,80:** não. Acerto em teste duplo-cego com gabarito. Registrado em 10/12/2026 a partir do notebook do repositório.
 
 ### #156 · Qual a probabilidade de dormir até tarde no sábado compensar a semana?
-- **Depner, C. M. et al. (2019).** Ad libitum weekend recovery sleep fails to prevent metabolic dysregulation during a repeating pattern of insufficient sleep and weekend recovery sleep. Current Biology 29(6). N não registrado; números (27%, 13-20%) ainda a conferir contra a fonte. Papel: central.
-- **Åkerstedt, T. et al. (2019).** Sleep duration and mortality: does weekend sleep matter?. Journal of Sleep Research 28(1). N não registrado; coorte sueca; contraponto de mortalidade. Papel: contraste.
+`dia-156-sono-do-fim-de-semana.ipynb`
+
+- **Depner, C. M., Melanson, E. L., Eckel, R. H. et al. (2019).** Ad libitum weekend recovery sleep fails to prevent metabolic dysregulation during a repeating pattern of insufficient sleep and weekend recovery sleep. *Current Biology* 29(6), 957-967. **36 adultos** em laboratório, três grupos. Sensibilidade à insulina de −13% no sono curto e −27% no grupo que recuperou no fim de semana. Números do resumo e do comunicado do NIH; desvios por grupo não lidos. Papel: central.
+- **Åkerstedt, T., Ghilotti, F., Grotta, A., Zhao, H., Adami, H.-O., Trolle-Lagerros, Y. & Bellocco, R. (2019).** Sleep duration and mortality: Does weekend sleep matter? *Journal of Sleep Research* 28(1), e12712. Suécia, **43.880 pessoas** (38.015 analisadas), 13 anos, 3.234 mortes. Abaixo de 65 anos, 5 horas ou menos a semana inteira: HR 1,65 [1,22; 2,23]. Papel: contraste.
+- **Roenneberg, T., Allebrandt, K. V., Merrow, M. & Vetter, C. (2012).** Social jetlag and obesity. *Current Biology* 22(10), 939-943. Sem número no modelo. Papel: conceito.
+
+**×0,80:** não. Medidas de laboratório e mortes registradas. Completado em 24/12/2026 a partir do notebook.
 
 ### #157 · Qual a probabilidade de alguém ser canhoto?
 - **Papadatou-Pastou, M., Ntolka, E., Schmitz, J., Martin, M., Munafò, M. R., Ocklenburg, S. & Paracchini, S. (2020).** Human handedness: a meta-analysis. Psychological Bulletin 146(6), 481-524. N = 2.396.170; 200 estudos; 10,6% [9,71; 11,50]; lido no manuscrito aceito. Papel: central.
@@ -3807,4 +3821,380 @@ entre num commit por descuido. Não desrastreia os quatro `.md` já versionados.
 
 ---
 
-*365 Probabilidades — livro-caixa de fontes, #001 a #180. Consolidado em 25/09/2026, atualizado em 03/10, 12/11 e 10/12/2026.*
+# BLOCO #181 A #200 (registrado em 24/12/2026)
+
+Fontes copiadas da tabela de cada notebook em `modelos/dias-181-210/`. **#181 a #193** têm commit no GitHub. O **#194** é de hoje. **#195 a #200** estão montados e ainda não saíram. Conferir contra o notebook final no dia do commit. Este arquivo registra fontes, não publicação.
+
+## Calendário #181 a #200
+
+| Dia | Data | Semana | Pergunta | Fonte central | ×0,80 | Estado |
+|---|---|---|---|---|---|---|
+| #181 | 11/12 | sexta | Qual a probabilidade de três meses longe mudarem o seu filho mais do que você imagina? | Cole, Pan & Butler (2014) | não | commit feito |
+| #182 | 12/12 | sábado | Qual a probabilidade de você ver uma estrela cadente em dez minutos de céu? | International Meteor Organization (IMO), ed. Jürgen Rendtel (2025) | não | commit feito |
+| #183 | 13/12 | domingo | Qual a probabilidade de uma sequência diária passar da metade do ano? | Suls, J., Wan, C. K. & Sanders, G. S. (1988) + Moldon, L., Strohmaier, M. & Wachs, J. (2021) | não | commit feito |
+| #184 | 14/12 | segunda | Qual a probabilidade de a mente vazia ser mesmo a oficina do diabo? | Wilson, Reinhard, Westgate, Gilbert, Ellerbeck, Hahn, Brown & Shaked (2014) | não | commit feito |
+| #185 | 15/12 | terça | Qual a probabilidade de você engordar 2 quilos nas festas? | Yanovski, Yanovski, Sovik, Nguyen, O'Neil & Sebring (2000) | não | commit feito |
+| #186 | 16/12 | quarta | Qual a probabilidade de você voltar à tarefa que deixou pela metade? | Ghibellini & Meier (2025) | não | commit feito |
+| #187 | 17/12 | quinta | Qual a probabilidade de gastar com outra pessoa te deixar mais feliz do que gastar com você? | Dunn, Aknin & Norton (2008) | não | commit feito |
+| #188 | 18/12 | sexta | Qual a probabilidade de um raio cair duas vezes no mesmo lugar? | Grupo de Eletricidade Atmosférica (ELAT), do INPE | não | commit feito |
+| #189 | 19/12 | sábado | Qual a probabilidade de o baralho que você embaralhou estar mesmo misturado? | Bayer & Diaconis (1992) | não | commit feito |
+| #190 | 20/12 | domingo | Qual a probabilidade de a outra faixa estar mesmo andando mais rápido? | Redelmeier & Tibshirani (1999) | não | commit feito |
+| #191 | 21/12 | segunda | Qual a probabilidade de o rótulo mudar o gosto do refrigerante? | Koenigs & Tranel (2008) | não | commit feito |
+| #192 | 22/12 | terça | Qual a probabilidade de um homem de mais de 2,13 m jogar na NBA? | Fryar et al. (2025) | não | commit feito |
+| #193 | 23/12 | quarta | Qual a probabilidade de o fim da viagem passar mais rápido que o começo? | Avni-Babad & Ritov (2003) | não | commit feito |
+| #194 | 24/12 | quinta | Qual a probabilidade de o presente valer o que você pagou? | Solnick & Hemenway (1996) | não | publicação em 24/12, sem commit na leitura desta data |
+| #195 | 25/12 | sexta | Qual a probabilidade de nevar no Natal? | Durre & Squires (2015) + NOAA/NCEI, Normais Climatológicas 1991-2020 (mapa do Natal branco) + National Weather Service, escritório de Peachtree City (Atlanta) | não | em preparação |
+| #196 | 26/12 | sábado | Qual a probabilidade de você aproveitar mais o tempo junto quando sabe que ele vai acabar? | Layous, Kurtz, Chancellor & Lyubomirsky (2018) | não | em preparação |
+| #197 | 27/12 | domingo | Qual a probabilidade de a maior parte do tempo com o seu filho já ter passado? | U.S. Bureau of Labor Statistics | não | em preparação |
+| #198 | 28/12 | segunda | Qual a probabilidade de o seu voo de fim de ano atrasar? | U.S. Department of Transportation | não | em preparação |
+| #199 | 29/12 | terça | Qual a probabilidade de a sua resolução de Ano-Novo durar um ano? | Oscarsson, Carlbring, Andersson & Rozental (2020) | **sim** | em preparação |
+| #200 | 30/12 | quarta | Qual a probabilidade de o tempo voar quando você está feliz? | Sackett, Meyvis, Nelson, Converse & Sackett (2010) | não | em preparação |
+
+## Fontes por dia
+
+### #181 · Qual a probabilidade de três meses longe mudarem o seu filho mais do que você imagina?
+`dia-181-tres-meses-mudam.ipynb`
+
+- **Cole, Pan & Butler (2014).** *Annals of Human Biology* 41(1), 76-83. N: 103 meninos e 74 meninas. Desenho: Coorte longitudinal (Edinburgh Longitudinal Growth Study), modelo SITAR. Achado usado: Idade do pico de crescimento dos meninos em torno de 13 a 14 anos, com desvio entre indivíduos de cerca de 1 ano na idade e 0,9 cm/ano na velocidade. Papel: Central.
+- **Cole (2018).** *Annals of Human Biology*, doi 10.1080/03014460.2018.1453948. N: revisão metodológica com SITAR. Desenho: Síntese. Achado usado: Pico médio aos 13-14 anos nos meninos, velocidade no pico de 8 a 9 cm/ano; desvios de 0,9 cm/ano e 1 ano, citando Cole et al. 2014. Papel: Fonte da média e dos desvios usados no modelo.
+- **Kaufman, Tarasuik, Dafner, Russell, Marshall & Meyer (2013).** *Current Biology* 23(24), R1085-R1086. N: 747 mães no questionário; 77 mães no teste da parede. Desenho: Questionário online e estimativa de altura marcada na parede, filhos de 2 a 6 anos. Achado usado: 70% sentiram o filho mais velho "crescer de repente" quando nasceu o caçula; o caçula ou filho único marcado, em média, 7,5 cm abaixo da altura real; filhos mais velhos estimados quase sem erro. Papel: Segunda camada.
+- **Roenneberg, Kuehnle, Pramstaller, Ricken, Havel, Guth & Merrow (2004).** *Current Biology* 14(24), R1038-R1039. N: cerca de 25 mil pessoas. Desenho: Questionário de cronotipo (MCTQ), transversal. Achado usado: O horário do sono atrasa ao longo da adolescência até o máximo aos 20,9 anos nos homens e 19,5 nas mulheres. Papel: Camada do sono, só direção.
+
+**Leitura das fontes.** Cole et al. 2014 foi lido no texto aberto da UCL; a introdução de 2014 cita, a partir de Tanner, velocidade no pico de cerca de 10 cm/ano nos meninos, e o modelo usa os 8 a 9 cm/ano de Cole 2018, que é mais conservador. Roenneberg et al. foram lidos no resumo e no comunicado da universidade de Munique. O artigo completo de Kaufman et al. não abriu; os números vêm do comunicado da Cell Press e da cobertura da NPR, e a referência foi conferida na Crossref.
+
+**Ponte:** Dia #014 (a distância e o vínculo materno). Lá a pergunta era se o vínculo resiste. Aqui é o que muda no tempo entre uma visita e outra.
+
+**Fator ×0,80:** não se aplica. São medidas de altura feitas por pesquisadores, não proporções de pesquisa respondida.
+
+**Reuso a registrar:** Roenneberg já foi apoio no #156 (jet lag social, 2012). Aqui é outro artigo (2004).
+
+### #182 · Qual a probabilidade de você ver uma estrela cadente em dez minutos de céu?
+`dia-182-estrela-cadente.ipynb`
+
+- **International Meteor Organization (IMO), ed. Jürgen Rendtel (2025).** *Meteor Shower Calendar 2026*. N: não se aplica (previsão a partir de décadas de contagens visuais da rede IMO). Desenho: Calendário de previsão anual. Achado usado: Geminídeas ativas de 4 a 20/12, pico em 14/12, radiante em ascensão reta 112° e declinação +33°, r = 2,6, **ZHR = 150**, Lua cerca de 20% iluminada. Papel: Central.
+- **Instituto Geográfico Nacional da Espanha (IGN).** Nota sobre as Geminídeas 2026. N: não se aplica. Desenho: Previsão de horário. Achado usado: Pico centrado em 14/12 por volta de 14h UT, máximo largo de cerca de 12 horas. Papel: Horário do pico.
+- **Royal Museums Greenwich (Royal Observatory).** Guia das Geminídeas 2026. N: não se aplica. Desenho: Previsão independente. Achado usado: Taxa prevista no máximo de 120 por hora, pico em 14/12, Lua crescente. Papel: Segunda fonte, conferência do número central.
+- **EarthSky.** Guia das Geminídeas 2026. N: não se aplica. Desenho: Previsão de horário. Achado usado: Pico previsto para 5h44 UTC de 14/12. Papel: Conferência do horário (diverge da IMO).
+
+**Segundo estudo.** Aqui não há um segundo experimento a replicar: o dado é uma previsão astronômica. O papel de segunda fonte fica com a previsão independente do Royal Museums Greenwich, que é mais baixa (120). O calendário da American Meteor Society não publica número para 2026. O modelo usa 150, o número das manchetes, e a sensibilidade mostra o resultado com 120.
+
+**Ponte:** Dia #100 (Poisson de Bortkiewicz, os soldados e os coices de cavalo). Mesma distribuição, agora apontada para o céu.
+
+**Fator ×0,80:** não se aplica. Não há pesquisa respondida; é dado astronômico e conta.
+
+### #183 · Qual a probabilidade de uma sequência diária passar da metade do ano?
+`dia-183-sequencia-diaria.ipynb`
+
+- **Suls, J., Wan, C. K. & Sanders, G. S. (1988).** *Journal of Applied Social Psychology* 18(1), 66-79. N: 138 universitários homens (151 questionários, 13 excluídos; piloto com 87). Desenho: Questionário anônimo, 12 hábitos de saúde; cada um diz se faz e estima quantos colegas fazem. Achado usado: Exercício de pelo menos 2 horas por semana: 68,1% faziam, e quem fazia estimou 53,4%, erro de −14,7 pontos, t(93) = 6,2. Subestimação do hábito desejável em 7 dos 12 itens (6 significativos). Papel: Central. Lido no artigo completo.
+- **Monin, B. & Norton, M. I. (2003).** *Personality and Social Psychology Bulletin* 29(5), 559-567. N: 415 alunos de Princeton em cinco noites (78, 122, 44, 70, 101). Desenho: Estudo de campo durante e depois de uma proibição de banho. Achado usado: Com o banho proibido, 33% tomaram e a estimativa foi 47%. Liberado, 84% tomaram e a estimativa foi 72%. Papel: Segundo estudo, outro contexto. Lido na cópia do repositório da Harvard Business School.
+- **Moldon, L., Strohmaier, M. & Wachs, J. (2021).** *2021 IEEE/ACM 43rd International Conference on Software Engineering (ICSE)*, 549-561. N: 433.138 desenvolvedores, mais de 290 milhões de contribuições. Desenho: Registro de atividade no GitHub, antes e depois de a plataforma retirar o contador de sequência (maio de 2016). Achado usado: Entre as sequências que passaram de 14 dias, 4,4% passaram de 100 (início de 2016) e 2,0% (início de 2017). Duração média dessas sequências: quase 26 e 22 dias. Papel: Central para a sobrevivência. Lido na versão do arXiv (2006.02371v3).
+- **Suls, J. & Wan, C. K. (1987).** *Journal of Personality and Social Psychology* 52(1), 211-217. N: não usado. Desenho: Origem do termo. Achado usado: Sem número usado. Papel: Conceito. Lido só no resumo.
+- **Repositório do projeto (github.com/anac82/365-probabilidades) e banco `365.db`.** Contagem própria em 10/12/2026. N: 182 notebooks. Desenho: Dado próprio. Achado usado: Notebooks, gráficos, linhas de código, técnicas e fontes. Papel: Recap.
+
+**Segundo estudo.** Monin & Norton (2003) medem o mesmo erro com comportamento real, num campus, e mostram que ele acompanha o comportamento bem visto quando este muda de lado.
+
+**Pontes.** Dia #017 (um deslize e o abandono), Dia #031 (sobrevivência de projeto pessoal), Dia #111 (quanto do dia é automático). Fontes diferentes em todos. Michael Norton também assina fontes do Dia #025 e do Dia #172, com outros estudos.
+
+**Fator ×0,80:** não se aplica. O número de Suls é a distância entre a estimativa e a proporção relatada no mesmo grupo, e o autorrelato é o próprio objeto medido. Se os alunos exageraram o próprio exercício, os 68,1% estão inflados e a distância real seria menor; isso vai para as limitações, sem correção de magnitude. Os dados do GitHub são registro de atividade.
+
+**Reuso a registrar:** Suls assina duas fontes do dia (1987 e 1988). Norton também está no #025, no #172 e no #187.
+
+**Leitura:** o PDF de Suls, Wan & Sanders 1988 está solto na pasta do bloco, fora do git.
+
+### #184 · Qual a probabilidade de a mente vazia ser mesmo a oficina do diabo?
+`dia-184-mente-vazia.ipynb`
+
+- **Wilson, Reinhard, Westgate, Gilbert, Ellerbeck, Hahn, Brown & Shaked (2014).** *Science* 345(6192), 75-77. N: 146 nos estudos 1 a 6; 30 no estudo 8; 42 no estudo do choque (18 homens e 24 mulheres). Desenho: Onze estudos de laboratório e em casa; estudo 8 com sorteio entre pensar e fazer algo; estudo do choque com observação de comportamento. Achado usado: 49,3% não gostaram; 57,5% tiveram dificuldade de concentração; 89% relataram a mente vagando; nota 3,20 (DP 2,23) para pensar contra 6,87 (DP 1,91) para fazer algo; 12 de 18 homens e 6 de 24 mulheres se deram ao menos um choque. Papel: Central.
+- **Buttrick, Choi, Wilson, Oishi, Boker, Gilbert et al. (2019).** *Journal of Personality and Social Psychology* 117(5), e71-e83. N: 2.557 em 12 locais de 11 países. Desenho: Replicação transcultural com sorteio entre pensar e fazer algo. Achado usado: Em todos os países, fazer algo agradou mais do que só pensar. Papel: Segundo estudo, replicação.
+- **Fox, Thompson, Andrews-Hanna & Christoff (2014).** *Frontiers in Psychology* 5:1427. N: 190 (estudos 1 a 7) e 42 (choque), dados do próprio Wilson. Desenho: Comentário com reanálise. Achado usado: Notas médias perto ou acima do meio da escala (prazer 5,21 de 9); 57% nunca se deram choque; 14 dos 18 que se deram citaram curiosidade, e 4 citaram tédio. Papel: Crítica, contraponto.
+
+**Cordas declaradas:** Dia #029 (Timothy D. Wilson, previsão afetiva), mesmo autor e outra pergunta. Dia #013 (fazer nada como forma de resolver algo): lá, a mente que vagueia ajudava a criar; aqui, a pergunta é se a gente gosta de ficar com ela.
+
+**Fator ×0,80:** não se aplica. O número central é comportamento observado (apertar ou não o botão), e as escalas foram respondidas em laboratório, não em pesquisa populacional.
+
+**Reuso a registrar, não declarado no notebook:** Daniel Gilbert, coautor das duas primeiras fontes, já está no #007 e no #013 (Killingsworth & Gilbert 2010), no #029 e no #041. *(Kieran Fox, da crítica de 2014, não é o Craig Fox do #067.)*
+
+### #185 · Qual a probabilidade de você engordar 2 quilos nas festas?
+`dia-185-engordar-nas-festas.ipynb`
+
+- **Yanovski, Yanovski, Sovik, Nguyen, O'Neil & Sebring (2000).** *New England Journal of Medicine* 342(12), 861-867. N: 195 adultos (165 no seguimento de um ano). Desenho: Coorte prospectiva, peso medido em balança eletrônica quatro vezes, de setembro a março; amostra de conveniência no campus do NIH. Achado usado: Ganho nas festas de 0,37 ± 1,52 kg; menos de 10% ganharam 2,27 kg ou mais; ganho percebido de 1,57 ± 1,47 kg, 1,12 ± 1,79 kg acima do medido; sem perda significativa até setembro. Papel: Central.
+- **Turicchi, O'Driscoll, Horgan, Duarte, Palmeira, Larsen, Heitmann & Stubbs (2020).** *PLOS ONE* 15(4), e0232152. N: 1.062 na análise do Natal. Desenho: Balanças inteligentes num estudo europeu de manutenção de peso. Achado usado: Peso subiu 1,35% em média no Natal e não foi totalmente compensado nos meses seguintes. Papel: Segundo estudo, outra população e outro método.
+
+**Leitura das fontes.** Yanovski 2000 foi lido no texto completo do PubMed Central. Turicchi 2020 foi lido no resumo e no texto aberto do PubMed Central.
+
+**Aviso sobre um número que circula.** Uma resenha de 2000 (*Nutrition Reviews*) diz que 14% ganharam mais de 2,3 kg. O artigo original diz "fewer than 10 percent". O dia usa o artigo original.
+
+**Fator ×0,80:** não se aplica. O peso foi medido em balança, não relatado pelas pessoas.
+
+### #186 · Qual a probabilidade de você voltar à tarefa que deixou pela metade?
+`dia-186-voltar-a-tarefa.ipynb`
+
+- **Ghibellini & Meier (2025).** *Humanities and Social Sciences Communications* 12, artigo 962. N: 59 publicações de 1927 a 2020; na retomada, 21 estudos que somam 3.184 participantes (soma minha, da Tabela 2). Desenho: Meta-análise, com médias ponderadas pelo tamanho da amostra. Achado usado: 67,00% das pessoas voltaram à tarefa interrompida (66,79% sem o estudo original); na memória, razão de 0,99 entre interrompidas e concluídas (38 publicações) e 49,43% das tarefas lembradas eram interrompidas (14 publicações). Papel: Central.
+- **Wendsche, Weigelt & Syrek (2026).** *Anxiety, Stress & Coping* 39(4). N: 17 amostras com 2.473 pessoas (comparação entre pessoas) e 14 amostras com 12.129 (a mesma pessoa em dias diferentes). Desenho: Meta-análise de efeitos aleatórios, com questionários e diários de trabalhadores. Achado usado: Tarefas inacabadas no trabalho e pensamentos sobre o trabalho na folga têm correlação de 0,382 entre pessoas e de 0,247 dentro da mesma pessoa. Papel: Segundo estudo, outro contexto e outro método.
+
+**Leitura das fontes.** Ghibellini & Meier 2025 foi lido no texto completo, na cópia do Instituto de Psicologia da Universidade de Berna, e relido em 14/12 para conferir a unidade da medida. A taxa de retomada é a porcentagem de pessoas que voltaram à tarefa depois da interrupção. A Tabela 2 foi transcrita estudo a estudo, e a média ponderada refeita aqui dá os mesmos 67,00% e 66,79% do artigo. Wendsche, Weigelt & Syrek 2026 foi lido só no resumo.
+
+**Cordas com outros dias.** No Dia #165 (onze minutos numa tarefa), a observação de Mark, González & Harris (2005) em escritórios mostrou que 77,2% das tarefas interrompidas foram retomadas no mesmo dia. É outra medida, em outro ambiente, e entra aqui só como comparação, com o reuso declarado. O Dia #179 (fazer logo só para se livrar) tratou da pressa de tirar uma tarefa da cabeça.
+
+**Fator ×0,80:** não se aplica. A retomada é comportamento observado em laboratório, e o segundo estudo traz correlações.
+
+### #187 · Qual a probabilidade de gastar com outra pessoa te deixar mais feliz do que gastar com você?
+`dia-187-gastar-com-o-outro.ipynb`
+
+- **Dunn, Aknin & Norton (2008).** *Science* 319(5870), 1687-1688. N: 632 americanos (pesquisa), 16 funcionários (bônus), 46 estudantes (experimento) e 109 estudantes (previsão). Desenho: Experimento com sorteio, 5 ou 20 dólares para gastar até as 17h, consigo ou com outra pessoa. Achado usado: Quem gastou com o outro ficou mais feliz, F(1,41) = 4,39; 63% dos 109 previram o contrário. Papel: Central.
+- **Aknin, Dunn, Proulx, Lok & Norton (2020).** *Journal of Personality and Social Psychology* 119(2), e15-e26. N: 712 estudantes, 1.950 adultos e 5.199 adultos. Desenho: Replicação registrada pelos próprios autores. No primeiro experimento a compra era de verdade, para si ou para um desconhecido em necessidade. Nos outros dois as pessoas lembravam de uma compra. Achado usado: Com a compra de verdade, mais felicidade em quem gastou com o outro. No de 1.950, nenhuma diferença. No de 5.199, efeito pequeno. Papel: Replicação registrada.
+- **Kim, Adams, Diaw, Celly, Nelson & Jung (2022).** *PLOS ONE* 17(9), e0272434. N: 133 estudantes analisados (137 recrutados). Desenho: Replicação independente do experimento de 2008, com 10 dólares. Achado usado: Na análise original, F(1,130) = 0,35, p = 0,557, sem diferença e na direção contrária. Na pergunta direta de felicidade, t(131) = 2,27, p = 0,025, na direção do original. Papel: Replicação independente.
+- **Aknin e colegas (2013).** *Journal of Personality and Social Psychology* 104(4), 635-652. N: Pesquisa Gallup em 136 países. Desenho: Correlação, com controle de renda. Achado usado: Relação positiva entre gastar com os outros e bem-estar em 120 dos 136 países. Papel: Outro método, outros países.
+- **Curry, Rowland, Van Lissa, Zlotowitz, McAlaney & Whitehouse (2018).** *Journal of Experimental Social Psychology* 76, 320-329. N: 27 experimentos, 4.045 pessoas. Desenho: Meta-análise de experimentos de atos de gentileza. Achado usado: Efeito pequeno a médio, δ = 0,28. Papel: Apoio, ajudar em geral.
+- **Hui, Ng, Berzaghi, Cunningham-Amos & Kogan (2020).** *Psychological Bulletin* 146(12), 1084-1116. N: 201 estudos, 198.213 pessoas. Desenho: Meta-análise da ligação entre ajudar e bem-estar. Achado usado: Correlação modesta, r = 0,13. Papel: Apoio, ajudar em geral.
+- **Kasser & Sheldon (2002).** *Journal of Happiness Studies* 3, 313-329. N: 117 adultos de 18 a 80 anos. Desenho: Questionário logo depois do Natal. Achado usado: Festas centradas em gastar e ganhar presentes vieram com menos bem-estar e mais estresse. Festas centradas na família vieram com mais bem-estar. Papel: Contexto do Natal.
+
+**Leitura das fontes, refeita em 14/12.** Kim 2022 foi lido no texto completo. Dunn 2008, Aknin 2013, Curry 2018, Hui 2020 e Kasser & Sheldon 2002 foram conferidos no resumo e em fontes que os descrevem. Em Aknin 2020, os dois primeiros experimentos foram conferidos no resumo. O resultado do terceiro (5.199 pessoas, efeito pequeno) vem da leitura de 02/12 e não foi relido. As médias e os desvios do experimento de 2008 também vêm da leitura de 02/12.
+
+**As duas revisões medem outra coisa.** Curry 2018 trata de atos de gentileza e Hui 2020 trata de ajudar em geral. Nenhuma das duas é sobre gastar dinheiro. Elas entram como apoio e aparecem separadas no gráfico.
+
+**Cordas com outros dias.** Dia #025 (gastar para ganhar tempo, Whillans, Dunn, Smeets, Bekkers & Norton 2017), do mesmo grupo de pesquisadores, com outra pergunta.
+
+**Fator ×0,80:** não se aplica. Os números centrais são tamanhos de efeito de experimentos com sorteio, e não proporções de pesquisa de população.
+
+**Reuso a registrar:** Aknin já foi fonte central no #127 (Aknin & Sandstrom 2024), e o notebook declara só o #025. Norton também está no #172 e no #183.
+
+### #188 · Qual a probabilidade de um raio cair duas vezes no mesmo lugar?
+`dia-188-raio-duas-vezes.ipynb`
+
+- **Grupo de Eletricidade Atmosférica (ELAT), do INPE.** Levantamentos divulgados pelo INPE e reproduzidos pela imprensa. N: Redes de detecção de descargas e satélite. Desenho: Contagem de raios que atingem o solo. Achado usado: 77,8 milhões de raios por ano no Brasil (média de seis anos); 13,26 raios por km² por ano na cidade de São Paulo; Cristo Redentor atingido 6 vezes por ano, em média. Papel: Central.
+- **Valine & Krider (2002).** *Journal of Geophysical Research: Atmospheres* 107, doi 10.1029/2001JD001360. N: 386 raios nuvem-solo filmados em Tucson, Arizona, no verão de 1997. Desenho: Vídeo quadro a quadro. Achado usado: 136 raios (35%) tocaram o solo em dois ou mais pontos; 558 pontos de contato no total, 1,45 por raio. Papel: Segundo estudo, outro país e outro método.
+- **Serviço Nacional de Meteorologia dos EUA (NWS/NOAA).** Página "Lightning Myths". N: Não informa. Desenho: Registro institucional. Achado usado: O Empire State Building é atingido 23 vezes por ano, em média. Papel: Apoio.
+- **IBGE.** Área territorial brasileira. N: Não se aplica. Desenho: Registro oficial. Achado usado: 8.510.418 km². Papel: Apoio.
+
+**Leitura das fontes.** Os números do ELAT/INPE foram lidos em reportagens que citam o grupo (Agência Brasil, CNN Brasil, Correio). O portal do ELAT não abriu para leitura direta. Valine & Krider 2002 foi lido no resumo. A página do NWS foi lida diretamente. As três fontes foram relidas em 14/12, número por número, antes de o texto ser fechado.
+
+**Cordas com outros dias.** O Dia #182 (estrela cadente) usou a mesma distribuição de Poisson para contar meteoros. O Dia #104 (a Mega-Sena lembrar quais números já saíram) tratou da mesma ideia de falta de memória.
+
+**Fator ×0,80:** não se aplica. São contagens de redes de detecção e de vídeo, não respostas de pesquisa.
+
+### #189 · Qual a probabilidade de o baralho que você embaralhou estar mesmo misturado?
+`dia-189-baralho-misturado.ipynb`
+
+- **Bayer & Diaconis (1992).** *The Annals of Applied Probability* 2(2), 294-313, doi 10.1214/aoap/1177005705. N: Não se aplica (resultado matemático). Desenho: Análise exata do embaralhamento em cascata no modelo GSR, baralho de 52 cartas. Achado usado: Tabela 1: distância de variação total de 1,000 nas quatro primeiras embaralhadas, 0,924 na quinta, 0,614 na sexta, 0,334 na sétima, 0,167 na oitava, 0,085 na nona e 0,043 na décima; fórmula da chance de cada ordem; (3/2) log₂ n. Papel: Central.
+
+**Leitura da fonte.** O artigo foi lido no PDF em 15/12. A Tabela 1 foi refeita neste notebook, com a fórmula do próprio artigo, e os dez valores bateram. O artigo afirma que experimentos anteriores de Diaconis (1988) indicam que o modelo GSR descreve bem o modo como pessoas reais embaralham. Esses experimentos não foram lidos.
+
+**Segundo estudo.** Não há segundo estudo independente neste dia. O resultado é um teorema, e a conferência possível é refazer a conta, o que foi feito de dois jeitos (conta exata e simulação).
+
+**Fator ×0,80:** não se aplica. Não é resposta de pesquisa, é um resultado matemático.
+
+### #190 · Qual a probabilidade de a outra faixa estar mesmo andando mais rápido?
+`dia-190-a-outra-faixa.ipynb`
+
+- **Redelmeier & Tibshirani (1999).** *Nature* 401, 35. Versão estendida em *Chance* 13(3), 2000. N: 120 alunos de autoescola (vídeo) e 110 alunos de um curso de direção segura (questionário). Desenho: Simulação de trânsito em computador, mais um vídeo de trânsito real mostrado aos alunos. Achado usado: No vídeo, de quatro minutos, gravado numa rodovia congestionada do Canadá, a faixa do lado andava um pouco mais devagar; 70% disseram que ela era mais rápida e 65% trocariam de faixa. Na simulação, com as duas faixas na mesma velocidade média, o carro passou 43 segundos sendo ultrapassado e 33 ultrapassando, a cada dez minutos, e em 70% das simulações o tempo ultrapassando foi o menor. Papel: Central.
+- **Bostrom (2001).** *Plus Magazine*, número 17 (a página traz a data de 1º de dezembro de 2000 e o número é de novembro de 2001). N: Não se aplica. Desenho: Argumento matemático, sem dados. Achado usado: A faixa lenta tem mais carros, então a maioria dos motoristas está nela. Papel: Contraponto.
+
+**Leitura das fontes.** Redelmeier & Tibshirani foi lido na versão estendida da revista *Chance*, que traz as regras da simulação e os números dos alunos. A nota original da *Nature* tem uma página. O texto de Bostrom foi lido na página da *Plus Magazine*. As duas fontes foram relidas em 14/12, número por número, antes de o texto ser fechado.
+
+**Sobre o segundo estudo.** Não encontrei um segundo experimento, de outro país, que tenha medido a mesma ilusão com motoristas. O padrão do projeto pede um, e por isso a segunda camada aqui é uma simulação minha, escrita a partir das regras que o artigo descreve, mais o contraponto de Bostrom. Isso fica declarado também nas limitações.
+
+**Cordas com outros dias.** O Dia #103 (escolher a fila errada) tratou da fila do supermercado. O Dia #109 (o elevador chegar no sentido errado) tem a mesma estrutura de hoje, em que a posição de quem observa muda o que ele vê.
+
+**Fator ×0,80:** não se aplica. Os 70% e os 65% são respostas a um vídeo dentro de um experimento, não um levantamento de população.
+
+**Reuso a registrar, não declarado no notebook:** Donald Redelmeier já assina três fontes do #035 (com Kahneman). Outro assunto, mesmo pesquisador.
+
+**Erratum de commit:** `628a4e9` traz "Redman & Redelmeier 1999". O certo é **Redelmeier & Tibshirani 1999**, como está no notebook. Não reescrever o histórico.
+
+### #191 · Qual a probabilidade de o rótulo mudar o gosto do refrigerante?
+`dia-191-rotulo-muda-o-gosto.ipynb`
+
+- **Koenigs & Tranel (2008).** *Social Cognitive and Affective Neuroscience* 3(1), 1-6. N: 44 pessoas. 16 sem lesão, 16 com lesão fora do córtex pré-frontal ventromedial (os dois grupos de comparação, 32 pessoas) e 12 com lesão nessa área. Desenho: 20 provas às cegas e 40 com rótulo por pessoa. No teste com rótulo, o mesmo refrigerante nos dois copos. Achado usado: Às cegas, 55% e 57% das escolhas na Pepsi nos grupos de comparação. Com rótulo, 60% e 61% no copo marcado Coca, 54% e 52% no copo marcado Pepsi. 10 de 32 pessoas de comparação escolheram o copo marcado Pepsi 15 ou mais vezes em 20, contra 9 de 12 pacientes (Fisher, 1%). Papel: Central.
+- **McClure, Li, Tomlin, Cypert, Montague & Montague (2004).** *Neuron* 44(2), 379-387. N: 67 pessoas em quatro grupos (16, 17, 16 e 18). Desenho: Testes às cegas e com rótulo, parte deles na ressonância magnética. No teste com rótulo, Coca nos dois copos (grupo 3) ou Pepsi nos dois (grupo 4). Achado usado: Às cegas, sem preferência clara por nenhuma das duas. A marca que a pessoa declarava preferir não previu a escolha às cegas (r² = 0,14, p = 0,16). O rótulo Coca mudou a escolha (U = 191,5, p < 0,05). O rótulo Pepsi, não (p = 0,82). Papel: Apoio.
+
+**Leitura das fontes.** Koenigs & Tranel foi lido no texto completo (PMC) em 18/12 e relido em 21/12, inclusive o método do teste com rótulo e o critério de 15 em 20. McClure et al. foi lido no texto completo (ScienceDirect). O artigo de 2004 não traz a porcentagem do teste com rótulo, só um histograma (figura 3C). **O "73%" que circula na internet vem de uma palestra do autor, relatada num blog, e não está no artigo.** Não foi usado.
+
+**Sobre o segundo estudo.** McClure et al. é o segundo estudo, do mesmo país e com o mesmo desenho básico. Não localizei uma réplica fora dos EUA. O artigo de 2008 não traz a contagem de escolhas por pessoa. Por isso o modelo próprio deste dia reconstrói a variação entre pessoas a partir de dois números publicados.
+
+**Cordas com outros dias.** O #152 (tênis novo) mediu a mesma coisa no corpo. O mesmo tênis apresentado como "de elite" foi preferido por 21 de 24 corredoras, com gasto de energia igual. O #164 ("proibir" e "não permitir") mostrou que a palavra muda a resposta, e aqui o rótulo muda a escolha.
+
+**Fator ×0,80:** não se aplica. São escolhas observadas em laboratório, não proporção de questionário.
+
+### #192 · Qual a probabilidade de um homem de mais de 2,13 m jogar na NBA?
+`dia-192-sete-pes-na-nba.ipynb`
+
+- **Fryar et al. (2025), *Anthropometric Reference Data for Children and Adults: United States, August 2021–August 2023*.** NCHS, Vital and Health Statistics, Series 3, nº 50 (Tabela 7, homens). N: 287 homens de 20 a 29 anos e 385 de 30 a 39 (NHANES, altura medida). Desenho: Pesquisa nacional por amostra com exame físico. Achado usado: 20 a 29 anos: média 176,3 cm, P5 162,0, P95 188,1. 30 a 39 anos: média 176,1, P5 163,6, P95 187,1. Papel: Central.
+- **NCD Risk Factor Collaboration (2016), *A century of trends in adult human height*.** *eLife* 5, e13410. N: 1.472 estudos, 18,6 milhões de pessoas medidas, 200 países. Desenho: Reanálise de estudos populacionais com altura medida. Achado usado: A altura média dos homens americanos parou de crescer. Para os nascidos em 1996, cerca de 177,5 cm aos 18 anos. Papel: Apoio.
+
+**Dados que não são estudos.** População masculina dos EUA de 20 a 39 anos em julho de 2024: **46.672.479** (Census Bureau, estimativas por idade simples, Vintage 2024, conferido na planilha). Jogadores com 2,13 m ou mais nos elencos da NBA: **42**, dos quais **19 com nacionalidade americana** (16 só americanos e 3 com dupla nacionalidade), todos com idade entre 20 e 39 anos (lista do site LowkeyNBA, outubro de 2026, montada a partir das alturas oficiais da liga; contagem secundária). O "um em seis" (17%) é uma estimativa de Pablo S. Torre na *Sports Illustrated* (2011), repetida por David Epstein em *The Sports Gene* (2013). Não é artigo revisado por pares e entra só como comparação.
+
+**Leitura das fontes.** O relatório do NCHS foi lido no PDF, Tabela 7. O artigo do NCD-RisC foi lido no resumo, e o valor de 177,5 cm vem da reportagem da Associated Press sobre o artigo, não da tabela suplementar. Por isso ele entra só como teste de sensibilidade da média.
+
+**Sobre o segundo estudo.** O NCD-RisC é internacional e independente do NHANES em parte das fontes. Ele não mede a cauda da altura, só a média. Não localizei estudo revisado por pares que meça diretamente quantos americanos têm 2,13 m ou mais.
+
+**Cordas com outros dias.** O #149 mostrou que cada centímetro a mais vale salário. O #076 usou a NBA para medir o efeito do fuso horário. Aqui a altura é o próprio evento raro.
+
+**Fator ×0,80:** não se aplica. Altura medida e contagem de elencos.
+
+### #193 · Qual a probabilidade de o fim da viagem passar mais rápido que o começo?
+`dia-193-fim-da-viagem.ipynb`
+
+- **Avni-Babad & Ritov (2003), *Routine and the perception of time*.** *Journal of Experimental Psychology: General* 132(4), 543-550. N: Seis estudos. Estudo 5: 41 hóspedes do Club Med de Eilat (Israel), estadias de 3 ou 4 dias. Estudo 3: 93 estudantes. Desenho: Estudo 5: no check-out, cada hóspede disse qual terço da estadia passou mais rápido e deu nota à velocidade de cada terço. Estudo 3: tarefa rotineira ou variada, julgada com ou sem aviso prévio. Achado usado: Estudo 5: 21 de 41 disseram o último terço, 15 o do meio e 5 o primeiro (χ²(2) = 9,56, p < 0,01). Notas médias de velocidade 3,54, 4,10 e 4,37. Estudo 3: com aviso prévio a rotina pareceu mais longa (161,7 contra 118,2), sem aviso pareceu mais curta (118,3 contra 147,7), F(1, 89) = 12,73, p < 0,001. Papel: Central.
+- **Faber & Gennari (2015), *In search of lost time: reconstructing the unfolding of events from memory*.** *Cognition* 143, 193-202. N: Não conferido (texto completo não acessível daqui). Desenho: Sequências de mesma duração de relógio, com número e semelhança de subeventos variados, lembradas depois. Achado usado: Mais subeventos, e subeventos menos parecidos entre si, fazem a duração ser lembrada como mais longa. Papel: Apoio.
+
+**Leitura das fontes.** Avni-Babad & Ritov foi lido no texto completo (cópia da autora na Universidade Hebraica) em 18/12. Faber & Gennari foi lido só no resumo do artigo e no resumo da tese de doutorado da primeira autora (Universidade de York, 2015). O N e as estatísticas não foram conferidos, por isso nenhum número dele entra no modelo.
+
+**Sobre o segundo estudo.** O estudo de Faber & Gennari é do Reino Unido, de outro grupo e com outro método (laboratório, sequências controladas). Ele dá o mecanismo (novidade alonga a lembrança), não a proporção de viajantes. Não localizei réplica do estudo das férias.
+
+**Cordas com outros dias.** O #047 tratou do tempo que acelera com a idade. O mecanismo é vizinho (menos novidade, tempo mais curto na lembrança), mas aqui a escala é uma viagem, não uma vida. O #190 mostrou outra ilusão de velocidade, a da faixa ao lado.
+
+**Fator ×0,80:** não se aplica. É julgamento de percepção de tempo, não proporção de comportamento relatado.
+
+**Pendência:** N de Faber & Gennari não conferido.
+
+### #194 · Qual a probabilidade de o presente valer o que você pagou?
+`dia-194-presente-vale-o-preco.ipynb`
+
+- **Solnick & Hemenway (1996), *The deadweight loss of Christmas: comment*.** *American Economic Review* 86(5), 1299-1305. N: 209 pessoas (estudantes e funcionários de uma escola de saúde pública e público em estações de Boston e Filadélfia). Desenho: Questionário sobre até três presentes de Natal de cada pessoa: preço estimado e valor para quem recebeu. Achado usado: Rendimento mediano de 111% (média de 214%, puxada por valores extremos). Pouco mais da metade dos presentes valeu mais que o preço, 21% valeram o preço e 28% valeram menos. Papel: Central (número por presente).
+- **Waldfogel (1993), *The deadweight loss of Christmas*.** *American Economic Review* 83(5), 1328-1336. N: Pesquisa 1: 86 alunos de Yale. Pesquisa 2: 58 alunos, 278 presentes. Desenho: Questionário. Pesquisa 1 perguntou quanto pagariam; pesquisa 2, quanto dinheiro deixaria a pessoa indiferente. Achado usado: Rendimento médio de 66,1% (EP 3,3) na pesquisa 1 e 87,1% (EP 3,2) na pesquisa 2; 83,9% (EP 2,8) nos 246 presentes que não eram dinheiro. Por quem deu: amigos 98,8%, namorado ou namorada 91,7%, pais 86,5%, irmãos 86,2%, tios 64,4%, avós 62,9%. Papel: Contraponto.
+- **List & Shogren (1998), *The deadweight loss of Christmas: comment*.** *American Economic Review* 88(5), 1350-1355. N: 36 pessoas, 244 presentes. Desenho: Os mesmos presentes avaliados por questionário, por leilão hipotético e por leilão com dinheiro de verdade. Achado usado: Rendimento de 99,2% no questionário, 100,6% no leilão hipotético, 121,0% por pessoa e 134,9% por presente no leilão real. Papel: Apoio.
+
+**Leitura das fontes.** Waldfogel (1993) e List & Shogren (1998) foram lidos no texto completo em 18/12. **Solnick & Hemenway (1996) não foi lido no original.** A mediana de 111%, a média de 214% e as 209 pessoas aparecem em vários textos que citam o artigo, inclusive no artigo de List & Shogren e num artigo revisado de 2009 (Principe & Eisenhauer). **A divisão por presente (pouco mais da metade acima do preço, 21% no preço, 28% abaixo) vem de um único texto de divulgação econômica** e precisa ser conferida no PDF antes da publicação.
+
+**Sobre o segundo estudo.** Os três estudos são dos EUA. Um estudo de 2009 com 105 universitários de Nova York, que conferiu o preço real de 476 presentes, achou rendimento médio de cerca de 92% (Principe & Eisenhauer, *Journal of Socio-Economics*), mas não dá a divisão por presente, e por isso fica fora do modelo.
+
+**Cordas com outros dias.** O #187 mostrou que gastar com o outro faz bem a quem dá. Aqui a pergunta é se faz bem ao dinheiro.
+
+**Fator ×0,80:** não se aplica. É valoração declarada de presentes, não proporção de comportamento socialmente desejável (alerta 69).
+
+**Homônimo:** Joel Waldfogel (aqui) não é a Waldfogel citada no #071, comentarista de Milkie 2015.
+
+**Pendência:** Solnick & Hemenway 1996, fonte central, não foi lido no original. A divisão por presente vem de um único texto de divulgação.
+
+### #195 · Qual a probabilidade de nevar no Natal?
+`dia-195-neve-no-natal.ipynb`
+
+- **Durre & Squires (2015), *White Christmas? An application of NOAA's 1981–2010 Daily Normals*.** *Bulletin of the American Meteorological Society*, nov. 2015, 1853-1858. N: Milhares de estações dos EUA, 1981-2010. Desenho: Probabilidade empírica de neve no chão, com janela de 29 dias (11/12 a 8/1) suavizada. Achado usado: Chance acima de 50% só no norte do país e nas montanhas do oeste; neve caindo no dia 25 abaixo de 25% na maior parte do país. Papel: Central (método).
+- **NOAA/NCEI, Normais Climatológicas 1991-2020 (mapa do Natal branco).** Dado oficial. N: Cerca de 15 mil estações. Desenho: Mesmo método, período 1991-2020. Achado usado: Duluth 92,2%, Minneapolis 73,6%, Burlington 62,3%, Buffalo 52,7%, Salt Lake City 47,9%, Denver 34,0%, Chicago 33,5%, Nova York (Central Park) 13,2%, Seattle 3,7%, Phoenix 0%; Atlanta abaixo de 10%. Papel: Central (cidades).
+- **Northeast Regional Climate Center (Cornell, NOAA).** Dado oficial. N: Estações do nordeste, 1991-2020. Desenho: Só o dia 25 de dezembro, sem janela. Achado usado: Central Park 4%, Washington 3%. Papel: Apoio (contraste de método).
+- **National Weather Service, escritório de Peachtree City (Atlanta).** Registro oficial. N: Registros desde o fim do século 19. Desenho: Neve medida no aeroporto no dia 25. Achado usado: Neve mensurável só em 1882 (cerca de 0,3 polegada) e em 2010 (1,3 polegada); traço de neve 13 vezes. Papel: Central (Atlanta).
+
+**Leitura das fontes.** O artigo de Durre & Squires foi lido no PDF do repositório da NOAA. Os valores por cidade das Normais 1991-2020 foram lidos numa tabela de divulgação que cita a NOAA (Farmers' Almanac, dezembro de 2026); Chicago, Minneapolis, Denver e Nova York batem com a reportagem da CBS. Os dados de Atlanta vêm da página do NWS sobre o Natal de 2010 e de reportagens locais que citam o NWS. As fontes divergem entre 1881 e 1882 para o caso antigo; uso 1882, que é o ano com valor medido. A série diária da estação (GHCN-Daily) não pôde ser baixada deste ambiente.
+
+**Sobre o segundo estudo.** Não há réplica independente das probabilidades da NOAA no sentido de um estudo; o contraste com a conta do NRCC, que usa a mesma base com outro método, cumpre o papel de mostrar quanto o número depende da escolha.
+
+**Cordas com outros dias.** O #188 tratou de raio duas vezes no mesmo lugar e o #118 da previsão que exagera a chuva. Aqui o evento raro é a neve, e a lição de método é parecida com a do #192: com poucos casos, a escolha da janela muda o número.
+
+**Fator ×0,80:** não se aplica. Dado medido.
+
+### #196 · Qual a probabilidade de você aproveitar mais o tempo junto quando sabe que ele vai acabar?
+`dia-196-tempo-que-acaba.ipynb`
+
+- **Layous, Kurtz, Chancellor & Lyubomirsky (2018), *Reframing the ordinary: imagining time as scarce increases well-being*.** *Journal of Positive Psychology* 13(3), 301-308. N: 139 universitários sorteados; 117 ao fim da intervenção e 111 no seguimento. Desenho: Experimento de quatro semanas e duas de seguimento: metade imaginou que se mudaria em breve e viveu o mês como se fosse o último na cidade, metade só registrou o dia a dia. Achado usado: Bem-estar cresceu mais no grupo da escassez: γ = 0,11, IC 95% [0,002; 0,22], p = 0,05, d = 0,25. Papel: Central.
+- **Kurtz (2008), *Looking to the future to appreciate the present*.** *Psychological Science* 19(12), 1238-1241. N: Formandos a seis semanas da formatura (67, segundo divulgação; não conferido). Desenho: Durante duas semanas escreveram sobre a faculdade, com a formatura apresentada como próxima ("cerca de 1.200 horas") ou distante ("um décimo de ano"). Achado usado: O grupo da formatura próxima fez mais atividades da faculdade e relatou mais felicidade. Papel: Apoio.
+
+**Leitura das fontes.** Layous et al. foi lido no texto completo (eScholarship) em 18/12. Há uma inconsistência no artigo: a seção de desenho fala em 70 no grupo da escassez e 69 no controle, e o resumo e a tabela dizem o contrário; o total de 139 não muda. Kurtz (2008) foi lido no resumo e em divulgações da Association for Psychological Science; o N de 67 aparece só em texto de divulgação. A tese de doutorado da autora, com três estudos, diz que os resultados **não foram inteiramente consistentes** entre eles.
+
+**Sobre o segundo estudo.** Os dois estudos são dos EUA e com universitários, e Kurtz é coautora dos dois. Não localizei réplica independente com outra população.
+
+**Cordas com outros dias.** O #187 mostrou que gastar com o outro traz bem-estar. O #193 mostrou que o fim da viagem passa mais rápido. Aqui a pergunta é o que fazer com esse fim que corre.
+
+**Fator ×0,80:** não se aplica. É experimento com sorteio, e o efeito é a diferença entre grupos.
+
+**Pendência:** N de Kurtz 2008 (67) só aparece em divulgação.
+
+### #197 · Qual a probabilidade de a maior parte do tempo com o seu filho já ter passado?
+`dia-197-tempo-com-o-filho.ipynb`
+
+- **U.S. Bureau of Labor Statistics, *How parents used their time in 2021* (American Time Use Survey).** *The Economics Daily*, BLS, 2022. N: Amostra nacional da ATUS 2021 (pais com filhos menores de 18 em casa). Desenho: Diário de 24 horas; tempo acordado com os próprios filhos que moram na casa, por idade do filho. Achado usado: Horas por dia: filhos de 0 a 5 anos, 6,49 (mães 7,51, pais 5,32); de 6 a 12, 5,05 (mães 5,71, pais 4,24); de 13 a 17, 3,43 (mães 3,80, pais 2,99). Papel: Central.
+- **Our World in Data, *Who do Americans spend time with over their lives?* (ATUS 2010-2024).** Base de dados de divulgação científica. N: Todos os adultos americanos da ATUS. Desenho: Tempo diário com cada tipo de pessoa por idade do adulto. Achado usado: O tempo com os filhos tem pico perto dos 30 a 40 anos do adulto e cai depois. Papel: Apoio (contexto).
+
+**Leitura das fontes.** A tabela da BLS foi lida na página do *The Economics Daily* em 18/12. O gráfico do Our World in Data foi lido só como contexto e nenhum número dele entra no modelo. Os microdados de 2023 a 2025, que permitiriam refazer a conta fora do ano de pandemia, não puderam ser baixados deste ambiente.
+
+**Sobre o segundo estudo.** Não localizei estudo revisado por pares que meça o tempo dos pais com os filhos adultos em horas por dia, com o mesmo método. A parte da vida adulta é premissa minha, declarada e testada numa faixa larga.
+
+**Cordas com outros dias.** O #071 tratou da quantidade de tempo com os filhos (Milkie et al. 2015), o #014 da distância e o vínculo materno, e o #181 de três meses longe mudarem o filho. Aqui o ângulo é a fração acumulada ao longo da vida.
+
+**Fator ×0,80:** não se aplica. É diário de uso do tempo, não proporção de comportamento declarado.
+
+**Reuso a registrar:** a ATUS (BLS) já foi usada no #144 e no #146, em outras tabelas.
+
+### #198 · Qual a probabilidade de o seu voo de fim de ano atrasar?
+`dia-198-voo-atrasado.ipynb`
+
+- **U.S. Department of Transportation, *Air Travel Consumer Report*, fevereiro de 2026 (dados de dezembro de 2025, coletados pelo BTS).** Relatório oficial. N: 644.987 voos domésticos em dezembro de 2025; 7.736.770 no ano. Desenho: Registro obrigatório de cada voo das maiores companhias. Achado usado: No horário: 71,7% em dezembro e 76,4% no ano. Cancelados: 1,6% em dezembro. Causas do atraso em dezembro (parcela de todos os voos): avião anterior atrasado 10,28%, companhia 8,15%, sistema aéreo 6,94%, tempo extremo 0,96%, segurança 0,05%. Chegadas no horário: Atlanta 76,3%, Orlando 70,1%, Miami 74,4%; partidas: Atlanta 70,7%, Orlando 69,0%, Miami 73,6%. Papel: Central.
+- **Kafle & Zou (2016), *Modeling flight delay propagation: a new analytical-econometric approach*.** *Transportation Research Part B* 93, 520-542. N: Voos domésticos dos EUA. Desenho: Modelo analítico e econométrico do atraso que passa de um voo ao seguinte. Achado usado: O atraso de um voo se espalha para os seguintes do mesmo avião, e a folga entre voos é o que segura a propagação. Papel: Apoio (mecanismo).
+
+**Leitura das fontes.** O relatório do Departamento de Transportes foi lido no PDF (tabelas 1, 5, 6 e 7). Kafle & Zou foi lido no resumo; nenhum número dele entra no modelo. Os microdados voo a voo do BTS (TranStats) não puderam ser baixados deste ambiente.
+
+**Sobre o segundo estudo.** Não localizei estudo revisado por pares com a taxa de atraso de dezembro em particular. Kafle & Zou entra só como explicação de por que o avião anterior é a maior causa.
+
+**Cordas com outros dias.** O #190 tratou da fila ao lado que parece andar mais rápido, outra espera de estrada. O #193 tratou do tempo que corre no fim da viagem.
+
+**Fator ×0,80:** não se aplica. É registro oficial de cada voo.
+
+### #199 · Qual a probabilidade de a sua resolução de Ano-Novo durar um ano?
+`dia-199-resolucao-de-ano-novo.ipynb`
+
+- **Oscarsson, Carlbring, Andersson & Rozental (2020), *A large-scale experiment on New Year's resolutions: approach-oriented goals are more successful than avoidance-oriented goals*.** *PLOS ONE* 15(12), e0234097. N: 1.066 participantes na Suécia; 1.062 analisados, sorteados em três grupos (392 sem apoio, 364 com algum apoio, 306 com apoio ampliado). Desenho: Experimento de um ano, com acompanhamento mensal e sucesso autoavaliado (70% ou mais numa escala de 0 a 100%). Achado usado: Um ano depois, 68,7% responderam, e 54,7% dos que responderam se consideraram bem-sucedidos. Aproximação 58,9% contra evitação 47,1% (χ²(1, N = 730) = 9,35, p = 0,002). Sucesso entre os que responderam: 88,8% em janeiro, 75,1% em março, 67,8% em junho. Resoluções mais comuns: saúde física 33%, perda de peso 20%, alimentação 13%. Papel: Central.
+- **Norcross & Vangarelli (fim dos anos 1980), citado em Oscarsson et al.** Revista não conferida. N: 200 pessoas com resoluções, nos EUA. Desenho: Acompanhamento por dois anos. Achado usado: Mantinham a resolução 77% depois de uma semana, 55% depois de um mês, 43% em três meses, 40% em seis meses e 19% em dois anos. Papel: Apoio.
+
+**Leitura das fontes.** Oscarsson et al. foi lido no texto completo (PMC) em 18/12. O estudo de Norcross foi lido só como citado em Oscarsson; o original não foi lido. A contagem de 730 que responderam ao fim do ano vem do N do qui-quadrado e bate com 68,7% de 1.062.
+
+**Sobre o segundo estudo.** Norcross & Vangarelli é dos EUA, de outra época e com outro desenho, o que atende à regra do segundo estudo de outro país. Os dois apontam para a mesma ordem de grandeza ao fim de um ano.
+
+**Cordas com outros dias.** O #050 e o #058 trataram de recomeçar na segunda-feira (Dai, Milkman & Riis 2014), o #045 das intenções de implementação, e o #017 do efeito "ah, que se dane". Nenhum autor se repete.
+
+**Fator ×0,80:** sim, com nota. O sucesso é autoavaliado por quem fez a promessa, o caso clássico em que a pessoa tende a se ver melhor do que foi. O fator é aplicado nos dois braços (aproximação e evitação) para não distorcer a comparação.
+
+**REUSO DE FONTE CENTRAL, NÃO DECLARADO NO NOTEBOOK.** Oscarsson et al. 2020 já foi fonte central do **#031**, com os mesmos 58,9% contra 47,1%, e a curva de 77%, 55%, 40% e 19% também já saiu lá. O notebook do #199 diz "Nenhum autor se repete", e isso está errado. **Corrigir a frase e declarar a corda com o #031 antes de publicar em 29/12.**
+
+**Referência que faltava:** Norcross, J. C. & Vangarelli, D. J. (1988). The resolution solution: Longitudinal examination of New Year's change attempts. *Journal of Substance Abuse* 1(2), 127-134 (já conferida na errata do #031). O ponto de 43% aos três meses não foi localizado no resumo.
+
+### #200 · Qual a probabilidade de o tempo voar quando você está feliz?
+`dia-200-tempo-voa.ipynb`
+
+- **Sackett, Meyvis, Nelson, Converse & Sackett (2010), *You're having fun when time flies: the hedonic consequences of subjective time progression*.** *Psychological Science* 21(1), 111-117. N: Sete estudos. 1a: 37; 1b: 79; 2: 99; 3: 106; 4b: 64; 5: 60. Desenho: Experimentos com relógio manipulado (tarefa, barulho irritante, música favorita). Achado usado: 1a: nota 3,75 contra 2,72, t(35) = 2,36, p = 0,024, d = 0,80. 1b: 3,30 contra 2,61, p = 0,006, d = 0,67. No 2, o barulho incomodou menos com o relógio acelerado (p = 0,019). No 4b, quem leu que o ditado é falso perdeu o efeito. No 5, uma explicação alternativa para a distorção do tempo apagou o efeito. Papel: Central.
+- **Droit-Volet & Wearden (2015).** *Acta Psychologica* 156, 77-82. N: 15 jovens e 14 idosos. Desenho: Amostragem de experiências pelo celular no dia a dia. Achado usado: O estado de ânimo e a atenção na atividade predizem a sensação de o tempo passar rápido. Papel: Apoio (direção do ditado).
+
+**Leitura das fontes.** Sackett et al. foi lido no texto completo (repositório da Universidade de St. Thomas) em 18/12. No Estudo 3, o grau de liberdade F(1, 173) sugere cerca de 178 pessoas, e não 106; é uma inconsistência do artigo, e o Estudo 3 não entra no modelo. Droit-Volet & Wearden foi lido só como descrito em comentários publicados e artigos posteriores; nenhum número dele entra no modelo, e a comparação entre jovens e idosos, tema do #047, fica de fora.
+
+**Sobre o segundo estudo.** Droit-Volet & Wearden é francês e britânico, com outro método (vida real, sem manipulação) e testa a direção clássica do ditado. A amostra é muito pequena. Não localizei réplica independente de Sackett et al.
+
+**Cordas com outros dias.** O #047 tratou do tempo que acelera com a idade, o #193 do fim da viagem que passa mais rápido. Leif Nelson, um dos autores, depois se tornou um dos nomes do movimento por replicação na psicologia.
+
+**Fator ×0,80:** não se aplica. É experimento com sorteio.
+
+**Homônimo:** Leif Nelson (aqui) não é o C. Nelson de Grove et al. 2000 (#039).
+
+### Na gaveta · Qual a probabilidade de uma maçã por dia manter o médico longe?
+`dia-185-maca-por-dia.ipynb`. Montado para o #185 e trocado pelo peso nas festas. Sem commit.
+
+- **Davis, Bynum & Sirovich (2015).** *JAMA Internal Medicine* 175(5), 777-783. N: 8.399 adultos (753 comem maçã). Evitaram o médico 39,0% contra 33,9%; OR ajustada 1,19 [0,93; 1,53]. Fonte única, sem replicação. **Fonte livre para uso futuro.**
+
+## Reusos deste bloco que pedem ação
+
+1. **#199:** Oscarsson 2020 e Norcross & Vangarelli já saíram no #031. Declarar antes de 29/12.
+2. **#187, #190 e #184:** reuso de autor (Aknin, Redelmeier e Daniel Gilbert) não declarado no notebook publicado. Fica registrado aqui.
+3. **Reserva "sobrevivência dos 100 dias":** esgotada depois do #199. Não repropor.
+
+## Arquivos de dados: o que falta e de onde baixar
+
+Levantamento de 24/12/2026 na pasta do Mac. **Oito pastas que os notebooks leem não existem mais no Mac nem no GitHub.** Os números publicados não mudam, mas o notebook não roda sem elas.
+
+| Pasta perdida | Dia | O que ainda permite refazer |
+|---|---|---|
+| `dados113` | #113 | `doi_10_5061_dryad_g7b40__v20151007.zip`, na pasta do bloco #091 a #120 (Dryad, doi:10.5061/dryad.g7b40) |
+| `dados115` | #115 | `dataverse_files.zip`, na mesma pasta (Harvard Dataverse, doi:10.7910/DVN/YKBODN) |
+| `dados146` | #146 | `atussum-2021.zip`, `atusact-2021.zip`, `atuswho-2021.zip` e `wbresp-2021.zip` (BLS, ATUS 2021) |
+| `dados148` | #148 | `3qwsm-osfstorage-data-archive.zip` (OSF, projeto 3qwsm) |
+| `dados149` | #149 | `PNS_2019_20220525.zip` e `Dicionario_e_input_20220530.zip` (IBGE, PNS 2019); o próprio notebook lê os dois |
+| `dados151` | #151 | os mesmos dois zips da PNS 2019 |
+| `dados171` | #171 | nada local; Dataset S1 de Lorenz et al. 2011, no site da *PNAS* |
+| `dados172` | #172 | nada local; OSF, osf.io/v8frw |
+
+**Não apagar esses zips antes de refazer as pastas.** Juntos somam cerca de 36 MB.
+
+**Dados que notebooks publicados leem e que não estão no GitHub:** `megasena_caixa_ate_3005.csv` (#104 e #112), `campeonato-brasileiro-full.csv` (#117), `inep_censo_superior_computacao_por_sexo.csv` (#123), `pns2019_cachorro_gato.csv` (#125), `censo2022_moradores_idade.csv`, `censo_banheiro_brasil.csv` e `censo_banheiro_uf_2022.csv` (#130), `Prize-winning paper record.csv` e `nobel_laureates_v1.csv` (#133), `atussum_2025.dat` (#144 e #146).
+
+**Brutos grandes que nenhum notebook lê:** microdados do Censo da Educação Superior de 2022 e 2024 e sinopse de 2022 (INEP; o resumo usado no #123 é o CSV acima) e `wzymh-osfstorage-archive.zip` (OSF, osf.io/wzymh; os três CSVs usados no #168 estão extraídos em `dados168` com o mesmo tamanho).
+
+---
+
+*365 Probabilidades — livro-caixa de fontes, #001 a #200. Consolidado em 25/09/2026, atualizado em 03/10, 12/11, 10/12 e 24/12/2026.*

@@ -1,0 +1,313 @@
+{
+ "dia": 170,
+ "numeros": [
+  {
+   "nome": "wiles_n",
+   "valor": 487,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "consultores"
+  },
+  {
+   "nome": "wiles_ia",
+   "valor": 260,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "com ChatGPT"
+  },
+  {
+   "nome": "wiles_sem",
+   "valor": 227,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "sem ChatGPT"
+  },
+  {
+   "nome": "wiles_cientistas",
+   "valor": 44,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "cientistas de dados"
+  },
+  {
+   "nome": "prog_sem",
+   "valor": 37,
+   "tipo": "proporcao",
+   "fonte": "publicado",
+   "rotulo": "programacao sem IA"
+  },
+  {
+   "nome": "prog_com",
+   "valor": 86,
+   "tipo": "proporcao",
+   "fonte": "publicado",
+   "rotulo": "programacao com IA"
+  },
+  {
+   "nome": "prog_atras_sem",
+   "valor": 63,
+   "tipo": "diferenca",
+   "fonte": "conta propria",
+   "rotulo": "pontos atras, sem IA"
+  },
+  {
+   "nome": "prog_atras_com",
+   "valor": 14,
+   "tipo": "diferenca",
+   "fonte": "conta propria",
+   "rotulo": "pontos atras, com IA"
+  },
+  {
+   "nome": "ef_prog",
+   "valor": 49,
+   "tipo": "diferenca",
+   "fonte": "publicado",
+   "rotulo": "efeito na programacao, pp"
+  },
+  {
+   "nome": "est_sem",
+   "valor": 68,
+   "tipo": "proporcao",
+   "fonte": "publicado",
+   "rotulo": "estatistica sem IA"
+  },
+  {
+   "nome": "est_com",
+   "valor": 88,
+   "tipo": "proporcao",
+   "fonte": "publicado",
+   "rotulo": "estatistica com IA"
+  },
+  {
+   "nome": "ef_est",
+   "valor": 20,
+   "tipo": "diferenca",
+   "fonte": "publicado",
+   "rotulo": "efeito na estatistica, pp"
+  },
+  {
+   "nome": "prev_sem",
+   "valor": 57,
+   "tipo": "proporcao",
+   "fonte": "publicado",
+   "rotulo": "previsao sem IA"
+  },
+  {
+   "nome": "prev_com",
+   "valor": 74,
+   "tipo": "proporcao",
+   "fonte": "publicado",
+   "rotulo": "previsao com IA"
+  },
+  {
+   "nome": "ef_prev",
+   "valor": 17,
+   "tipo": "diferenca",
+   "fonte": "publicado",
+   "rotulo": "efeito na previsao, pp"
+  },
+  {
+   "nome": "ganho_medio",
+   "valor": 0.0,
+   "tipo": "media",
+   "fonte": "conta propria",
+   "rotulo": "ganho medio das cinco perguntas"
+  },
+  {
+   "nome": "ganho_ic_lo",
+   "valor": -3.2,
+   "tipo": "ic",
+   "fonte": "conta propria",
+   "rotulo": "IC inferior do ganho"
+  },
+  {
+   "nome": "ganho_ic_hi",
+   "valor": 3.2,
+   "tipo": "ic",
+   "fonte": "conta propria",
+   "rotulo": "IC superior do ganho"
+  },
+  {
+   "nome": "p_aprendeu",
+   "valor": 50,
+   "tipo": "proporcao",
+   "fonte": "conta propria",
+   "rotulo": "P de ter aprendido algo"
+  },
+  {
+   "nome": "p_cinco_pontos",
+   "valor": 0.1,
+   "tipo": "proporcao",
+   "fonte": "conta propria",
+   "rotulo": "P de 5 pontos ou mais"
+  },
+  {
+   "nome": "shen_n",
+   "valor": 52,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "programadores"
+  },
+  {
+   "nome": "shen_dif",
+   "valor": 4.15,
+   "tipo": "media",
+   "fonte": "publicado",
+   "rotulo": "pontos a menos no teste"
+  },
+  {
+   "nome": "shen_total",
+   "valor": 27,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "pontos do teste"
+  },
+  {
+   "nome": "shen_duelo",
+   "valor": 70,
+   "tipo": "proporcao",
+   "fonte": "conta propria",
+   "rotulo": "duelos a favor de quem aprendeu sem IA"
+  },
+  {
+   "nome": "shen_duelo_lo",
+   "valor": 55,
+   "tipo": "ic",
+   "fonte": "conta propria",
+   "rotulo": "IC inferior"
+  },
+  {
+   "nome": "shen_duelo_hi",
+   "valor": 82,
+   "tipo": "ic",
+   "fonte": "conta propria",
+   "rotulo": "IC superior"
+  },
+  {
+   "nome": "faixa_baixa_lo",
+   "valor": 24,
+   "tipo": "proporcao",
+   "fonte": "publicado",
+   "rotulo": "acerto de quem delegou, piso"
+  },
+  {
+   "nome": "faixa_baixa_hi",
+   "valor": 39,
+   "tipo": "proporcao",
+   "fonte": "publicado",
+   "rotulo": "acerto de quem delegou, teto"
+  },
+  {
+   "nome": "faixa_alta_lo",
+   "valor": 65,
+   "tipo": "proporcao",
+   "fonte": "publicado",
+   "rotulo": "acerto de quem perguntou, piso"
+  },
+  {
+   "nome": "faixa_alta_hi",
+   "valor": 86,
+   "tipo": "proporcao",
+   "fonte": "publicado",
+   "rotulo": "acerto de quem perguntou, teto"
+  },
+  {
+   "nome": "bastani_n",
+   "valor": 1000,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "alunos na Turquia"
+  },
+  {
+   "nome": "bastani_pratica_comum",
+   "valor": 48,
+   "tipo": "proporcao",
+   "fonte": "publicado",
+   "rotulo": "ChatGPT comum na pratica"
+  },
+  {
+   "nome": "bastani_pratica_tutor",
+   "valor": 127,
+   "tipo": "proporcao",
+   "fonte": "publicado",
+   "rotulo": "tutor na pratica"
+  },
+  {
+   "nome": "bastani_prova",
+   "valor": 17,
+   "tipo": "proporcao",
+   "fonte": "publicado",
+   "rotulo": "ChatGPT comum na prova, pior"
+  },
+  {
+   "nome": "autor_n",
+   "valor": 133,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "advogados de patente"
+  },
+  {
+   "nome": "autor_escritorios",
+   "valor": 11,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "escritorios"
+  },
+  {
+   "nome": "autor_anos",
+   "valor": 7,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "corte de senioridade, anos"
+  },
+  {
+   "nome": "autor_senior",
+   "valor": 62,
+   "tipo": "proporcao",
+   "fonte": "conta propria",
+   "rotulo": "duelos dos seniores"
+  },
+  {
+   "nome": "autor_todos",
+   "valor": 59,
+   "tipo": "proporcao",
+   "fonte": "conta propria",
+   "rotulo": "duelos de todos"
+  },
+  {
+   "nome": "autor_junior",
+   "valor": 49,
+   "tipo": "proporcao",
+   "fonte": "conta propria",
+   "rotulo": "duelos dos juniores"
+  },
+  {
+   "nome": "meses",
+   "valor": 3,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "meses de experimento"
+  },
+  {
+   "nome": "grupo_min",
+   "valor": 2,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "menor grupo de padrao de uso"
+  },
+  {
+   "nome": "grupo_max",
+   "valor": 7,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "maior grupo de padrao de uso"
+  },
+  {
+   "nome": "limiar_cinco",
+   "valor": 5,
+   "tipo": "limiar",
+   "fonte": "conta propria",
+   "rotulo": "corte de 5 pontos usado no modelo"
+  }
+ ]
+}

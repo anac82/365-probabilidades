@@ -1,0 +1,243 @@
+{
+ "dia": 173,
+ "numeros": [
+  {
+   "nome": "provas",
+   "valor": 503358,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "provas analisadas"
+  },
+  {
+   "nome": "alunos",
+   "valor": 51555,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "alunos"
+  },
+  {
+   "nome": "media",
+   "valor": 60.32,
+   "tipo": "media",
+   "fonte": "publicado",
+   "rotulo": "nota media"
+  },
+  {
+   "nome": "dp",
+   "valor": 16.66,
+   "tipo": "efeito",
+   "fonte": "publicado",
+   "rotulo": "desvio-padrao da nota"
+  },
+  {
+   "nome": "d_1330",
+   "valor": 0.068,
+   "tipo": "efeito",
+   "fonte": "publicado",
+   "rotulo": "efeito das 13h30"
+  },
+  {
+   "nome": "d_1330_lo",
+   "valor": 0.039,
+   "tipo": "ic",
+   "fonte": "conta propria",
+   "rotulo": "IC inferior"
+  },
+  {
+   "nome": "d_1330_hi",
+   "valor": 0.097,
+   "tipo": "ic",
+   "fonte": "conta propria",
+   "rotulo": "IC superior"
+  },
+  {
+   "nome": "d_1630",
+   "valor": 0.036,
+   "tipo": "efeito",
+   "fonte": "publicado",
+   "rotulo": "efeito das 16h30"
+  },
+  {
+   "nome": "d_exatas",
+   "valor": 0.139,
+   "tipo": "efeito",
+   "fonte": "publicado",
+   "rotulo": "exatas, 1o semestre"
+  },
+  {
+   "nome": "d_ate20",
+   "valor": 0.21,
+   "tipo": "efeito",
+   "fonte": "publicado",
+   "rotulo": "exatas, ate 20 anos"
+  },
+  {
+   "nome": "pontos_1330",
+   "valor": 1.1,
+   "tipo": "media",
+   "fonte": "conta propria",
+   "rotulo": "efeito em pontos"
+  },
+  {
+   "nome": "pontos_ate20",
+   "valor": 3.5,
+   "tipo": "media",
+   "fonte": "conta propria",
+   "rotulo": "efeito em pontos, ate 20 anos"
+  },
+  {
+   "nome": "duelo_geral",
+   "valor": 52,
+   "tipo": "proporcao",
+   "fonte": "conta propria",
+   "rotulo": "P de tirar mais as 13h30, geral"
+  },
+  {
+   "nome": "duelo_forte",
+   "valor": 55.9,
+   "tipo": "proporcao",
+   "fonte": "conta propria",
+   "rotulo": "P no caso mais forte"
+  },
+  {
+   "nome": "faixa_geral",
+   "valor": 8.5,
+   "tipo": "proporcao",
+   "fonte": "conta propria",
+   "rotulo": "mudam de faixa, geral"
+  },
+  {
+   "nome": "faixa_lo",
+   "valor": 5,
+   "tipo": "ic",
+   "fonte": "conta propria",
+   "rotulo": "IC inferior"
+  },
+  {
+   "nome": "faixa_hi",
+   "valor": 12,
+   "tipo": "ic",
+   "fonte": "conta propria",
+   "rotulo": "IC superior"
+  },
+  {
+   "nome": "faixa_1630",
+   "valor": 4.5,
+   "tipo": "proporcao",
+   "fonte": "conta propria",
+   "rotulo": "mudam de faixa, 16h30"
+  },
+  {
+   "nome": "faixa_exatas",
+   "valor": 17.2,
+   "tipo": "proporcao",
+   "fonte": "conta propria",
+   "rotulo": "mudam de faixa, exatas"
+  },
+  {
+   "nome": "faixa_ate20",
+   "valor": 25.7,
+   "tipo": "proporcao",
+   "fonte": "conta propria",
+   "rotulo": "mudam de faixa, ate 20 anos"
+  },
+  {
+   "nome": "provas_sobem",
+   "valor": 19246,
+   "tipo": "contagem",
+   "fonte": "conta propria",
+   "rotulo": "provas que subiriam de faixa"
+  },
+  {
+   "nome": "pope_n",
+   "valor": 2000000,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "alunos em Los Angeles"
+  },
+  {
+   "nome": "pope_d",
+   "valor": 0.021,
+   "tipo": "efeito",
+   "fonte": "publicado",
+   "rotulo": "matematica de manha"
+  },
+  {
+   "nome": "siev_hora",
+   "valor": 0.9,
+   "tipo": "proporcao",
+   "fonte": "publicado",
+   "rotulo": "queda por hora, em % de um DP"
+  },
+  {
+   "nome": "siev_4h",
+   "valor": 0.036,
+   "tipo": "efeito",
+   "fonte": "conta propria",
+   "rotulo": "quatro horas mais cedo"
+  },
+  {
+   "nome": "n_sim",
+   "valor": 1000000,
+   "tipo": "contagem",
+   "fonte": "conta propria",
+   "rotulo": "notas simuladas"
+  },
+  {
+   "nome": "semente",
+   "valor": 42,
+   "tipo": "limiar",
+   "fonte": "conta propria",
+   "rotulo": "semente"
+  },
+  {
+   "nome": "faixa_40",
+   "valor": 40,
+   "tipo": "limiar",
+   "fonte": "publicado",
+   "rotulo": "inicio da faixa"
+  },
+  {
+   "nome": "faixa_70",
+   "valor": 70,
+   "tipo": "limiar",
+   "fonte": "publicado",
+   "rotulo": "ultima faixa"
+  },
+  {
+   "nome": "escala_max",
+   "valor": 100,
+   "tipo": "limiar",
+   "fonte": "publicado",
+   "rotulo": "topo da escala"
+  },
+  {
+   "nome": "ciclo_horas",
+   "valor": 24,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "horas do ciclo circadiano"
+  },
+  {
+   "nome": "corte_idade",
+   "valor": 20,
+   "tipo": "limiar",
+   "fonte": "publicado",
+   "rotulo": "corte de idade do subgrupo"
+  },
+  {
+   "nome": "pausa_min",
+   "valor": 20,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "pausa minima, minutos"
+  },
+  {
+   "nome": "pausa_max",
+   "valor": 30,
+   "tipo": "contagem",
+   "fonte": "publicado",
+   "rotulo": "pausa maxima, minutos"
+  }
+ ]
+}

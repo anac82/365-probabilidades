@@ -1,0 +1,341 @@
+{
+  "dia": 194,
+  "numeros": [
+    {
+      "nome": "n_sh",
+      "valor": 209.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Solnick & Hemenway pessoas"
+    },
+    {
+      "nome": "presentes_max",
+      "valor": 3.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "presentes por pessoa"
+    },
+    {
+      "nome": "presentes_627",
+      "valor": 627.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "máximo de presentes"
+    },
+    {
+      "nome": "mediana_sh",
+      "valor": 111.0,
+      "tipo": "mediana",
+      "fonte": "publicado",
+      "rotulo": "rendimento mediano S&H"
+    },
+    {
+      "nome": "media_sh",
+      "valor": 214.0,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "rendimento médio S&H"
+    },
+    {
+      "nome": "acima_sh",
+      "valor": 51.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "acima do preço"
+    },
+    {
+      "nome": "igual_sh",
+      "valor": 21.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "no preço"
+    },
+    {
+      "nome": "abaixo_sh",
+      "valor": 28.000000000000004,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "abaixo do preço"
+    },
+    {
+      "nome": "n_w1",
+      "valor": 86.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Waldfogel pesquisa 1"
+    },
+    {
+      "nome": "rend_w1",
+      "valor": 66.1,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "Waldfogel 1"
+    },
+    {
+      "nome": "ep_w1",
+      "valor": 3.3,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "Waldfogel 1 EP"
+    },
+    {
+      "nome": "n_w2",
+      "valor": 58.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Waldfogel pesquisa 2"
+    },
+    {
+      "nome": "presentes_w2",
+      "valor": 278.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Waldfogel 2 presentes"
+    },
+    {
+      "nome": "rend_w2",
+      "valor": 87.1,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "Waldfogel 2"
+    },
+    {
+      "nome": "presentes_w2_nd",
+      "valor": 246.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "presentes sem dinheiro"
+    },
+    {
+      "nome": "rend_w2_nd",
+      "valor": 83.9,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "Waldfogel sem dinheiro"
+    },
+    {
+      "nome": "amigos",
+      "valor": 98.8,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "amigos"
+    },
+    {
+      "nome": "namorado",
+      "valor": 91.7,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "namorado"
+    },
+    {
+      "nome": "pais",
+      "valor": 86.5,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "pais"
+    },
+    {
+      "nome": "irmaos",
+      "valor": 86.2,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "irmãos"
+    },
+    {
+      "nome": "tios",
+      "valor": 64.4,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "tios"
+    },
+    {
+      "nome": "avos",
+      "valor": 62.9,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "avós"
+    },
+    {
+      "nome": "n_ls",
+      "valor": 36.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "List & Shogren pessoas"
+    },
+    {
+      "nome": "presentes_ls",
+      "valor": 244.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "List & Shogren presentes"
+    },
+    {
+      "nome": "ls_quest",
+      "valor": 99.2,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "L&S questionário"
+    },
+    {
+      "nome": "ls_hipot",
+      "valor": 100.6,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "L&S hipotético"
+    },
+    {
+      "nome": "ls_real_pessoa",
+      "valor": 121.0,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "L&S real pessoa"
+    },
+    {
+      "nome": "ls_real_presente",
+      "valor": 134.9,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "L&S real presente"
+    },
+    {
+      "nome": "preco",
+      "valor": 100.0,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "rendimento de 100%"
+    },
+    {
+      "nome": "p_vale",
+      "valor": 72.0,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "pelo menos o preço"
+    },
+    {
+      "nome": "vale_m",
+      "valor": 71.89523809523808,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "Beta pelo menos o preço"
+    },
+    {
+      "nome": "vale_lo",
+      "valor": 65.64104325447468,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "vale_hi",
+      "valor": 77.75444858584115,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "vale_lo_max",
+      "valor": 68.39014546480054,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior com 627"
+    },
+    {
+      "nome": "vale_hi_max",
+      "valor": 75.4072826069621,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior com 627"
+    },
+    {
+      "nome": "acima_m",
+      "valor": 50.99523809523809,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "Beta acima do preço"
+    },
+    {
+      "nome": "acima_lo",
+      "valor": 44.24795499748171,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "acima IC inferior"
+    },
+    {
+      "nome": "acima_hi",
+      "valor": 57.72456142895199,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "acima IC superior"
+    },
+    {
+      "nome": "p_maioria",
+      "valor": 99.99999999506312,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "maioria vale o preço"
+    },
+    {
+      "nome": "k",
+      "valor": 5.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "presentes no Natal simulado"
+    },
+    {
+      "nome": "sorteios",
+      "valor": 200000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "Natais simulados"
+    },
+    {
+      "nome": "todos_valem",
+      "valor": 19.517,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "todos valem o preço"
+    },
+    {
+      "nome": "pelo_menos_um",
+      "valor": 80.483,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "pelo menos um abaixo"
+    },
+    {
+      "nome": "dois_ou_mais",
+      "valor": 43.2345,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "dois ou mais abaixo"
+    },
+    {
+      "nome": "media_abaixo",
+      "valor": 1.407255,
+      "tipo": "media",
+      "fonte": "conta propria",
+      "rotulo": "presentes abaixo em média"
+    },
+    {
+      "nome": "principe_n",
+      "valor": 105.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Principe & Eisenhauer pessoas"
+    },
+    {
+      "nome": "principe_presentes",
+      "valor": 476.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Principe & Eisenhauer presentes"
+    },
+    {
+      "nome": "principe_rend",
+      "valor": 92.2,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "Principe & Eisenhauer rendimento"
+    }
+  ]
+}

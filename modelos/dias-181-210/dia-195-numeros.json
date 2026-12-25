@@ -1,0 +1,341 @@
+{
+  "dia": 195,
+  "numeros": [
+    {
+      "nome": "ano_ini",
+      "valor": 1879.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "início da série"
+    },
+    {
+      "nome": "ano_fim",
+      "valor": 2025.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "fim da série"
+    },
+    {
+      "nome": "natais",
+      "valor": 147.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "Natais na série"
+    },
+    {
+      "nome": "neve_caiu",
+      "valor": 2.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Natais com neve caindo"
+    },
+    {
+      "nome": "neve_chao",
+      "valor": 0.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Natais com neve no chão"
+    },
+    {
+      "nome": "ano_1882",
+      "valor": 1882.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "primeira neve"
+    },
+    {
+      "nome": "ano_1881",
+      "valor": 1881.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "ano divergente"
+    },
+    {
+      "nome": "ano_2010",
+      "valor": 2010.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "segunda neve"
+    },
+    {
+      "nome": "neve_1882",
+      "valor": 0.3,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "polegadas 1882"
+    },
+    {
+      "nome": "neve_2010",
+      "valor": 1.3,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "polegadas 2010"
+    },
+    {
+      "nome": "tracos",
+      "valor": 13.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "traços de neve"
+    },
+    {
+      "nome": "pol_cm",
+      "valor": 2.54,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "polegada em cm"
+    },
+    {
+      "nome": "duluth",
+      "valor": 92.2,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "Duluth"
+    },
+    {
+      "nome": "minneapolis",
+      "valor": 73.6,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "Minneapolis"
+    },
+    {
+      "nome": "burlington",
+      "valor": 62.3,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "Burlington"
+    },
+    {
+      "nome": "buffalo",
+      "valor": 52.7,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "Buffalo"
+    },
+    {
+      "nome": "salt_lake",
+      "valor": 47.9,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "Salt Lake City"
+    },
+    {
+      "nome": "denver",
+      "valor": 34.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "Denver"
+    },
+    {
+      "nome": "chicago",
+      "valor": 33.5,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "Chicago"
+    },
+    {
+      "nome": "ny_janela",
+      "valor": 13.2,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "Nova York janela"
+    },
+    {
+      "nome": "ny_dia",
+      "valor": 4.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "Nova York só o dia"
+    },
+    {
+      "nome": "dc_dia",
+      "valor": 3.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "Washington só o dia"
+    },
+    {
+      "nome": "seattle",
+      "valor": 3.7,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "Seattle"
+    },
+    {
+      "nome": "phoenix",
+      "valor": 0.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "Phoenix"
+    },
+    {
+      "nome": "atlanta_teto",
+      "valor": 10.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "Atlanta abaixo de"
+    },
+    {
+      "nome": "anos_normais",
+      "valor": 30.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "anos das normais"
+    },
+    {
+      "nome": "ano_1991",
+      "valor": 1991.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "início das normais"
+    },
+    {
+      "nome": "ano_2020",
+      "valor": 2020.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "fim das normais"
+    },
+    {
+      "nome": "janela_dias",
+      "valor": 29.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "janela da NOAA"
+    },
+    {
+      "nome": "dia_natal",
+      "valor": 25.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "dia 25"
+    },
+    {
+      "nome": "faixa_90",
+      "valor": 90.0,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "Duluth arredondado"
+    },
+    {
+      "nome": "estacoes",
+      "valor": 15000.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "estações da NOAA"
+    },
+    {
+      "nome": "caiu_m",
+      "valor": 1.6891891891891893,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "Atlanta neve caindo"
+    },
+    {
+      "nome": "caiu_lo",
+      "valor": 0.28377475815831404,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "caiu_hi",
+      "valor": 4.292457147462032,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "um_em_caiu",
+      "valor": 59.199999999999996,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "1 em N"
+    },
+    {
+      "nome": "chao_m",
+      "valor": 0.33783783783783783,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "Atlanta Natal branco"
+    },
+    {
+      "nome": "chao_hi",
+      "valor": 1.2959256160544252,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "teto de 95%"
+    },
+    {
+      "nome": "regra_de_tres",
+      "valor": 2.0408163265306123,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "regra de três"
+    },
+    {
+      "nome": "razao_janela",
+      "valor": 3.3,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "janela por dia"
+    },
+    {
+      "nome": "sorteios",
+      "valor": 200000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "sorteios"
+    },
+    {
+      "nome": "anos",
+      "valor": 10.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "anos à frente"
+    },
+    {
+      "nome": "dez_duluth",
+      "valor": 99.99999359952935,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "10 anos Duluth"
+    },
+    {
+      "nome": "dez_chicago",
+      "valor": 97.15224537183398,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "10 anos Chicago"
+    },
+    {
+      "nome": "dez_seattle",
+      "valor": 37.27188275576177,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "10 anos Seattle"
+    },
+    {
+      "nome": "atl_dez",
+      "valor": 15.246098281158716,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "10 anos Atlanta"
+    },
+    {
+      "nome": "ny_dez_janela",
+      "valor": 74.2210721786378,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "10 anos NY janela"
+    },
+    {
+      "nome": "ny_dez_dia",
+      "valor": 39.01744769051631,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "10 anos NY dia"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "dia": 196,
+  "numeros": [
+    {
+      "nome": "sorteios_mil",
+      "valor": 200.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "sorteios em milhares"
+    },
+    {
+      "nome": "n_inicio",
+      "valor": 139.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Layous início"
+    },
+    {
+      "nome": "n_fim",
+      "valor": 117.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Layous fim"
+    },
+    {
+      "nome": "n_seguimento",
+      "valor": 111.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Layous seguimento"
+    },
+    {
+      "nome": "semanas",
+      "valor": 4.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "semanas de intervenção"
+    },
+    {
+      "nome": "semanas_seg",
+      "valor": 2.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "semanas de seguimento"
+    },
+    {
+      "nome": "gama",
+      "valor": 0.11,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "γ"
+    },
+    {
+      "nome": "gama_lo",
+      "valor": 0.002,
+      "tipo": "ic",
+      "fonte": "publicado",
+      "rotulo": "γ inferior"
+    },
+    {
+      "nome": "gama_hi",
+      "valor": 0.22,
+      "tipo": "ic",
+      "fonte": "publicado",
+      "rotulo": "γ superior"
+    },
+    {
+      "nome": "d_pub",
+      "valor": 0.25,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "d"
+    },
+    {
+      "nome": "p_pub",
+      "valor": 0.05,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "p"
+    },
+    {
+      "nome": "n_kurtz",
+      "valor": 67.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Kurtz N (divulgação)"
+    },
+    {
+      "nome": "horas_kurtz",
+      "valor": 1200.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "horas até a formatura"
+    },
+    {
+      "nome": "semanas_kurtz",
+      "valor": 6.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "semanas até a formatura"
+    },
+    {
+      "nome": "ps_pub",
+      "valor": 57.01581024006669,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "probabilidade de superioridade"
+    },
+    {
+      "nome": "ps_lo",
+      "valor": 50.05557829583622,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "PS inferior"
+    },
+    {
+      "nome": "ps_hi",
+      "valor": 63.788519504213426,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "PS superior"
+    },
+    {
+      "nome": "d_lo",
+      "valor": 0.004545454545454545,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "d inferior"
+    },
+    {
+      "nome": "d_hi",
+      "valor": 0.5,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "d superior"
+    },
+    {
+      "nome": "p_positivo",
+      "valor": 97.578,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "efeito positivo"
+    },
+    {
+      "nome": "sorteios",
+      "valor": 200000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "sorteios"
+    },
+    {
+      "nome": "duplas",
+      "valor": 100.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "duplas"
+    },
+    {
+      "nome": "por_cem",
+      "valor": 57.01581024006669,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "duplas à frente"
+    },
+    {
+      "nome": "acaso",
+      "valor": 50.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "acaso em 100"
+    },
+    {
+      "nome": "k",
+      "valor": 10.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "pessoas por grupo"
+    },
+    {
+      "nome": "grupo_vence",
+      "valor": 70.775,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "grupo à frente"
+    }
+  ]
+}

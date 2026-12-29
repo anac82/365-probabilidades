@@ -1,0 +1,264 @@
+{
+  "dia": 198,
+  "numeros": [
+    {
+      "nome": "sorteios_mil",
+      "valor": 400.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "sorteios em milhares"
+    },
+    {
+      "nome": "no_horario_dez",
+      "valor": 71.7,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "no horário dezembro"
+    },
+    {
+      "nome": "no_horario_ano",
+      "valor": 76.4,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "no horário ano"
+    },
+    {
+      "nome": "voos_dez",
+      "valor": 644987.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "voos dezembro"
+    },
+    {
+      "nome": "voos_ano",
+      "valor": 7736770.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "voos ano"
+    },
+    {
+      "nome": "cancel_dez",
+      "valor": 1.6,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "cancelados dezembro %"
+    },
+    {
+      "nome": "cancel_ano",
+      "valor": 1.53,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "cancelados ano %"
+    },
+    {
+      "nome": "cancelados_dez",
+      "valor": 10540.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "cancelados dezembro"
+    },
+    {
+      "nome": "causa_aviao",
+      "valor": 10.28,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "avião anterior"
+    },
+    {
+      "nome": "causa_companhia",
+      "valor": 8.15,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "companhia"
+    },
+    {
+      "nome": "causa_sistema",
+      "valor": 6.94,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "sistema aéreo"
+    },
+    {
+      "nome": "causa_tempo",
+      "valor": 0.96,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "tempo extremo"
+    },
+    {
+      "nome": "causa_seguranca",
+      "valor": 0.05,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "segurança"
+    },
+    {
+      "nome": "chegada_atl",
+      "valor": 76.3,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "chegada Atlanta"
+    },
+    {
+      "nome": "chegada_mco",
+      "valor": 70.1,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "chegada Orlando"
+    },
+    {
+      "nome": "chegada_mia",
+      "valor": 74.4,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "chegada Miami"
+    },
+    {
+      "nome": "partida_atl",
+      "valor": 70.7,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "partida Atlanta"
+    },
+    {
+      "nome": "partida_mco",
+      "valor": 69.0,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "partida Orlando"
+    },
+    {
+      "nome": "partida_mia",
+      "valor": 73.6,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "partida Miami"
+    },
+    {
+      "nome": "limite_min",
+      "valor": 15.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "minutos de tolerância"
+    },
+    {
+      "nome": "fora_dez",
+      "valor": 28.299999999999997,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "fora do horário dezembro"
+    },
+    {
+      "nome": "fora_ano",
+      "valor": 23.599999999999994,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "fora do horário ano"
+    },
+    {
+      "nome": "risco_rel",
+      "valor": 1.1991525423728815,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "dezembro sobre o ano"
+    },
+    {
+      "nome": "atrasados",
+      "valor": 26.380000000000003,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "atrasados dezembro"
+    },
+    {
+      "nome": "outros_fora",
+      "valor": 1.9199999999999946,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "cancelados e desviados"
+    },
+    {
+      "nome": "parte_aviao",
+      "valor": 38.96891584533737,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "parte do avião anterior"
+    },
+    {
+      "nome": "indep_ambos",
+      "valor": 51.40890000000001,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "dois no horário, independentes"
+    },
+    {
+      "nome": "indep_algum",
+      "valor": 48.59109999999999,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "algum fora, independentes"
+    },
+    {
+      "nome": "sorteios",
+      "valor": 400000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "viagens sorteadas"
+    },
+    {
+      "nome": "algum",
+      "valor": 47.6075,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "algum fora, com dias ruins"
+    },
+    {
+      "nome": "algum_k5",
+      "valor": 45.143499999999996,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "κ = 5"
+    },
+    {
+      "nome": "algum_k200",
+      "valor": 48.5705,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "κ = 200"
+    },
+    {
+      "nome": "kappa_min",
+      "valor": 5.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "κ mínimo"
+    },
+    {
+      "nome": "kappa_max",
+      "valor": 200.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "κ máximo"
+    },
+    {
+      "nome": "ambos_fora",
+      "valor": 8.975249999999999,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "os dois fora"
+    },
+    {
+      "nome": "segundo_dado_primeiro",
+      "valor": 31.75618299543573,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "segundo fora dado primeiro"
+    },
+    {
+      "nome": "ano_2025",
+      "valor": 2025.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "ano dos dados"
+    }
+  ]
+}

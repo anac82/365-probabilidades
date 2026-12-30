@@ -1,0 +1,383 @@
+{
+  "dia": 199,
+  "numeros": [
+    {
+      "nome": "n_tolstrup",
+      "valor": 51645.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "N Tolstrup"
+    },
+    {
+      "nome": "or_1829",
+      "valor": 6.8,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "OR 18-29"
+    },
+    {
+      "nome": "or_3039",
+      "valor": 4.8,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "OR 30-39"
+    },
+    {
+      "nome": "or_4049",
+      "valor": 3.0,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "OR 40-49"
+    },
+    {
+      "nome": "or_5059",
+      "valor": 2.0,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "OR 50-59"
+    },
+    {
+      "nome": "n_verster",
+      "valor": 761.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "N Verster"
+    },
+    {
+      "nome": "n_tabelas",
+      "valor": 711.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "N tabelas"
+    },
+    {
+      "nome": "grav_1825",
+      "valor": 3.1,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "gravidade 18-25"
+    },
+    {
+      "nome": "grav_2635",
+      "valor": 2.6,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "gravidade 26-35"
+    },
+    {
+      "nome": "grav_3645",
+      "valor": 1.6,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "gravidade 36-45"
+    },
+    {
+      "nome": "grav_4655",
+      "valor": 0.8,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "gravidade 46-55"
+    },
+    {
+      "nome": "grav_5665",
+      "valor": 0.4,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "gravidade 56-65"
+    },
+    {
+      "nome": "ressaca_mes_2635",
+      "valor": 0.7,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "ressacas/mês 26-35"
+    },
+    {
+      "nome": "ressaca_mes_4655",
+      "valor": 0.3,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "ressacas/mês 46-55"
+    },
+    {
+      "nome": "ebac_2635",
+      "valor": 0.08,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "eBAC 26-35"
+    },
+    {
+      "nome": "ebac_4655",
+      "valor": 0.05,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "eBAC 46-55"
+    },
+    {
+      "nome": "bebado_2635",
+      "valor": 4.1,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "bêbado 26-35"
+    },
+    {
+      "nome": "bebado_4655",
+      "valor": 1.4,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "bêbado 46-55"
+    },
+    {
+      "nome": "r_parcial",
+      "valor": -0.327,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "r parcial"
+    },
+    {
+      "nome": "r_parcial_abs",
+      "valor": 0.327,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "r parcial absoluto"
+    },
+    {
+      "nome": "r_bebado",
+      "valor": -0.048,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "r com sensação"
+    },
+    {
+      "nome": "r_bebado_abs",
+      "valor": 0.048,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "r com sensação absoluto"
+    },
+    {
+      "nome": "ps_50",
+      "valor": 13.630072523793954,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "P 46-55 pior"
+    },
+    {
+      "nome": "ps_lo",
+      "valor": 5.209664890227629,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC inferior"
+    },
+    {
+      "nome": "ps_hi",
+      "valor": 22.84324364332681,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC superior"
+    },
+    {
+      "nome": "ps_jov",
+      "valor": 65.46373060841879,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "P 26-35 pior"
+    },
+    {
+      "nome": "empate",
+      "valor": 20.90619686778726,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "empate"
+    },
+    {
+      "nome": "ps_40",
+      "valor": 25.711741443265378,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "P 36-45 pior"
+    },
+    {
+      "nome": "zero_jov",
+      "valor": 23.032545625955013,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "sem ressaca 26-35"
+    },
+    {
+      "nome": "zero_50",
+      "valor": 69.65469113219453,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "sem ressaca 46-55"
+    },
+    {
+      "nome": "queda_or",
+      "valor": 37.5,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "queda OR"
+    },
+    {
+      "nome": "razao_ebac",
+      "valor": 1.5999999999999999,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "razão eBAC"
+    },
+    {
+      "nome": "r_lo",
+      "valor": -0.391168374559962,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "r inferior"
+    },
+    {
+      "nome": "r_hi",
+      "valor": -0.2596676234871329,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "r superior"
+    },
+    {
+      "nome": "sorteios",
+      "valor": 4000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "sorteios"
+    },
+    {
+      "nome": "limite_18",
+      "valor": 18.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "limite de faixa 18 anos"
+    },
+    {
+      "nome": "limite_94",
+      "valor": 94.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "limite de faixa 94 anos"
+    },
+    {
+      "nome": "limite_29",
+      "valor": 29.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "limite de faixa 29 anos"
+    },
+    {
+      "nome": "limite_30",
+      "valor": 30.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "limite de faixa 30 anos"
+    },
+    {
+      "nome": "limite_39",
+      "valor": 39.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "limite de faixa 39 anos"
+    },
+    {
+      "nome": "limite_49",
+      "valor": 49.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "limite de faixa 49 anos"
+    },
+    {
+      "nome": "limite_50",
+      "valor": 50.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "limite de faixa 50 anos"
+    },
+    {
+      "nome": "limite_59",
+      "valor": 59.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "limite de faixa 59 anos"
+    },
+    {
+      "nome": "limite_26",
+      "valor": 26.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "limite de faixa 26 anos"
+    },
+    {
+      "nome": "limite_35",
+      "valor": 35.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "limite de faixa 35 anos"
+    },
+    {
+      "nome": "limite_46",
+      "valor": 46.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "limite de faixa 46 anos"
+    },
+    {
+      "nome": "limite_55",
+      "valor": 55.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "limite de faixa 55 anos"
+    },
+    {
+      "nome": "limite_56",
+      "valor": 56.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "limite de faixa 56 anos"
+    },
+    {
+      "nome": "limite_65",
+      "valor": 65.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "limite de faixa 65 anos"
+    },
+    {
+      "nome": "idade_40",
+      "valor": 40.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "40 anos"
+    },
+    {
+      "nome": "idade_60",
+      "valor": 60.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "60 anos"
+    },
+    {
+      "nome": "ano_tolstrup",
+      "valor": 2014.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "ano"
+    },
+    {
+      "nome": "ano_verster",
+      "valor": 2021.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "ano"
+    },
+    {
+      "nome": "decada",
+      "valor": 10.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "escala 0 a 10"
+    }
+  ]
+}

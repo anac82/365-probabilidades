@@ -1,0 +1,278 @@
+{
+  "dia": 200,
+  "numeros": [
+    {
+      "nome": "sorteios_mil",
+      "valor": 400.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "sorteios em milhares"
+    },
+    {
+      "nome": "n_1a",
+      "valor": 37.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Estudo 1a"
+    },
+    {
+      "nome": "n_1b",
+      "valor": 79.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Estudo 1b"
+    },
+    {
+      "nome": "d_1a",
+      "valor": 0.8,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "d 1a"
+    },
+    {
+      "nome": "d_1b",
+      "valor": 0.67,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "d 1b"
+    },
+    {
+      "nome": "m1_1a",
+      "valor": 3.75,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota voou 1a"
+    },
+    {
+      "nome": "m0_1a",
+      "valor": 2.72,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota arrastou 1a"
+    },
+    {
+      "nome": "m1_1b",
+      "valor": 3.3,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota voou 1b"
+    },
+    {
+      "nome": "m0_1b",
+      "valor": 2.61,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota arrastou 1b"
+    },
+    {
+      "nome": "p_1a",
+      "valor": 0.024,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "p 1a"
+    },
+    {
+      "nome": "p_1b",
+      "valor": 0.006,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "p 1b"
+    },
+    {
+      "nome": "t_1a",
+      "valor": 2.36,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "t 1a"
+    },
+    {
+      "nome": "n_e2",
+      "valor": 99.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Estudo 2"
+    },
+    {
+      "nome": "p_e2",
+      "valor": 0.019,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "p 2"
+    },
+    {
+      "nome": "n_e3",
+      "valor": 106.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Estudo 3"
+    },
+    {
+      "nome": "n_e4b",
+      "valor": 64.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Estudo 4b"
+    },
+    {
+      "nome": "n_e5",
+      "valor": 60.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Estudo 5"
+    },
+    {
+      "nome": "n_jovens",
+      "valor": 15.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Droit-Volet jovens"
+    },
+    {
+      "nome": "n_idosos",
+      "valor": 14.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "Droit-Volet idosos"
+    },
+    {
+      "nome": "estudos_artigo",
+      "valor": 7.0,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "estudos no artigo"
+    },
+    {
+      "nome": "ps_1a",
+      "valor": 71.41961775233342,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "PS 1a"
+    },
+    {
+      "nome": "ps_1b",
+      "valor": 68.21650195180995,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "PS 1b"
+    },
+    {
+      "nome": "d_fix",
+      "valor": 0.7108364777731789,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "d agregado"
+    },
+    {
+      "nome": "d_lo",
+      "valor": 0.3354751344104446,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "d agregado inferior"
+    },
+    {
+      "nome": "d_hi",
+      "valor": 1.0861978211359133,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "d agregado superior"
+    },
+    {
+      "nome": "ps_fix",
+      "valor": 69.23903479713591,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "PS agregada"
+    },
+    {
+      "nome": "ps_fix_lo",
+      "valor": 59.375567582316876,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "PS agregada inferior"
+    },
+    {
+      "nome": "ps_fix_hi",
+      "valor": 77.87735901122291,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "PS agregada superior"
+    },
+    {
+      "nome": "dp_priori",
+      "valor": 0.3,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "desvio da priori"
+    },
+    {
+      "nome": "d_post",
+      "valor": 0.5050291333042768,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "d posterior"
+    },
+    {
+      "nome": "encolhe",
+      "valor": 28.95283949321651,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "encolhimento"
+    },
+    {
+      "nome": "sorteios",
+      "valor": 400000.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "sorteios"
+    },
+    {
+      "nome": "ps_post",
+      "valor": 63.94429933213856,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "PS final"
+    },
+    {
+      "nome": "ps_post_lo",
+      "valor": 55.30793604185257,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "PS final inferior"
+    },
+    {
+      "nome": "ps_post_hi",
+      "valor": 71.94574941885071,
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "PS final superior"
+    },
+    {
+      "nome": "p_pos",
+      "valor": 99.914,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "efeito positivo"
+    },
+    {
+      "nome": "dia_200",
+      "valor": 200.0,
+      "tipo": "contagem",
+      "fonte": "conta propria",
+      "rotulo": "dia do projeto"
+    },
+    {
+      "nome": "p_e4b",
+      "valor": 0.14,
+      "tipo": "efeito",
+      "fonte": "publicado",
+      "rotulo": "p 4b"
+    },
+    {
+      "nome": "alfa",
+      "valor": 0.05,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "limite de significância"
+    }
+  ]
+}

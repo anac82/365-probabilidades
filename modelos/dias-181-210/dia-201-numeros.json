@@ -1,0 +1,264 @@
+{
+  "dia": 201,
+  "semente": 42,
+  "numeros": [
+    {
+      "nome": "br_n_total",
+      "valor": 40,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas no experimento do Brasil (2014)"
+    },
+    {
+      "nome": "us_n_total",
+      "valor": 94,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas no experimento dos EUA (2014)"
+    },
+    {
+      "nome": "br_m_acaso",
+      "valor": 4.33,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota média, Brasil, acaso (por pessoa)"
+    },
+    {
+      "nome": "br_m_neg",
+      "valor": 4.64,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota média, Brasil, palavras negativas (por pessoa)"
+    },
+    {
+      "nome": "us_m_acaso",
+      "valor": 8.06,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota média, EUA, acaso (por pessoa)"
+    },
+    {
+      "nome": "us_m_neg",
+      "valor": 8.84,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota média, EUA, palavras negativas (por pessoa)"
+    },
+    {
+      "nome": "us_m_neutro",
+      "valor": 9.01,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota média, EUA, palavras neutras (por pessoa)"
+    },
+    {
+      "nome": "d_br",
+      "valor": 0.87,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "d Brasil, acaso contra negativas"
+    },
+    {
+      "nome": "d_us",
+      "valor": 0.57,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "d EUA, acaso contra negativas"
+    },
+    {
+      "nome": "d_usn",
+      "valor": 0.69,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "d EUA, acaso contra neutras"
+    },
+    {
+      "nome": "d_comb",
+      "valor": 0.68,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "d dos dois países juntos (efeito fixo)"
+    },
+    {
+      "nome": "d_comb_ic",
+      "valor": [
+        0.28,
+        1.07
+      ],
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% do d conjunto"
+    },
+    {
+      "nome": "ps_comb",
+      "valor": 68.4,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% de comparações em que a pessoa lembrada do acaso deu mais força à simpatia (dois países)"
+    },
+    {
+      "nome": "ps_comb_ic",
+      "valor": [
+        58.0,
+        77.6
+      ],
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% da resposta"
+    },
+    {
+      "nome": "ps_br",
+      "valor": 73.0,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% de comparações, Brasil"
+    },
+    {
+      "nome": "ps_us",
+      "valor": 65.6,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% de comparações, EUA, contra negativas"
+    },
+    {
+      "nome": "ps_usn",
+      "valor": 68.8,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% de comparações, EUA, contra neutras"
+    },
+    {
+      "nome": "pontos_br",
+      "valor": 0.31,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "pontos de nota deslocados pelo acaso, Brasil"
+    },
+    {
+      "nome": "pontos_us_neutro",
+      "valor": 0.95,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "pontos de nota deslocados pelo acaso, EUA, contra neutras"
+    },
+    {
+      "nome": "l12_n_total",
+      "valor": 80,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas no Estudo 2 de 2012"
+    },
+    {
+      "nome": "l12_usaram",
+      "valor": 63,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas que já usaram simpatia, de 80 (2012)"
+    },
+    {
+      "nome": "p_usaram",
+      "valor": 78.8,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% da amostra de 2012 que já usou simpatia"
+    },
+    {
+      "nome": "rep_m_com",
+      "valor": 4.7,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota com repetição (por pessoa)"
+    },
+    {
+      "nome": "rep_m_sem",
+      "valor": 6.28,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota sem repetição (por pessoa)"
+    },
+    {
+      "nome": "passos_m_com",
+      "valor": 4.42,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota com mais passos (por pessoa)"
+    },
+    {
+      "nome": "passos_m_sem",
+      "valor": 6.3,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota com menos passos (por pessoa)"
+    },
+    {
+      "nome": "hora_m_com",
+      "valor": 3.97,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota com hora marcada (por pessoa)"
+    },
+    {
+      "nome": "hora_m_sem",
+      "valor": 5.12,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "nota sem hora marcada (por pessoa)"
+    },
+    {
+      "nome": "pontos_rep",
+      "valor": 1.58,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "pontos de nota deslocados pela repetição"
+    },
+    {
+      "nome": "pontos_passos",
+      "valor": 1.88,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "pontos de nota deslocados por mais passos"
+    },
+    {
+      "nome": "pontos_hora",
+      "valor": 1.15,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "pontos de nota deslocados pela hora marcada"
+    },
+    {
+      "nome": "d_rep",
+      "valor": 0.64,
+      "tipo": "efeito",
+      "fonte": "conta propria",
+      "rotulo": "d da repetição recalculado (publicado 0,87)"
+    },
+    {
+      "nome": "ps_rep",
+      "valor": 67.6,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% de comparações em que a simpatia com repetição pareceu mais forte"
+    },
+    {
+      "nome": "ps_passos",
+      "valor": 66.6,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% de comparações, mais passos"
+    },
+    {
+      "nome": "ps_hora",
+      "valor": 63.6,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% de comparações, hora marcada"
+    },
+    {
+      "nome": "razao_rep_acaso",
+      "valor": 5.1,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "deslocamento da repetição dividido pelo do acaso (Brasil)"
+    }
+  ]
+}

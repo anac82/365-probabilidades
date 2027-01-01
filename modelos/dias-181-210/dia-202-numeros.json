@@ -1,0 +1,373 @@
+{
+  "dia": 202,
+  "semente": 42,
+  "numeros": [
+    {
+      "nome": "lang_n_total",
+      "valor": 11131,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas no estudo alemão"
+    },
+    {
+      "nome": "lang_n_acerto",
+      "valor": 7922,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas na amostra do acerto (Lang)"
+    },
+    {
+      "nome": "lang_dp_erro",
+      "valor": 2.18,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "desvio-padrão geral do erro (pontos)"
+    },
+    {
+      "nome": "lang_velhos_sub",
+      "valor": 43,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% dos 65 ou mais que subestimaram (por pessoa)"
+    },
+    {
+      "nome": "lang_velhos_acerto",
+      "valor": 25,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% dos 65 ou mais que acertaram"
+    },
+    {
+      "nome": "lang_velhos_super",
+      "valor": 32,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% dos 65 ou mais que superestimaram"
+    },
+    {
+      "nome": "lang_hr_incap",
+      "valor": 1.095,
+      "tipo": "razao",
+      "fonte": "publicado",
+      "rotulo": "HR de incapacidade por desvio-padrão de superestimação"
+    },
+    {
+      "nome": "lang_hr_morte",
+      "valor": 1.103,
+      "tipo": "razao",
+      "fonte": "publicado",
+      "rotulo": "HR de morte por desvio-padrão de superestimação"
+    },
+    {
+      "nome": "lach_n_total",
+      "valor": 3793,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas no estudo americano"
+    },
+    {
+      "nome": "lach_super",
+      "valor": 48,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% que superestimou (EUA, 10 anos)"
+    },
+    {
+      "nome": "lach_acerto",
+      "valor": 30,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% que acertou (EUA)"
+    },
+    {
+      "nome": "lach_sub",
+      "valor": 22,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% que subestimou (EUA)"
+    },
+    {
+      "nome": "lach_erro_geral",
+      "valor": 0.49,
+      "tipo": "media",
+      "fonte": "publicado",
+      "rotulo": "erro médio geral (EUA, pontos)"
+    },
+    {
+      "nome": "ipsos_p_br",
+      "valor": 78,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% de brasileiros otimistas com 2027 (Ipsos)"
+    },
+    {
+      "nome": "ipsos_p_mundo",
+      "valor": 69,
+      "tipo": "proporcao",
+      "fonte": "publicado",
+      "rotulo": "% média de 30 países (Ipsos)"
+    },
+    {
+      "nome": "ipsos_corrigido",
+      "valor": 62.4,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% Ipsos Brasil com ×0,80"
+    },
+    {
+      "nome": "pi",
+      "valor": 8.6,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% que repete exatamente a nota prevista (parâmetro do modelo)"
+    },
+    {
+      "nome": "lach_modelo",
+      "valor": [
+        46.8,
+        28.4,
+        24.8
+      ],
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "modelo nos EUA: superestimou, acertou, subestimou"
+    },
+    {
+      "nome": "razao_jovem_meio",
+      "valor": 1.24,
+      "tipo": "razao",
+      "fonte": "conta propria",
+      "rotulo": "P(superestimar) dos 18-39 dividida pela dos 40-64"
+    },
+    {
+      "nome": "lang_n_18_a_39",
+      "valor": 5145,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas de 18 a 39 (Lang)"
+    },
+    {
+      "nome": "lang_erro_18_a_39",
+      "valor": 0.449,
+      "tipo": "diferenca",
+      "fonte": "publicado",
+      "rotulo": "erro médio, 18 a 39 (pontos)"
+    },
+    {
+      "nome": "modelo_super_18_a_39",
+      "valor": 44.8,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% super, 18 a 39 (modelo, por pessoa)"
+    },
+    {
+      "nome": "modelo_super_18_a_39_ic",
+      "valor": [
+        43.0,
+        46.8
+      ],
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% de % super, 18 a 39"
+    },
+    {
+      "nome": "modelo_acerto_18_a_39",
+      "valor": 24.8,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% acerto, 18 a 39 (modelo, por pessoa)"
+    },
+    {
+      "nome": "modelo_acerto_18_a_39_ic",
+      "valor": [
+        22.2,
+        27.6
+      ],
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% de % acerto, 18 a 39"
+    },
+    {
+      "nome": "modelo_sub_18_a_39",
+      "valor": 30.3,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% sub, 18 a 39 (modelo, por pessoa)"
+    },
+    {
+      "nome": "modelo_sub_18_a_39_ic",
+      "valor": [
+        28.9,
+        31.7
+      ],
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% de % sub, 18 a 39"
+    },
+    {
+      "nome": "lang_n_40_a_64",
+      "valor": 4588,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas de 40 a 64 (Lang)"
+    },
+    {
+      "nome": "lang_erro_40_a_64",
+      "valor": -0.083,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "erro médio, 40 a 64 (pontos)"
+    },
+    {
+      "nome": "modelo_super_40_a_64",
+      "valor": 36.1,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% super, 40 a 64 (modelo, por pessoa)"
+    },
+    {
+      "nome": "modelo_super_40_a_64_ic",
+      "valor": [
+        34.0,
+        38.2
+      ],
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% de % super, 40 a 64"
+    },
+    {
+      "nome": "modelo_acerto_40_a_64",
+      "valor": 25.2,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% acerto, 40 a 64 (modelo, por pessoa)"
+    },
+    {
+      "nome": "modelo_acerto_40_a_64_ic",
+      "valor": [
+        22.5,
+        27.9
+      ],
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% de % acerto, 40 a 64"
+    },
+    {
+      "nome": "modelo_sub_40_a_64",
+      "valor": 38.8,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% sub, 40 a 64 (modelo, por pessoa)"
+    },
+    {
+      "nome": "modelo_sub_40_a_64_ic",
+      "valor": [
+        36.6,
+        41.0
+      ],
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% de % sub, 40 a 64"
+    },
+    {
+      "nome": "lang_n_65_ou_mais",
+      "valor": 1398,
+      "tipo": "contagem",
+      "fonte": "publicado",
+      "rotulo": "pessoas de 65 ou mais (Lang)"
+    },
+    {
+      "nome": "lang_erro_65_ou_mais",
+      "valor": -0.322,
+      "tipo": "diferenca",
+      "fonte": "conta propria",
+      "rotulo": "erro médio, 65 ou mais (pontos)"
+    },
+    {
+      "nome": "modelo_super_65_ou_mais",
+      "valor": 32.3,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% super, 65 ou mais (modelo, por pessoa)"
+    },
+    {
+      "nome": "modelo_super_65_ou_mais_ic",
+      "valor": [
+        29.6,
+        35.0
+      ],
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% de % super, 65 ou mais"
+    },
+    {
+      "nome": "modelo_acerto_65_ou_mais",
+      "valor": 25.0,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% acerto, 65 ou mais (modelo, por pessoa)"
+    },
+    {
+      "nome": "modelo_acerto_65_ou_mais_ic",
+      "valor": [
+        22.3,
+        27.7
+      ],
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% de % acerto, 65 ou mais"
+    },
+    {
+      "nome": "modelo_sub_65_ou_mais",
+      "valor": 42.7,
+      "tipo": "proporcao",
+      "fonte": "conta propria",
+      "rotulo": "% sub, 65 ou mais (modelo, por pessoa)"
+    },
+    {
+      "nome": "modelo_sub_65_ou_mais_ic",
+      "valor": [
+        39.8,
+        45.7
+      ],
+      "tipo": "ic",
+      "fonte": "conta propria",
+      "rotulo": "IC 95% de % sub, 65 ou mais"
+    },
+    {
+      "nome": "lach_erro_32_a_44",
+      "valor": 1.14,
+      "tipo": "diferenca",
+      "fonte": "publicado",
+      "rotulo": "erro médio, 32 a 44 (EUA, pontos)"
+    },
+    {
+      "nome": "lach_erro_45_a_54",
+      "valor": 0.74,
+      "tipo": "diferenca",
+      "fonte": "publicado",
+      "rotulo": "erro médio, 45 a 54 (EUA, pontos)"
+    },
+    {
+      "nome": "lach_erro_55_a_64",
+      "valor": 0.35,
+      "tipo": "diferenca",
+      "fonte": "publicado",
+      "rotulo": "erro médio, 55 a 64 (EUA, pontos)"
+    },
+    {
+      "nome": "lach_erro_65_a_74",
+      "valor": 0.03,
+      "tipo": "diferenca",
+      "fonte": "publicado",
+      "rotulo": "erro médio, 65 a 74 (EUA, pontos)"
+    },
+    {
+      "nome": "lach_erro_75_a_84",
+      "valor": 0.24,
+      "tipo": "diferenca",
+      "fonte": "publicado",
+      "rotulo": "erro médio, 75 a 84 (EUA, pontos)"
+    }
+  ]
+}
